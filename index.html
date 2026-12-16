@@ -542,6 +542,12 @@
       display: block;
     }
 
+    .video-inner video:not([controls])::-webkit-media-controls,
+    .video-inner video:not([controls])::-webkit-media-controls-start-playback-button {
+      display: none !important;
+      -webkit-appearance: none;
+    }
+
     .video-overlay {
       position: absolute;
       inset: 0;
@@ -1735,7 +1741,7 @@
         <div id="tanitim-videosu" class="video-showcase">
           <div class="video-frame">
             <div class="video-inner">
-              <video id="promo-video" src="/assets/tanitim-video.mp4" poster="/assets/tanitim-poster.jpg" controls playsinline preload="metadata">
+              <video id="promo-video" src="/assets/tanitim-video.mp4" poster="/assets/tanitim-poster.jpg" playsinline preload="metadata">
                 Tarayıcınız video etiketini desteklemiyor.
               </video>
               <button type="button" class="video-overlay" id="video-play-overlay" aria-label="Örnek sistem videosunu oynat">
@@ -2496,18 +2502,30 @@
       var promoVideo = document.getElementById("promo-video");
       var playOverlay = document.getElementById("video-play-overlay");
 
-      function syncOverlay() {
+      function showCustomOverlay() {
         if (!promoVideo || !playOverlay) return;
-        playOverlay.hidden = !promoVideo.paused && !promoVideo.ended;
+        promoVideo.controls = false;
+        playOverlay.hidden = false;
+      }
+
+      function showNativeControls() {
+        if (!promoVideo || !playOverlay) return;
+        promoVideo.controls = true;
+        playOverlay.hidden = true;
       }
 
       if (promoVideo && playOverlay) {
         playOverlay.addEventListener("click", function () {
-          promoVideo.play().catch(function () {});
+          showNativeControls();
+          promoVideo.play().catch(function () {
+            showCustomOverlay();
+          });
         });
-        promoVideo.addEventListener("play", syncOverlay);
-        promoVideo.addEventListener("pause", syncOverlay);
-        promoVideo.addEventListener("ended", syncOverlay);
+        promoVideo.addEventListener("play", showNativeControls);
+        promoVideo.addEventListener("pause", function () {
+          if (promoVideo.ended) showCustomOverlay();
+        });
+        promoVideo.addEventListener("ended", showCustomOverlay);
       }
 
       /* Interactive 4-Tab Flow Inspector (Restoran & Kuaför) */
