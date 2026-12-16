@@ -1,0 +1,3037 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metin Rüzgar | Kuaför, Restoran Otomasyonu &amp; ERP Panel Yönetimi</title>
+  <meta name="description" content="Kuaför ve restoran işletmeleri için akıllı iletişim ve rezervasyon otomasyonu; muhasebe, stok, üretim, satış ve insan kaynakları süreçlerini tek merkezden yöneten ERP panel çözümleri.">
+  <meta name="theme-color" content="#050507">
+  <link rel="canonical" href="https://metinruzgar.com/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Tipografi: Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Open Graph / Sosyal Paylaşım -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Metin Rüzgar">
+  <meta property="og:url" content="https://metinruzgar.com/">
+  <meta property="og:title" content="Metin Rüzgar | Kuaför, Restoran Otomasyonu &amp; ERP Panel Yönetimi">
+  <meta property="og:description" content="Çok dilli sosyal medya rezervasyonu, WhatsApp randevu otomasyonu ve muhasebe, stok, üretim, satış ile İK süreçlerini tek merkezde toplayan ERP panel yönetimi.">
+  <meta property="og:image" content="https://metinruzgar.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Metin Rüzgar - Kuaför, Restoran Otomasyonu ve ERP Panel Yönetimi">
+
+  <!-- Twitter / X Kartı -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Metin Rüzgar | Kuaför, Restoran Otomasyonu &amp; ERP Panel Yönetimi">
+  <meta name="twitter:description" content="Restoran ve kuaför otomasyonlarının yanı sıra muhasebe, stok, üretim, satış ve İK süreçlerini tek merkezde birleştiren ERP panel yönetimi.">
+  <meta name="twitter:image" content="https://metinruzgar.com/og-image.png">
+
+  <!-- Yapısal Veri (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://metinruzgar.com/#person",
+        "name": "Metin Rüzgar",
+        "url": "https://metinruzgar.com/",
+        "email": "mailto:iletisim@metinruzgar.com",
+        "jobTitle": "İşletme Otomasyonu ve Akıllı İletişim Sistemleri Geliştiricisi"
+      },
+      {
+        "@type": "Service",
+        "@id": "https://metinruzgar.com/#service",
+        "name": "Kuaför, Restoran Otomasyonu ve ERP Panel Yönetimi",
+        "serviceType": "Business Automation, Multilingual Reservation & ERP Management Systems",
+        "url": "https://metinruzgar.com/",
+        "description": "Restoran ve kafeler için sosyal medya ve WhatsApp'tan çok dilli yanıt ve otomatik rezervasyon; kuaför salonları için WhatsApp randevu ve gelir yönetimi; işletmeler için muhasebe, stok, üretim, satış ve insan kaynakları süreçlerini tek merkezi veritabanında toplayan ERP panel yönetimi.",
+        "provider": {
+          "@id": "https://metinruzgar.com/#person"
+        },
+        "areaServed": "TR",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Sektörel Otomasyon ve ERP Çözümleri",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "Restoran & Kafe Çok Dilli Sosyal Medya ve Rezervasyon Otomasyonu",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "Kuaför & Berber WhatsApp Randevu ve Salon Yönetim Paneli",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "SoftwareApplication",
+                "name": "ERP Panel Yönetimi (Muhasebe, Stok, Üretim, Satış ve İnsan Kaynakları)",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #050507;
+      --surface-1: rgba(255, 255, 255, 0.045);
+      --surface-2: rgba(255, 255, 255, 0.02);
+      --surface-solid: #0c0c10;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #a1a1aa;
+      --text-muted: #71717a;
+      --heading: #f5f5f7;
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+      --accent-border: rgba(52, 211, 153, 0.34);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.12);
+      --amber-border: rgba(251, 191, 36, 0.32);
+      --sky: #38bdf8;
+      --sky-soft: rgba(56, 189, 248, 0.12);
+      --sky-border: rgba(56, 189, 248, 0.34);
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+      position: relative;
+    }
+
+    .ambient-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background:
+        radial-gradient(960px 480px at 65% -5%, rgba(16, 185, 129, 0.14), transparent 65%),
+        radial-gradient(640px 360px at 20% 12%, rgba(255, 255, 255, 0.04), transparent 70%);
+    }
+
+    .ambient-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 78% 58% at 50% 0%, #000 15%, transparent 82%);
+      -webkit-mask-image: radial-gradient(ellipse 78% 58% at 50% 0%, #000 15%, transparent 82%);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      background: var(--heading);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      z-index: 100;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Floating Frosted Glass Pill Header */
+    .header-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 14px 20px 0;
+    }
+
+    .nav-pill {
+      max-width: 1060px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 10px 9px 16px;
+      border-radius: 999px;
+      background: rgba(12, 12, 16, 0.78);
+      border: 1px solid var(--border);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        0 18px 40px rgba(0, 0, 0, 0.55);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--heading);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14.5px;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: color 0.16s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--heading);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--heading);
+      color: var(--bg);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.16s ease, background-color 0.16s ease;
+    }
+
+    .nav-cta:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 780px) {
+      .header-wrap {
+        padding: 10px 14px 0;
+      }
+
+      .nav-pill {
+        flex-wrap: wrap;
+        border-radius: 20px;
+        padding: 12px 14px;
+        gap: 10px 14px;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 6px 8px;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .nav-links a {
+        font-size: 12px;
+      }
+    }
+
+    /* Sections & Typography */
+    section[id] {
+      scroll-margin-top: 96px;
+    }
+
+    @media (max-width: 780px) {
+      section[id] {
+        scroll-margin-top: 138px;
+      }
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: 38px;
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    h1, h2, h3 {
+      color: var(--heading);
+      margin: 0;
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: clamp(28px, 3.6vw, 40px);
+      line-height: 1.15;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+
+    /* 2-Column Hero + Embedded 9:16 Video Showcase */
+    .hero {
+      padding: 36px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 48px;
+      }
+    }
+
+    .hero-copy {
+      max-width: 640px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      color: #d4d4d8;
+      font-size: 12.5px;
+      font-weight: 500;
+      margin-bottom: 22px;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+      animation: pulseGlow 2.4s ease-in-out infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(0.85); }
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 4.8vw, 58px);
+      line-height: 1.07;
+      letter-spacing: -0.04em;
+      font-weight: 700;
+      background: linear-gradient(180deg, #ffffff 30%, #a1a1aa 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero-lead {
+      font-size: clamp(16px, 1.9vw, 18px);
+      color: var(--text);
+      max-width: 56ch;
+      margin: 0 0 24px;
+      line-height: 1.68;
+    }
+
+    .proof-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .proof-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.07);
+      border: 1px solid rgba(52, 211, 153, 0.24);
+      color: #e4e4e7;
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+
+    .proof-chip svg {
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--heading);
+      color: var(--bg);
+      box-shadow: 0 0 32px rgba(255, 255, 255, 0.12);
+    }
+
+    .btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 36px rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-glass {
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--heading);
+      border-color: var(--border-strong);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-1px);
+    }
+
+    /* Vertical 9:16 Video Showcase */
+    .video-showcase {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      max-width: 292px;
+      aspect-ratio: 9 / 16;
+      border-radius: 30px;
+      padding: 8px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 100%);
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.18),
+        0 34px 90px -20px rgba(0, 0, 0, 0.88),
+        0 0 85px -25px rgba(52, 211, 153, 0.26);
+    }
+
+    .video-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 22px;
+      overflow: hidden;
+      background: #09090c;
+    }
+
+    .video-inner video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(180deg, rgba(5, 5, 7, 0.15) 0%, rgba(5, 5, 7, 0.65) 100%);
+      border: none;
+      cursor: pointer;
+      color: var(--heading);
+      font-family: var(--font-sans);
+      transition: opacity 0.2s ease, background 0.2s ease;
+    }
+
+    .video-overlay[hidden] {
+      display: none;
+    }
+
+    .video-play-circle {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(12, 12, 16, 0.82);
+      border: 1px solid rgba(52, 211, 153, 0.5);
+      box-shadow: 0 0 36px rgba(52, 211, 153, 0.35);
+      color: var(--accent);
+      transition: transform 0.18s ease, background-color 0.18s ease;
+    }
+
+    .video-overlay:hover .video-play-circle {
+      transform: scale(1.07);
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    .video-overlay-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(12, 12, 16, 0.82);
+      border: 1px solid var(--border-strong);
+      color: var(--heading);
+    }
+
+    .video-caption {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    /* Sector Badges, Links & Language Pills */
+    .sector-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .sector-badge.is-amber {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+
+    .sector-badge.is-sky {
+      background: var(--sky-soft);
+      border-color: var(--sky-border);
+      color: var(--sky);
+    }
+
+    .section-tag.is-amber {
+      color: var(--amber);
+    }
+
+    .section-tag.is-sky {
+      color: var(--sky);
+    }
+
+    .bento-icon.is-amber {
+      color: var(--amber);
+      border-color: var(--amber-border);
+      background: rgba(251, 191, 36, 0.06);
+    }
+
+    .bento-icon.is-sky {
+      color: var(--sky);
+      border-color: var(--sky-border);
+      background: rgba(56, 189, 248, 0.06);
+    }
+
+    .sector-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      transition: gap 0.16s ease, color 0.16s ease;
+    }
+
+    .sector-link.is-amber {
+      color: var(--amber);
+    }
+
+    .sector-link.is-sky {
+      color: var(--sky);
+    }
+
+    .sector-link:hover {
+      gap: 10px;
+      color: var(--heading);
+    }
+
+    .lang-pills,
+    .erp-module-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 14px;
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.25);
+      color: #fde68a;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    .erp-module-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #bae6fd;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+    }
+
+    /* Promises 4-Card Grid */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 680px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1020px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .promise-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    /* Interactive Simulator Window */
+    .simulator-section {
+      padding: 24px 0 80px;
+    }
+
+    .app-window {
+      position: relative;
+      max-width: 1060px;
+      margin: 0 auto;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(180deg, rgba(22, 22, 28, 0.9) 0%, rgba(10, 10, 14, 0.96) 100%);
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 35px 90px -20px rgba(0, 0, 0, 0.85),
+        0 0 80px -30px rgba(52, 211, 153, 0.2);
+      overflow: hidden;
+    }
+
+    .window-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .window-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .window-dots span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .window-file {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .window-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    .sim-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    .sim-tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .sim-tab:hover {
+      color: var(--heading);
+      border-color: var(--border-strong);
+    }
+
+    .sim-tab[aria-selected="true"] {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--heading);
+      border-color: rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .sim-stage {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 24px 20px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 880px) {
+      .sim-stage {
+        grid-template-columns: 1.05fr 0.78fr 1.05fr;
+        gap: 18px;
+        padding: 28px 24px;
+      }
+    }
+
+    .stage-box {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .stage-label {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .chat-card {
+      background: #121218;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .chat-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .chat-sender {
+      color: var(--heading);
+      font-weight: 600;
+    }
+
+    .chat-channel {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+    }
+
+    .chat-body {
+      margin: 0;
+      font-size: 14px;
+      color: #e4e4e7;
+      line-height: 1.55;
+    }
+
+    .chat-time {
+      margin-top: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .pipeline {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .pipe-node {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      transition: border-color 0.22s ease, background-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .pipe-node.is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--heading);
+      transform: translateX(2px);
+    }
+
+    .pipe-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      color: var(--heading);
+    }
+
+    .pipe-idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+    }
+
+    .pipe-state {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .pipe-node.is-active .pipe-state {
+      color: var(--accent);
+    }
+
+    .record-list {
+      display: grid;
+      gap: 9px;
+    }
+
+    .record-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 13.5px;
+    }
+
+    .record-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .record-k {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .record-v {
+      color: var(--heading);
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .status-chip.ok {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+    }
+
+    .ai-note {
+      font-size: 12.5px;
+      color: #a7f3d0;
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      border-radius: 10px;
+      padding: 10px 12px;
+      line-height: 1.45;
+    }
+
+    /* Bento Grid & Cards */
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 860px) {
+      .bento-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .span-2 {
+        grid-column: span 2;
+      }
+    }
+
+    .bento-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(180deg, var(--surface-1) 0%, var(--surface-2) 100%);
+      border: 1px solid var(--border);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      overflow: hidden;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .bento-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(52, 211, 153, 0.1), transparent 60%);
+      transition: opacity 0.25s ease;
+    }
+
+    .bento-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .bento-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+
+    .bento-card p {
+      margin: 8px 0 0;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .feature-list {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 9px;
+      font-size: 14px;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      color: #d4d4d8;
+    }
+
+    .feature-list svg {
+      flex-shrink: 0;
+      margin-top: 4px;
+      color: var(--accent);
+    }
+
+    .micro-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .micro-steps {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .micro-step {
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(0, 0, 0, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .micro-step .micro-num {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      line-height: 1.35;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    #restoran .micro-step .micro-num {
+      color: var(--amber);
+    }
+
+    #erp .micro-step .micro-num {
+      color: var(--sky);
+    }
+
+    .micro-step strong {
+      display: block;
+      color: var(--heading);
+      font-size: 14px;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .micro-step span {
+      font-size: 13px;
+      color: var(--text);
+      display: block;
+      line-height: 1.5;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 820px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 820px) {
+      .grid-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    /* Contact & Form */
+    .email-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin: 18px 0 10px;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(0, 0, 0, 0.42);
+      border: 1px solid var(--border);
+    }
+
+    .email-link {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      color: var(--heading);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .email-link:hover {
+      color: var(--accent);
+    }
+
+    .btn-copy {
+      margin-left: auto;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--heading);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-copy:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-feedback {
+      min-height: 20px;
+      font-size: 13px;
+      color: var(--accent);
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--heading);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.45);
+      color: var(--heading);
+      font-family: inherit;
+      font-size: 14.5px;
+      transition: border-color 0.16s ease;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: var(--text-muted);
+    }
+
+    .field-note {
+      margin: 12px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .demo-status {
+      display: none;
+      margin-top: 14px;
+      padding: 13px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    .demo-status.is-visible {
+      display: block;
+    }
+
+    .demo-status.is-ok {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--heading);
+    }
+
+    .demo-status.is-err {
+      background: rgba(248, 113, 113, 0.1);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: #fecaca;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 88px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--heading);
+    }
+
+    /* Floating Live Chat Widget */
+    .widget-launcher {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 60;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: rgba(12, 12, 16, 0.92);
+      border: 1px solid var(--border-strong);
+      color: var(--heading);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 18px 44px rgba(0, 0, 0, 0.7),
+        0 0 32px rgba(52, 211, 153, 0.14);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .widget-launcher:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-border);
+    }
+
+    .unread-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 20px;
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .unread-badge[hidden] {
+      display: none;
+    }
+
+    .widget-panel {
+      position: fixed;
+      bottom: 84px;
+      right: 20px;
+      z-index: 65;
+      width: min(380px, calc(100vw - 28px));
+      border-radius: 20px;
+      background: linear-gradient(180deg, rgba(20, 20, 26, 0.97) 0%, rgba(10, 10, 14, 0.99) 100%);
+      border: 1px solid var(--border-strong);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.14),
+        0 28px 80px rgba(0, 0, 0, 0.85),
+        0 0 60px -20px rgba(52, 211, 153, 0.22);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      overflow: hidden;
+    }
+
+    .widget-panel[hidden] {
+      display: none;
+    }
+
+    .widget-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.025);
+    }
+
+    .widget-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .widget-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .widget-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--heading);
+      line-height: 1.25;
+    }
+
+    .widget-sub {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .widget-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .widget-icon-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .widget-icon-btn:hover {
+      color: var(--heading);
+      border-color: var(--border-strong);
+    }
+
+    .visitor-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    .visitor-bar input {
+      width: 100%;
+      min-width: 0;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--heading);
+      font-family: inherit;
+      font-size: 12.5px;
+    }
+
+    .visitor-bar input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .visitor-bar input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .chat-thread {
+      max-height: 270px;
+      overflow-y: auto;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bubble {
+      max-width: 88%;
+      padding: 10px 13px;
+      border-radius: 14px;
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+
+    .bubble-bot {
+      align-self: flex-start;
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid var(--border);
+      color: #e4e4e7;
+    }
+
+    .bubble-admin {
+      align-self: flex-start;
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid var(--accent-border);
+      color: var(--heading);
+    }
+
+    .bubble-sender {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .bubble-user {
+      align-self: flex-end;
+      background: var(--heading);
+      color: var(--bg);
+      font-weight: 500;
+    }
+
+    .bubble-meta {
+      display: block;
+      margin-top: 4px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      opacity: 0.65;
+      text-align: right;
+    }
+
+    .chat-form {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.35);
+    }
+
+    .chat-form input {
+      flex: 1;
+      min-width: 0;
+      padding: 9px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--heading);
+      font-family: inherit;
+      font-size: 13.5px;
+    }
+
+    .chat-form input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .chat-send {
+      appearance: none;
+      border: none;
+      background: var(--heading);
+      color: var(--bg);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .chat-send:disabled,
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    @media (max-width: 540px) {
+      .hero {
+        padding: 40px 0 36px;
+      }
+
+      .hero-badge {
+        font-size: 11px;
+        padding: 5px 11px;
+      }
+
+      .bento-card {
+        padding: 22px;
+      }
+
+      .video-frame {
+        max-width: 290px;
+      }
+
+      .widget-launcher {
+        bottom: 14px;
+        right: 14px;
+        padding: 10px 15px;
+        font-size: 13px;
+        gap: 8px;
+      }
+
+      .widget-panel {
+        bottom: 68px;
+        left: 14px;
+        right: 14px;
+        width: auto;
+        max-width: none;
+      }
+
+      .visitor-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .site-footer {
+        padding-bottom: 84px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#icerik">İçeriğe atla</a>
+
+  <header class="header-wrap">
+    <nav class="nav-pill" aria-label="Ana gezinme">
+      <a class="brand" href="#top" aria-label="Metin Rüzgar Ana Sayfa">
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0c0c10" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+          <path d="M17 44V20L32 34L47 20V44" stroke="#34d399" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="17" cy="20" r="4" fill="#34d399"/>
+          <circle cx="47" cy="20" r="4" fill="#34d399"/>
+        </svg>
+        <span>Metin Rüzgar</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#cozumler">Çözümler</a>
+        <a href="#restoran">Restoran</a>
+        <a href="#kuafor">Kuaför</a>
+        <a href="#erp">ERP</a>
+        <a href="#canli-demo">Örnekler</a>
+        <a href="#kurulum">Süreç</a>
+      </div>
+
+      <a class="nav-cta" href="#demo-hesap">Demo Talep Et</a>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>İşletmeler İçin Dijital Otomasyon &amp; ERP Çözümleri</span>
+          </div>
+          <h1>İşletmenizin 7/24 Çalışan Dijital Asistanı.</h1>
+          <p class="hero-lead">
+            Kuaför salonlarınız ve restoranlarınız için asistanınız; müşterilerinizi istediği dilde karşılar, otomatik rezervasyon oluşturur ve tüm süreçlerinizi işletmenizin kendi markasıyla 7/24 kesintisiz yürütür.
+          </p>
+          <div class="proof-chips">
+            <span class="proof-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Restoran: Çok Dilli Sosyal Medya &amp; Rezervasyon
+            </span>
+            <span class="proof-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Kuaför: 20 sn Web Randevu &amp; Cep Paneli
+            </span>
+            <span class="proof-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              ERP: Muhasebe, Stok, Üretim, Satış &amp; İK
+            </span>
+            <span class="proof-chip">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              7/24 Otomatik Yanıt &amp; Hatırlatma
+            </span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#demo-hesap">Demo Hesabı Talep Et →</a>
+            <button type="button" class="btn btn-glass" id="hero-open-chat">Canlı Soru Sor</button>
+          </div>
+        </div>
+
+        <div id="tanitim-videosu" class="video-showcase">
+          <div class="video-frame">
+            <div class="video-inner">
+              <video id="promo-video" src="/assets/tanitim-video.mp4" poster="/assets/tanitim-poster.jpg" controls playsinline preload="metadata">
+                Tarayıcınız video etiketini desteklemiyor.
+              </video>
+              <button type="button" class="video-overlay" id="video-play-overlay" aria-label="Örnek sistem videosunu oynat">
+                <span class="video-play-circle" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M8 5.5v13l11-6.5-11-6.5z"/>
+                  </svg>
+                </span>
+                <span class="video-overlay-label">Örnek Sistemi İzle · 0:29</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="video-caption">Canlı Uygulama Örneği · Kuaför &amp; Berber Otomasyonu</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cozumler" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Sektörel Çözümler</div>
+          <h2>Üç Ana Alanda Uçtan Uca Anahtar Teslim Çözümler</h2>
+          <p>Müşteri iletişiminden rezervasyonlara, muhasebeden stok ve üretim yönetimine kadar işletmenizin dağınık süreçlerini tek yapıda düzenliyoruz.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="bento-card">
+            <div>
+              <span class="sector-badge is-amber">Restoran &amp; Kafe · Sosyal Medya &amp; Rezervasyon</span>
+              <h3>Çok Dilli Sosyal Medya Asistanı Ve Masa Rezervasyonu</h3>
+              <p>Instagram DM, Facebook Messenger ve WhatsApp üzerinden gelen soruları müşterinin yazdığı dilde yanıtlar, eksik bilgileri tamamlayarak masa rezervasyonunu otomatik oluşturur.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Instagram DM, Facebook Messenger ve WhatsApp kanallarında 7/24 anında yanıt</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Türkçe, İngilizce, Arapça, Rusça, Almanca ve istenilen tüm dillerde doğal iletişim</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Tarih, saat, kişi sayısı ve masa tercihiyle çakışmasız otomatik rezervasyon</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Güncel menü linki, konum, alerjen bilgisi ve rezervasyon teyit hatırlatması</span>
+                </li>
+              </ul>
+              <a class="sector-link is-amber" href="#restoran">Restoran özelliklerini incele →</a>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <span class="sector-badge">Kuaför &amp; Berber · Randevu &amp; Salon Paneli</span>
+              <h3>WhatsApp Randevu Ve Gelir Yönetim Sistemi</h3>
+              <p>Müşterileriniz uygulama indirmeden saniyeler içinde randevu alır; siz ise günlük cirosunu, personel hakedişini ve takvim doluluğunu telefonunuzdan takip edersiniz.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Uygulama indirmeden 20 saniyede Bay &amp; Bayan mobil web randevu akışı</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Otomatik onay kodu ve randevudan 1 saat önce WhatsApp hatırlatma mesajı</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Gerçekleşen ciro, personel komisyon hakedişi ve salon net kazancı cep paneli</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Çakışma koruması, çalışan WhatsApp komutları ve kendi markanızla yayın</span>
+                </li>
+              </ul>
+              <a class="sector-link" href="#kuafor">Kuaför özelliklerini incele →</a>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <span class="sector-badge is-sky">ERP Panel Yönetimi · Merkezi Veritabanı</span>
+              <h3>Tek Merkezden Kurumsal ERP Yönetimi</h3>
+              <p>Muhasebe, stok, üretim, satış ve insan kaynakları gibi dağınık süreçleri tek bir merkezi veritabanında toplayarak maliyetleri düşürün, otomasyon ve gerçek zamanlı görünürlük kazanın.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Muhasebe, stok, üretim, satış ve İK tek veritabanında bütünleşik yönetim</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Manuel tablo ve tekrar eden işleri azaltarak doğrudan maliyet düşürme</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Departmanlar arası otomatik onay, stok düşümü ve fatura akışları</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Yönetici panelinden gerçek zamanlı kârlılık, stok ve performans takibi</span>
+                </li>
+              </ul>
+              <a class="sector-link is-sky" href="#erp">ERP faydalarını incele →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="restoran" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag is-amber">Restoran &amp; Kafe Otomasyonu</div>
+          <h2>Sosyal Medyadan Gelen Her Misafire Kendi Dilinde Anında Yanıt Ve Otomatik Rezervasyon</h2>
+          <p>Yoğun servis saatlerinde veya mesai dışında gelen mesajlar cevapsız kalmaz. Sistem, sosyal medya ve WhatsApp kanallarınızı tek merkezden yönetir.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2">
+            <div>
+              <div class="bento-icon is-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10h10M7 14h6m-8 6l1.5-4.5A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.5-.8L5 20z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Sosyal Medya Ve Mesaj Kanallarında 7/24 Akıllı Karşılama</h3>
+              <p>Instagram DM, Facebook Messenger ve WhatsApp'tan gelen menü, fiyat, alerjen/içerik, otopark, konum ve çalışma saati sorularını işletmenizin güncel bilgilerine göre saniyeler içinde yanıtlar.</p>
+            </div>
+            <div class="micro-steps">
+              <div class="micro-step">
+                <span class="micro-num">ÇOKLU KANAL</span>
+                <strong>Sosyal Medya &amp; WhatsApp</strong>
+                <span>Instagram DM, Facebook Messenger ve WhatsApp talepleri tek akışta kesintisiz karşılanır.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">ANINDA BİLGİ</span>
+                <strong>Menü, Konum &amp; Kurallar</strong>
+                <span>Güncel QR menü linki, yol tarifi, servis saatleri, helal/vegan seçenekler ve özel gün bilgisi hatasız paylaşılır.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">AKILLI YÖNLENDİRME</span>
+                <strong>Özel Talepler Yöneticiye</strong>
+                <span>Kalabalık grup, doğum günü organizasyonu veya özel masa isteklerinde ekibinize anında bildirim düşer.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon is-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" stroke="currentColor" stroke-width="1.6"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">İstenilen Her Dilde Doğal İletişim</h3>
+              <p>Turist ve yabancı misafirler hangi dilde yazarsa yazsın sistem dili otomatik algılar ve aynı dilde akıcı, kurumsal bir dille yanıt verir.</p>
+              <div class="lang-pills" aria-label="Desteklenen diller">
+                <span class="lang-pill">Türkçe</span>
+                <span class="lang-pill">English</span>
+                <span class="lang-pill">العربية</span>
+                <span class="lang-pill">Русский</span>
+                <span class="lang-pill">Deutsch</span>
+                <span class="lang-pill">Français</span>
+                <span class="lang-pill">+ İstenilen Her Dil</span>
+              </div>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Otomatik dil algılama ve aynı dilde doğal, sıcak yanıt</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Menü ve rezervasyon onayının misafirin kendi dilinde iletilmesi</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>İşletme paneline ve yöneticiye kayıtların Türkçe özetle düşmesi</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon is-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Otomatik Masa Rezervasyonu</h3>
+              <p>Sohbet akışı içinde eksik bilgileri kibarca tamamlayarak masa rezervasyonunu doğrudan takvime işler.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Kişi sayısı, tarih, saat, iç/dış mekan ve özel notların toplanması</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Kapasite ve servis saatine göre çakışmasız rezervasyon kaydı</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Rezervasyon öncesi otomatik hatırlatma ve tek tık teyit/iptal</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card span-2">
+            <div>
+              <div class="bento-icon is-amber" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l7 3v5c0 4.8-3 8.8-7 10-4-1.2-7-5.2-7-10V6l7-3z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Operasyon Kontrolü Ve Sıfır Kayıp Rezervasyon</h3>
+              <p>Otomasyon misafir iletişimini kesintisiz yürütürken, salon ve masa kapasitesi kontrolü her an sizin elinizde kalır.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Anlık Bildirim ve Günlük Özet:</strong> Her yeni rezervasyon anında yöneticiye iletilir; günlük masa listesi düzenli tutulur.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Yoğun Gün Kontrolü:</strong> Dolu saatleri veya özel organizasyon günlerini tek adımla rezervasyona kapatıp açabilirsiniz.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Düşük Gelmeme Oranı:</strong> Rezervasyon saatinden önce giden otomatik teyit mesajı sayesinde boş masa kaybı azalır.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kuafor" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Kuaför &amp; Berber Otomasyonu</div>
+          <h2>Randevu Yönetiminden Gelir Takibine Kadar Düzenli Salon Operasyonu</h2>
+          <p>Müşterilerinize zahmetsiz bir mobil randevu deneyimi sunarken, salonunuzun günlük takvimini, personel hakedişini ve cirosunu tek yerden yönetin.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <rect x="7" y="2" width="10" height="20" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Uygulama İndirmeden 20 Saniyede Mobil Web Randevu</h3>
+              <p>Müşteri WhatsApp'tan iletilen kişisel linke dokunur; salonunuzun mobil sayfasından hizmetini, uzmanını ve uygun saatini saniyeler içinde seçer.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Bay &amp; Bayan Bölüm Ayrımı:</strong> Saç kesimi, sakal, fön ve bakım gibi çoklu hizmet seçimi; toplam süre ve ücret otomatik hesaplanır.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>30 Dk Akıllı Saat Izgarası:</strong> Seçilen toplam işlem süresine göre gerçek boş saatler listelenir; dolu ve izinli saatler otomatik gizlenir.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>5 Haneli Randevu Kodu &amp; Vitrin:</strong> Anında onay kartı, ücretsiz iptal, salon çalışma saatleri, galeri ve konum bilgisi bir arada sunulur.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 10h10M7 14h6m-8 6l1.5-4.5A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.5-.8L5 20z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">WhatsApp Onay, Hatırlatma Ve Gizlilik Kalkanı</h3>
+              <p>Yalnızca randevu niyeti taşıyan mesajları karşılar; kişisel sohbetlerinize ve grup mesajlarınıza asla müdahale etmez.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Randevu alındığında müşteriye otomatik onay, personele anlık bildirim</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Randevudan 1 saat önce otomatik WhatsApp hatırlatma mesajı</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>WhatsApp üzerinden randevu sorgulama ve tek adımlı iptal</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16M7 15V9m5 6V5m5 10v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Yönetici &amp; Personel Cep Paneli (PWA)</h3>
+              <p>Telefonunuza kurulan cep paneline WhatsApp tek kullanımlık doğrulama koduyla güvenle giriş yapın.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Gerçekleşen ciro, planlı tutar, personel hakedişi ve salon net kazancı</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Personel bazlı komisyon oranı, hizmet fiyat/süre ve galeri yönetimi</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Tek dokunuşla "Salon Açık / Kapalı / Otomatik" durum kontrolü</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card span-2">
+            <div>
+              <h3>Salon İçi Hızlı Kontrol Ve Kendi Markanızla Yayın</h3>
+              <p>Çalışanlarınız panel açmadan doğrudan WhatsApp komutlarıyla da işlem yapabilir; tüm arayüz işletmenizin kurumsal kimliğiyle yayınlanır.</p>
+            </div>
+            <div class="micro-steps">
+              <div class="micro-step">
+                <span class="micro-num">HIZLI KOMUTLAR</span>
+                <strong>WhatsApp'tan Anında Kayıt</strong>
+                <span>Hızlı kayıt, randevu listesi, izin ve gün sonu rapor komutlarıyla salona gelen müşterileri saniyede takvime ekleyin.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">VERİTABANI KİLİDİ</span>
+                <strong>Çakışma &amp; İzin Koruması</strong>
+                <span>Aynı çalışana aynı saatte iki randevu engellenir; numara başına aktif randevu limiti kötüye kullanımı önler.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">KENDİ MARKANIZ</span>
+                <strong>Size Özel Kurumsal Yayın</strong>
+                <span>Salon adınız, logonuz, hizmet menünüz, fiyatlarınız ve size özel randevu adresinizle anahtar teslim kurulur.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="erp" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag is-sky">ERP Panel Yönetimi</div>
+          <h2>Tüm İşletme Süreçlerinizi Tek Bir Merkezi Panelde Birleştirin</h2>
+          <p>Muhasebe, stok, üretim, satış ve insan kaynakları gibi dağınık ilerleyen tüm süreçleri tek bir merkezi veritabanında toplayın. Manuel takipten kaynaklanan hataları ortadan kaldırarak maliyetlerinizi düşürün, süreçlerinizi otomatikleştirin ve işletmenize gerçek zamanlı görünürlük kazandırın.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-2">
+            <div>
+              <div class="bento-icon is-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <ellipse cx="12" cy="5.5" rx="7.5" ry="3" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M4.5 5.5v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V5.5M4.5 12v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V12" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Tek Merkezi Veritabanı İle Dağınık Süreçlere Son</h3>
+              <p>Farklı Excel tablolarına ve birbirinden kopuk programlara dağılmış veriler tek bir merkezi veritabanında birleşir; her departman aynı güncel ve doğrulanmış veri üzerinden çalışır.</p>
+              <div class="erp-module-pills" aria-label="ERP modülleri">
+                <span class="erp-module-pill">Muhasebe</span>
+                <span class="erp-module-pill">Stok</span>
+                <span class="erp-module-pill">Üretim</span>
+                <span class="erp-module-pill">Satış</span>
+                <span class="erp-module-pill">İnsan Kaynakları</span>
+                <span class="erp-module-pill">Merkezi Veritabanı</span>
+              </div>
+            </div>
+            <div class="micro-steps">
+              <div class="micro-step">
+                <span class="micro-num">MUHASEBE &amp; FİNANS</span>
+                <strong>Gelir, Gider &amp; Nakit Akışı</strong>
+                <span>Cari hesaplar, fatura süreçleri, tahsilat takibi ve maliyet kalemleri anlık işlenir; dönem sonu raporları tek tıkla hazırlanır.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">STOK &amp; ÜRETİM</span>
+                <strong>Depo, Reçete &amp; İş Emri</strong>
+                <span>Kritik stok uyarıları, hammadde tüketimi, üretim planlaması ve tedarik zinciri süreçleri hatasız biçimde takip edilir.</span>
+              </div>
+              <div class="micro-step">
+                <span class="micro-num">SATIŞ &amp; İK</span>
+                <strong>Sipariş, Vardiya &amp; Prim</strong>
+                <span>Tekliften tahsilata satış hunisi ile personel özlük, izin, vardiya ve performans takibi aynı panelde buluşur.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon is-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3v18M16.5 7.5c0-1.66-2.01-3-4.5-3s-4.5 1.34-4.5 3 2.01 3 4.5 3 4.5 1.34 4.5 3-2.01 3-4.5 3-4.5-1.34-4.5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Ölçülebilir Maliyet Düşürme</h3>
+              <p>Gereksiz stok birikimini, veri kaybını ve manuel kontrol için harcanan zaman maliyetini doğrudan azaltır.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Fazla stok ve acil tedarik maliyetlerini kontrol altında tutma</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Departmanlar arası mükerrer veri girişi ve tablo karmaşasını bitirme</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Birim maliyet ve kârlılık kaçaklarını net raporlarla erken yakalama</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <div class="bento-icon is-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Departmanlar Arası Otomasyon</h3>
+              <p>Bir birimde tamamlanan işlem, diğer birimlere manuel aktarıma gerek kalmadan otomatik tetiklenir.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Satış onayında stok düşümü ve muhasebe kaydının anında oluşması</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>Kritik stok seviyesinde otomatik tedarik ve onay bildirimleri</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>WhatsApp, e-posta ve dış servislerle uyumlu esnek iş akışı mimarisi</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card span-2">
+            <div>
+              <div class="bento-icon is-sky" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 19h16M7 15l4-4 3 3 5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 style="margin-top: 16px;">Gerçek Zamanlı Görünürlük Ve Hızlı Karar Alma</h3>
+              <p>Ay sonunu beklemeden işletmenizin finansal sağlığını, depo durumunu, üretim hızını ve ekip performansını tek yönetici ekranından canlı izleyin.</p>
+              <ul class="feature-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Anlık Yönetici Özeti:</strong> Günlük ciro, net kârlılık, açık siparişler ve nakit akışı her an güncel verilerle önünüzde durur.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>Rol Bazlı Güvenli Erişim:</strong> Muhasebe, depo, üretim, satış ve İK ekipleri yalnızca kendi yetkili alanlarını görür ve yönetir.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span><strong>İşletmeye Özel Ölçeklenebilirlik:</strong> Öncelikli modüllerle başlayıp şube sayınız ve operasyonunuz büyüdükçe sistemi kesintisiz genişletin.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="canli-demo" class="simulator-section" aria-label="Sektörel canlı sistem akışı incelemesi">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Sistem Nasıl Çalışır?</div>
+          <h2>Gerçek Senaryoları Adım Adım İnceleyin</h2>
+          <p>Restoran, kuaför ve ERP süreçleri için tetikleyiciden otomatik işleme ve sonuca kadar akışı canlı olarak görün.</p>
+        </div>
+
+        <div class="app-window">
+          <div class="window-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="window-file">isletme-otomasyon-akisi.json</span>
+            <span class="window-pill">Canlı Sistem Örneği</span>
+          </div>
+
+          <div class="sim-tabs" role="tablist" aria-label="Sistem senaryoları">
+            <button class="sim-tab" type="button" role="tab" aria-selected="true" data-scenario="rest_en">Restoran: İngilizce DM &amp; Rezervasyon</button>
+            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="rest_ar">Restoran: Arapça / Çok Dilli Yanıt</button>
+            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="salon_booking">Kuaför: 20 sn Web Randevu</button>
+            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="salon_panel">Kuaför: Ciro &amp; Hakediş Paneli</button>
+            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="erp_panel">ERP: Merkezi Stok, Satış &amp; Finans</button>
+          </div>
+
+          <div class="sim-stage" role="tabpanel">
+            <div class="stage-box">
+              <div class="stage-label">
+                <span>Tetikleyici / Giriş</span>
+                <span id="sim-channel-badge">Instagram DM</span>
+              </div>
+              <div class="chat-card">
+                <div class="chat-head">
+                  <span class="chat-sender" id="sim-sender">Yabancı Misafir</span>
+                  <span class="chat-channel" id="sim-channel-tag">Dil: English</span>
+                </div>
+                <p class="chat-body" id="sim-message" dir="auto">“Hi! Can we book a terrace table for 4 people this Friday at 20:00? Also, do you have gluten-free options?”</p>
+                <div class="chat-time" id="sim-time">20:14 · Çok dilli otomatik algılama</div>
+              </div>
+            </div>
+
+            <div class="stage-box">
+              <div class="stage-label">
+                <span>Arka Plan Akışı</span>
+                <span>Otomasyon Motoru</span>
+              </div>
+              <div class="pipeline" id="sim-pipeline">
+                <div class="pipe-node is-active" data-step="0">
+                  <span class="pipe-title"><span class="pipe-idx">01</span> <span id="pipe-step-0">Dil Algıla (EN) &amp; Menü Kontrolü</span></span>
+                  <span class="pipe-state">Tamam</span>
+                </div>
+                <div class="pipe-node is-active" data-step="1">
+                  <span class="pipe-title"><span class="pipe-idx">02</span> <span id="pipe-step-1">Cuma 20:00 Teras Müsaitlik</span></span>
+                  <span class="pipe-state">Tamam</span>
+                </div>
+                <div class="pipe-node is-active" data-step="2">
+                  <span class="pipe-title"><span class="pipe-idx">03</span> <span id="pipe-step-2">İngilizce Onay &amp; Masa Kaydı</span></span>
+                  <span class="pipe-state" id="pipe-step-2-state">Onaylandı</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-box">
+              <div class="stage-label">
+                <span>Çıktı &amp; Sonuç</span>
+                <span class="status-chip ok" id="sim-status">Rezervasyon Oluşturuldu</span>
+              </div>
+              <div class="record-list">
+                <div class="record-item">
+                  <span class="record-k" id="out-k1">kanal</span>
+                  <span class="record-v" id="out-v1">Instagram DM · İngilizce yanıt</span>
+                </div>
+                <div class="record-item">
+                  <span class="record-k" id="out-k2">rezervasyon</span>
+                  <span class="record-v" id="out-v2">Cuma 20:00 · 4 Kişi · Teras</span>
+                </div>
+                <div class="record-item">
+                  <span class="record-k" id="out-k3">menu_bilgisi</span>
+                  <span class="record-v" id="out-v3">Glutensiz seçenekler iletildi</span>
+                </div>
+                <div class="record-item">
+                  <span class="record-k" id="out-k4">isletme_ozeti</span>
+                  <span class="record-v" id="out-v4">Panel + Yöneticiye Türkçe bildirim</span>
+                </div>
+              </div>
+              <div class="ai-note" id="sim-ai-note">Misafir hangi dilde yazarsa aynı dilde doğal yanıt alır; işletme yöneticisi ise rezervasyon özetini kendi panelinde Türkçe olarak görür.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kurulum" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Kurulum Süreci</div>
+          <h2>Üç Adımda İşletmenize Özel Kurulum</h2>
+          <p>Teknik detaylarla uğraşmadan mevcut WhatsApp ve sosyal medya hesaplarınızı kısa sürede canlıya alıyoruz.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="bento-card">
+            <div>
+              <span class="promise-num">ADIM 01 · CANLI DEMO</span>
+              <h3>Sistemi Kendi Cihazınızda Görün</h3>
+              <p>Aşağıdaki formdan işletme bilgilerinizi bırakın; sektörünüze uygun canlı demo bağlantısını ve yönetim panelini test etmeniz için paylaşalım.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <span class="promise-num">ADIM 02 · İŞLETMEYE UYARLAMA</span>
+              <h3>Kurallarınız Ve Markanız Tanımlansın</h3>
+              <p>Restoranınız için menü ve dil tercihleri; kuaför salonunuz için hizmet ve komisyon listesi; ERP paneliniz için muhasebe, stok, üretim, satış ve İK akışları sisteme işlenir.</p>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div>
+              <span class="promise-num">ADIM 03 · YAYIN &amp; DESTEK</span>
+              <h3>Kesintisiz Otomasyon Devreye Alınsın</h3>
+              <p>Sosyal medya ve WhatsApp kanallarınız üzerinden 7/24 otomatik karşılama, rezervasyon veya randevu akışı kendi markanızla yayına alınır.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo-hesap" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Demo &amp; İletişim</div>
+          <h2>İşletmeniz İçin Canlı Demo Talep Edin Veya Doğrudan Sorun</h2>
+          <p>Sağ alttaki canlı sohbet penceresinden doğrudan bana ulaşabilir ya da bilgilerinizi bırakarak sektörünüze özel demo ortamını talep edebilirsiniz.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="bento-card">
+            <div>
+              <h3>Doğrudan İletişim</h3>
+              <p><strong style="color: var(--heading);">Geliştirici:</strong> Metin Rüzgar</p>
+              <p>Kuaför salonunuz veya restoranınız için ihtiyaç duyduğunuz özellikleri sağ alttaki canlı sohbetten hemen sorabilirsiniz; yanıtlarım doğrudan buradaki ekranınıza düşer.</p>
+
+              <div class="email-bar">
+                <a class="email-link" id="contact-email" href="mailto:iletisim@metinruzgar.com">iletisim@metinruzgar.com</a>
+                <button type="button" class="btn-copy" id="copy-email-btn">Kopyala</button>
+              </div>
+              <div class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></div>
+
+              <div class="hero-actions" style="justify-content: flex-start; margin-top: 14px;">
+                <button type="button" class="btn btn-glass" id="section-open-chat">Canlı Sohbeti Aç →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-card">
+            <div>
+              <h3>Demo Hesabı Talep Edin</h3>
+              <form id="demo-form" style="margin-top: 16px;">
+                <div class="field">
+                  <label for="demo-fullname">Adınız Soyadınız</label>
+                  <input id="demo-fullname" name="fullName" type="text" required placeholder="Örn. Ahmet Yılmaz">
+                </div>
+                <div class="field">
+                  <label for="demo-salon">İşletme Adı</label>
+                  <input id="demo-salon" name="salonName" type="text" required placeholder="Örn. Boğaz Restoran, Yılmaz Kuaför veya ABC Makina">
+                </div>
+                <div class="field">
+                  <label for="demo-phone">Telefon / WhatsApp Numaranız</label>
+                  <input id="demo-phone" name="phone" type="tel" required placeholder="Örn. 05XX XXX XX XX">
+                </div>
+                <div class="field">
+                  <label for="demo-channel">İşletme Türü / İlgilendiğiniz Çözüm</label>
+                  <select id="demo-channel" name="channelPreference">
+                    <option value="Restoran / Kafe — Çok Dilli Sosyal Medya &amp; Rezervasyon">Restoran / Kafe — Çok Dilli Sosyal Medya &amp; Rezervasyon</option>
+                    <option value="Kuaför / Berber — WhatsApp Randevu &amp; Salon Paneli">Kuaför / Berber — WhatsApp Randevu &amp; Salon Paneli</option>
+                    <option value="ERP Panel Yönetimi — Muhasebe, Stok, Üretim, Satış &amp; İK">ERP Panel Yönetimi — Muhasebe, Stok, Üretim, Satış &amp; İK</option>
+                    <option value="Çoklu Çözüm / Özel İşletme Otomasyonu">Çoklu Çözüm / Özel İşletme Otomasyonu</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="demo-note">Kısa Not (İsteğe Bağlı)</label>
+                  <textarea id="demo-note" name="note" rows="2" placeholder="Hedeflediğiniz diller, sosyal medya kanalları, ERP modülleri veya çalışan sayınız hakkında kısa not..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="demo-submit-btn" style="width: 100%;">Demo Hesabı Talep Et →</button>
+                <p class="field-note">Talebiniz anında sistemime düşer; demo erişim bilgileriniz belirttiğiniz numaraya iletilir.</p>
+              </form>
+
+              <div class="demo-status" id="demo-status" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Metin Rüzgar · İşletme Otomasyonu &amp; ERP Panel Çözümleri</span>
+      <div class="footer-links">
+        <a href="#cozumler">Çözümler</a>
+        <a href="#restoran">Restoran</a>
+        <a href="#kuafor">Kuaför</a>
+        <a href="#erp">ERP</a>
+        <a href="#canli-demo">Örnekler</a>
+        <a href="#demo-hesap">Demo Talep Et</a>
+        <a href="#top">Yukarı dön ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CANLI İLETİŞİM PENCERESİ (Web <-> n8n <-> Telegram 2-Yönlü Köprü) -->
+  <button type="button" class="widget-launcher" id="chat-launcher" aria-expanded="false" aria-controls="chat-widget">
+    <span class="pulse-dot" aria-hidden="true"></span>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.6 1.6 5.1L3 21l4.1-1.4A8.9 8.9 0 0 0 12 21a9 9 0 1 0 0-18z" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>Canlı Soru Sor</span>
+    <span class="unread-badge" id="chat-unread" hidden>0</span>
+  </button>
+
+  <aside class="widget-panel" id="chat-widget" aria-label="Metin Rüzgar canlı sohbet penceresi" hidden>
+    <div class="widget-head">
+      <div class="widget-title-wrap">
+        <span class="widget-avatar" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3a9 9 0 0 0-9 9c0 1.9.6 3.6 1.6 5.1L3 21l4.1-1.4A8.9 8.9 0 0 0 12 21a9 9 0 1 0 0-18z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <div>
+          <div class="widget-title">Metin Rüzgar</div>
+          <div class="widget-sub">Canlı İletişim · Yanıtlar buraya düşer</div>
+        </div>
+      </div>
+      <div class="widget-actions">
+        <button type="button" class="widget-icon-btn" id="chat-reset-btn">Yeni Sohbet</button>
+        <button type="button" class="widget-icon-btn" id="chat-close-btn" aria-label="Canlı sohbet penceresini kapat">×</button>
+      </div>
+    </div>
+
+    <div class="visitor-bar">
+      <label for="visitor-name" class="skip-link">Adınız</label>
+      <input id="visitor-name" type="text" placeholder="Adınız (isteğe bağlı)" maxlength="60">
+      <label for="visitor-phone" class="skip-link">Telefon numaranız</label>
+      <input id="visitor-phone" type="tel" placeholder="Telefon (çıkarsanız dönüş için)" maxlength="30">
+    </div>
+
+    <div class="chat-thread" id="chat-messages" aria-live="polite"></div>
+
+    <form class="chat-form" id="chat-form">
+      <label for="chat-input" class="skip-link">Mesaj yazın</label>
+      <input id="chat-input" type="text" placeholder="Sorunuzu yazın..." autocomplete="off" maxlength="1500">
+      <button type="submit" class="chat-send" id="chat-send-btn">Gönder</button>
+    </form>
+  </aside>
+
+  <script>
+    (function () {
+      /* Mouse spotlight on glass bento cards */
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reducedMotion) {
+        var cards = document.querySelectorAll(".bento-card");
+        cards.forEach(function (card) {
+          card.addEventListener("pointermove", function (e) {
+            var rect = card.getBoundingClientRect();
+            card.style.setProperty("--mx", (e.clientX - rect.left) + "px");
+            card.style.setProperty("--my", (e.clientY - rect.top) + "px");
+          });
+        });
+      }
+
+      /* Embedded Video Player */
+      var promoVideo = document.getElementById("promo-video");
+      var playOverlay = document.getElementById("video-play-overlay");
+
+      function syncOverlay() {
+        if (!promoVideo || !playOverlay) return;
+        playOverlay.hidden = !promoVideo.paused && !promoVideo.ended;
+      }
+
+      if (promoVideo && playOverlay) {
+        playOverlay.addEventListener("click", function () {
+          promoVideo.play().catch(function () {});
+        });
+        promoVideo.addEventListener("play", syncOverlay);
+        promoVideo.addEventListener("pause", syncOverlay);
+        promoVideo.addEventListener("ended", syncOverlay);
+      }
+
+      /* Interactive 4-Tab Flow Inspector (Restoran & Kuaför) */
+      var scenarios = {
+        rest_en: {
+          channelBadge: "Instagram DM",
+          sender: "Yabancı Misafir",
+          channelTag: "Dil: English",
+          message: "“Hi! Can we book a terrace table for 4 people this Friday at 20:00? Also, do you have gluten-free options?”",
+          time: "20:14 · Çok dilli otomatik algılama",
+          pipe0: "Dil Algıla (EN) & Menü Kontrolü",
+          pipe1: "Cuma 20:00 Teras Müsaitlik",
+          pipe2: "İngilizce Onay & Masa Kaydı",
+          pipe2State: "Onaylandı",
+          status: "Rezervasyon Oluşturuldu",
+          k1: "kanal", v1: "Instagram DM · İngilizce yanıt",
+          k2: "rezervasyon", v2: "Cuma 20:00 · 4 Kişi · Teras",
+          k3: "menu_bilgisi", v3: "Glutensiz seçenekler iletildi",
+          k4: "isletme_ozeti", v4: "Panel + Yöneticiye Türkçe bildirim",
+          note: "Misafir hangi dilde yazarsa aynı dilde doğal yanıt alır; işletme yöneticisi ise rezervasyon özetini kendi panelinde Türkçe olarak görür."
+        },
+        rest_ar: {
+          channelBadge: "WhatsApp / Messenger",
+          sender: "Turist Misafir",
+          channelTag: "Dil: العربية",
+          message: "«مرحباً، هل يوجد طاولة متاحة لعائلة مكونة من ٦ أشخاص غداً الساعة ٧ مساءً؟ وهل جميع الأطباق حلال؟»",
+          time: "18:42 · İstenilen dilde anında iletişim",
+          pipe0: "Dil Algıla (AR) & Kurallar",
+          pipe1: "Yarın 19:00 6 Kişilik Masa",
+          pipe2: "Arapça Teyit & Hatırlatma Planla",
+          pipe2State: "Planlandı",
+          status: "Arapça Yanıt & Kayıt",
+          k1: "kanal", v1: "WhatsApp · Arapça otomatik yanıt",
+          k2: "rezervasyon", v2: "Yarın 19:00 · 6 Kişi · Aile Masası",
+          k3: "ic_bilgi", v3: "Helal menü & konum linki iletildi",
+          k4: "teyit", v4: "Rezervasyon öncesi Arapça hatırlatma",
+          note: "Ekibiniz yabancı dil bilmese bile turist misafirler kendi dillerinde eksiksiz bilgi alır ve rezervasyonunu saniyeler içinde tamamlar."
+        },
+        salon_booking: {
+          channelBadge: "Mobil Web Randevu",
+          sender: "Salon Müşterisi",
+          channelTag: "Uygulama İndirmeden",
+          message: "Seçim: Saç Kesimi (45 dk · 400 ₺) + Yıkama/Fön (30 dk · 250 ₺) → Uzman: Metin · 14:00",
+          time: "Toplam 75 dk · 650 ₺ · 5 Haneli Kod",
+          pipe0: "Çoklu Hizmet & Süre Hesabı",
+          pipe1: "Çakışma & İzin Kilidi",
+          pipe2: "Onay & 1 Saat Önce Hatırlatma",
+          pipe2State: "Onaylandı",
+          status: "Kod: #54826",
+          k1: "marka", v1: "Kendi Salon Adınız",
+          k2: "sure", v2: "20 saniyede mobilden seçim",
+          k3: "bildirim", v3: "Müşteri + Kuaföre WhatsApp",
+          k4: "hatirlatma", v4: "1 saat önce otomatik mesaj",
+          note: "Randevu oluştuğu anda müşteriye onay kodu gider, kuaföre bildirim düşer ve randevudan 1 saat önce otomatik hatırlatma planlanır."
+        },
+        salon_panel: {
+          channelBadge: "Yönetici & Kuaför Paneli",
+          sender: "Cep Paneli (PWA)",
+          channelTag: "OTP Güvenli Giriş",
+          message: "Tüm Salon / Personel Filtresi: Gerçekleşen Ciro, Planlı İşlemler, Komisyon Hakedişi ve Salon Net Kazancı",
+          time: "WhatsApp Hızlı Kayıt · İzin · Rapor Komutları",
+          pipe0: "WhatsApp OTP Doğrulama",
+          pipe1: "Tamamlanan İşlemleri Topla",
+          pipe2: "Hakediş & Net Kazanç",
+          pipe2State: "Hesaplandı",
+          status: "Ciro & Hakediş Hazır",
+          k1: "ciro", v1: "Gerçekleşen & Planlı Tutar",
+          k2: "hakedis", v2: "Personel % Komisyon Hesabı",
+          k3: "net_kazanc", v3: "Salon Net Kazancı + İptal",
+          k4: "komutlar", v4: "WhatsApp'tan hızlı walk-in kayıt",
+          note: "Yönetici tüm salon cirosunu ve net kazancı görür; her kuaför ise yalnızca kendi takvimini ve komisyon hakedişini telefonundan takip eder."
+        },
+        erp_panel: {
+          channelBadge: "Merkezi ERP Paneli",
+          sender: "Satış & Depo Tetikleyicisi",
+          channelTag: "Tek Veritabanı",
+          message: "Sipariş #4820 onaylandı (120 adet) → Depo stoku, üretim iş emri, muhasebe faturası ve satış primi eşzamanlı güncellenir.",
+          time: "Gerçek zamanlı senkronizasyon · Sıfır manuel aktarım",
+          pipe0: "Stok & Üretim Kapasite Kontrolü",
+          pipe1: "Muhasebe & Cari Otomatik Kayıt",
+          pipe2: "Yönetici Dashboard Güncelle",
+          pipe2State: "Senkronize",
+          status: "Tüm Birimler Güncel",
+          k1: "veritabani", v1: "Tek merkezi veri kaynağı",
+          k2: "otomasyon", v2: "Stok + Fatura + İK otomatik",
+          k3: "maliyet", v3: "Hata ve fazla stokta düşüş",
+          k4: "gorunurluk", v4: "Anlık kârlılık & nakit akışı",
+          note: "Bir departmanda oluşan işlem aynı saniyede muhasebe, stok, üretim ve yönetici raporlarına yansır; tam gerçek zamanlı görünürlük sağlar."
+        }
+      };
+
+      var tabs = document.querySelectorAll(".sim-tab");
+      var pipeNodes = document.querySelectorAll("#sim-pipeline .pipe-node");
+      var animTimers = [];
+
+      function clearTimers() {
+        animTimers.forEach(function (t) { clearTimeout(t); });
+        animTimers = [];
+      }
+
+      function applyScenario(key) {
+        var data = scenarios[key];
+        if (!data) return;
+
+        document.getElementById("sim-channel-badge").textContent = data.channelBadge;
+        document.getElementById("sim-sender").textContent = data.sender;
+        document.getElementById("sim-channel-tag").textContent = data.channelTag;
+        document.getElementById("sim-message").textContent = data.message;
+        document.getElementById("sim-time").textContent = data.time;
+        document.getElementById("pipe-step-0").textContent = data.pipe0;
+        document.getElementById("pipe-step-1").textContent = data.pipe1;
+        document.getElementById("pipe-step-2").textContent = data.pipe2;
+        document.getElementById("pipe-step-2-state").textContent = data.pipe2State;
+        document.getElementById("sim-status").textContent = data.status;
+
+        document.getElementById("out-k1").textContent = data.k1;
+        document.getElementById("out-v1").textContent = data.v1;
+        document.getElementById("out-k2").textContent = data.k2;
+        document.getElementById("out-v2").textContent = data.v2;
+        document.getElementById("out-k3").textContent = data.k3;
+        document.getElementById("out-v3").textContent = data.v3;
+        document.getElementById("out-k4").textContent = data.k4;
+        document.getElementById("out-v4").textContent = data.v4;
+        document.getElementById("sim-ai-note").textContent = data.note;
+
+        clearTimers();
+        if (reducedMotion) {
+          pipeNodes.forEach(function (n) { n.classList.add("is-active"); });
+          return;
+        }
+
+        pipeNodes.forEach(function (n) { n.classList.remove("is-active"); });
+        pipeNodes.forEach(function (node, idx) {
+          animTimers.push(setTimeout(function () {
+            node.classList.add("is-active");
+          }, 80 + idx * 130));
+        });
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", "false"); });
+          tab.setAttribute("aria-selected", "true");
+          applyScenario(tab.getAttribute("data-scenario"));
+        });
+      });
+
+      /* Clipboard Copy */
+      var emailText = "iletisim@metinruzgar.com";
+      var copyBtn = document.getElementById("copy-email-btn");
+      var feedback = document.getElementById("copy-feedback");
+
+      function copyToClipboard(text, onDone) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(onDone, function () {
+            fallbackCopy(text, onDone);
+          });
+        } else {
+          fallbackCopy(text, onDone);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "absolute";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        try {
+          document.execCommand("copy");
+          onDone();
+        } finally {
+          document.body.removeChild(area);
+        }
+      }
+
+      if (copyBtn && feedback) {
+        copyBtn.addEventListener("click", function () {
+          copyToClipboard(emailText, function () {
+            copyBtn.textContent = "Kopyalandı ✓";
+            feedback.textContent = "E-posta adresi panoya kopyalandı.";
+          });
+        });
+      }
+
+      /* Demo Hesabı Formu -> n8n Webhook */
+      var DEMO_API_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-demo-talep";
+      var CHAT_SEND_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-chat-gonder";
+      var CHAT_POLL_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-chat-mesajlar";
+
+      var demoForm = document.getElementById("demo-form");
+      var demoSubmitBtn = document.getElementById("demo-submit-btn");
+      var demoStatus = document.getElementById("demo-status");
+
+      if (demoForm && demoSubmitBtn && demoStatus) {
+        demoForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var fullName = document.getElementById("demo-fullname").value.trim();
+          var salonName = document.getElementById("demo-salon").value.trim();
+          var phone = document.getElementById("demo-phone").value.trim();
+          var channelPreference = document.getElementById("demo-channel").value;
+          var note = document.getElementById("demo-note").value.trim();
+
+          demoSubmitBtn.disabled = true;
+          demoSubmitBtn.textContent = "Gönderiliyor...";
+          demoStatus.className = "demo-status";
+
+          var payload = {
+            requestId: "demo_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8),
+            fullName: fullName,
+            salonName: salonName,
+            phone: phone,
+            channelPreference: channelPreference,
+            note: note
+          };
+
+          fetch(DEMO_API_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+          })
+            .then(function (res) {
+              return res.json().catch(function () { return {}; }).then(function (data) {
+                return { ok: res.ok, data: data };
+              });
+            })
+            .then(function (result) {
+              if (!result.ok || result.data.ok === false) {
+                throw new Error(result.data.message || "Talebiniz gönderilemedi. Lütfen tekrar deneyin.");
+              }
+              demoStatus.textContent = result.data.message || "Demo hesap talebiniz alındı. Kısa süre içinde sizinle iletişime geçeceğim.";
+              demoStatus.className = "demo-status is-visible is-ok";
+              demoForm.reset();
+            })
+            .catch(function (err) {
+              demoStatus.textContent = err.message || "Bağlantı hatası oluştu. Sağ alttaki canlı sohbetten doğrudan yazabilirsiniz.";
+              demoStatus.className = "demo-status is-visible is-err";
+            })
+            .finally(function () {
+              demoSubmitBtn.disabled = false;
+              demoSubmitBtn.textContent = "Demo Hesabı Talep Et →";
+            });
+        });
+      }
+
+      /* 2-Yönlü Canlı İletişim Widget'ı (Web <-> n8n <-> Telegram) */
+      var STORAGE_KEY = "mr_live_chat_v1";
+      var chatLauncher = document.getElementById("chat-launcher");
+      var chatWidget = document.getElementById("chat-widget");
+      var chatCloseBtn = document.getElementById("chat-close-btn");
+      var chatResetBtn = document.getElementById("chat-reset-btn");
+      var chatMessagesEl = document.getElementById("chat-messages");
+      var chatForm = document.getElementById("chat-form");
+      var chatInput = document.getElementById("chat-input");
+      var chatSendBtn = document.getElementById("chat-send-btn");
+      var chatUnread = document.getElementById("chat-unread");
+      var visitorNameInput = document.getElementById("visitor-name");
+      var visitorPhoneInput = document.getElementById("visitor-phone");
+      var heroOpenChat = document.getElementById("hero-open-chat");
+      var sectionOpenChat = document.getElementById("section-open-chat");
+
+      var pollTimer = null;
+      var pollInFlight = false;
+      var renderedIds = new Set();
+
+      function makeSessionId() {
+        var chars = "abcdefghijklmnopqrstuvwxyz0123456789";
+        var id = "s_";
+        for (var i = 0; i < 16; i++) {
+          id += chars.charAt(Math.floor(Math.random() * chars.length));
+        }
+        return id;
+      }
+
+      function loadChatState() {
+        try {
+          var raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && typeof parsed.sessionId === "string" && parsed.sessionId.length >= 8) {
+              return parsed;
+            }
+          }
+        } catch (e) {}
+        return {
+          sessionId: makeSessionId(),
+          afterId: 0,
+          hasSent: false,
+          unread: 0,
+          visitorName: "",
+          visitorPhone: "",
+          messages: []
+        };
+      }
+
+      var chatState = loadChatState();
+
+      function saveChatState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(chatState));
+        } catch (e) {}
+      }
+
+      function updateUnreadBadge() {
+        if (!chatUnread) return;
+        if (chatState.unread > 0 && chatWidget.hidden) {
+          chatUnread.textContent = String(chatState.unread);
+          chatUnread.hidden = false;
+        } else {
+          chatUnread.textContent = "0";
+          chatUnread.hidden = true;
+        }
+      }
+
+      function renderBubble(msg) {
+        if (msg.id && renderedIds.has(msg.id)) return;
+        if (msg.id) renderedIds.add(msg.id);
+
+        var div = document.createElement("div");
+        if (msg.sender === "visitor") {
+          div.className = "bubble bubble-user";
+          div.textContent = msg.text;
+          if (msg.statusText) {
+            var meta = document.createElement("span");
+            meta.className = "bubble-meta";
+            meta.textContent = msg.statusText;
+            div.appendChild(meta);
+          }
+        } else if (msg.sender === "admin") {
+          div.className = "bubble bubble-admin";
+          var senderLabel = document.createElement("span");
+          senderLabel.className = "bubble-sender";
+          senderLabel.textContent = "Metin Rüzgar";
+          div.appendChild(senderLabel);
+          var txt = document.createElement("span");
+          txt.textContent = msg.text;
+          div.appendChild(txt);
+        } else {
+          div.className = "bubble bubble-bot";
+          div.textContent = msg.text;
+        }
+
+        chatMessagesEl.appendChild(div);
+        chatMessagesEl.scrollTop = chatMessagesEl.scrollHeight;
+        return div;
+      }
+
+      function renderAllMessages() {
+        chatMessagesEl.innerHTML = "";
+        renderedIds = new Set();
+        renderBubble({
+          sender: "bot",
+          text: "Merhaba! Restoran (çok dilli sosyal medya & rezervasyon), kuaför (WhatsApp randevu & ciro paneli) veya ERP panel yönetimi (muhasebe, stok, üretim, satış & İK) hakkında merak ettiklerinizi yazabilirsiniz. Mesajınız doğrudan bana iletilir, yanıtım burada görünür."
+        });
+        (chatState.messages || []).forEach(function (m) {
+          renderBubble(m);
+        });
+      }
+
+      if (visitorNameInput) {
+        visitorNameInput.value = chatState.visitorName || "";
+        visitorNameInput.addEventListener("input", function () {
+          chatState.visitorName = visitorNameInput.value;
+          saveChatState();
+        });
+      }
+
+      if (visitorPhoneInput) {
+        visitorPhoneInput.value = chatState.visitorPhone || "";
+        visitorPhoneInput.addEventListener("input", function () {
+          chatState.visitorPhone = visitorPhoneInput.value;
+          saveChatState();
+        });
+      }
+
+      function pollMessages() {
+        if (pollInFlight || document.hidden || (!chatState.hasSent && chatState.afterId === 0)) return;
+        pollInFlight = true;
+        var url = CHAT_POLL_URL + "?sessionId=" + encodeURIComponent(chatState.sessionId) + "&afterId=" + encodeURIComponent(String(chatState.afterId || 0));
+        fetch(url)
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .then(function (data) {
+            if (!data || !Array.isArray(data.messages)) return;
+            var changed = false;
+            data.messages.forEach(function (m) {
+              if (typeof m.id === "number" && m.id > chatState.afterId) {
+                chatState.afterId = m.id;
+                changed = true;
+              }
+              if (m.sender === "admin" && !renderedIds.has(m.id)) {
+                var item = { id: m.id, sender: "admin", text: m.text };
+                chatState.messages.push(item);
+                renderBubble(item);
+                if (chatWidget.hidden) {
+                  chatState.unread = (chatState.unread || 0) + 1;
+                }
+                changed = true;
+              }
+            });
+            if (changed) {
+              saveChatState();
+              updateUnreadBadge();
+            }
+          })
+          .catch(function () {})
+          .finally(function () {
+            pollInFlight = false;
+          });
+      }
+
+      function ensurePolling() {
+        if (pollTimer) return;
+        if (!chatState.hasSent && chatState.afterId === 0) return;
+        pollTimer = setInterval(pollMessages, 3500);
+      }
+
+      function toggleChat(open) {
+        chatWidget.hidden = !open;
+        chatLauncher.setAttribute("aria-expanded", open ? "true" : "false");
+        if (open) {
+          chatState.unread = 0;
+          saveChatState();
+          updateUnreadBadge();
+          if (chatInput) chatInput.focus();
+          pollMessages();
+        }
+      }
+
+      renderAllMessages();
+      updateUnreadBadge();
+      ensurePolling();
+
+      document.addEventListener("visibilitychange", function () {
+        if (!document.hidden) pollMessages();
+      });
+
+      if (heroOpenChat) {
+        heroOpenChat.addEventListener("click", function () { toggleChat(true); });
+      }
+      if (sectionOpenChat) {
+        sectionOpenChat.addEventListener("click", function () { toggleChat(true); });
+      }
+
+      chatLauncher.addEventListener("click", function () {
+        toggleChat(chatWidget.hidden);
+      });
+
+      chatCloseBtn.addEventListener("click", function () {
+        toggleChat(false);
+      });
+
+      chatResetBtn.addEventListener("click", function () {
+        if (pollTimer) {
+          clearInterval(pollTimer);
+          pollTimer = null;
+        }
+        chatState = {
+          sessionId: makeSessionId(),
+          afterId: 0,
+          hasSent: false,
+          unread: 0,
+          visitorName: visitorNameInput ? visitorNameInput.value : "",
+          visitorPhone: visitorPhoneInput ? visitorPhoneInput.value : "",
+          messages: []
+        };
+        saveChatState();
+        updateUnreadBadge();
+        renderAllMessages();
+      });
+
+      chatForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var text = chatInput.value.trim();
+        if (!text) return;
+
+        chatInput.value = "";
+        chatSendBtn.disabled = true;
+
+        var pendingMsg = { sender: "visitor", text: text, statusText: "Gönderiliyor..." };
+        var bubbleEl = renderBubble(pendingMsg);
+        var metaEl = bubbleEl ? bubbleEl.querySelector(".bubble-meta") : null;
+
+        fetch(CHAT_SEND_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sessionId: chatState.sessionId,
+            visitorName: visitorNameInput ? visitorNameInput.value.trim() : "",
+            visitorPhone: visitorPhoneInput ? visitorPhoneInput.value.trim() : "",
+            text: text
+          })
+        })
+          .then(function (res) {
+            return res.json().catch(function () { return {}; }).then(function (data) {
+              return { ok: res.ok, data: data };
+            });
+          })
+          .then(function (result) {
+            if (!result.ok || result.data.ok === false) {
+              throw new Error(result.data.message || "Gönderilemedi");
+            }
+            if (typeof result.data.id === "number") {
+              renderedIds.add(result.data.id);
+              chatState.afterId = Math.max(chatState.afterId || 0, result.data.id);
+              pendingMsg.id = result.data.id;
+            }
+            pendingMsg.statusText = "İletildi ✓";
+            if (metaEl) metaEl.textContent = "İletildi ✓";
+            chatState.hasSent = true;
+            chatState.messages.push(pendingMsg);
+            saveChatState();
+            ensurePolling();
+          })
+          .catch(function () {
+            if (metaEl) metaEl.textContent = "İletilemedi — tekrar deneyin";
+          })
+          .finally(function () {
+            chatSendBtn.disabled = false;
+            chatInput.focus();
+          });
+      });
+    })();
+  </script>
+</body>
+</html>

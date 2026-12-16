@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="glow1" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121218"/>
+      <stop offset="100%" stop-color="#08080b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#050507"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect x="36" y="36" width="1128" height="558" rx="26" fill="url(#cardBg)" stroke="#27272a" stroke-width="2"/>
+
+  <!-- Brand header -->
+  <rect x="84" y="84" width="44" height="44" rx="12" fill="#0c0c10" stroke="#3f3f46" stroke-width="2"/>
+  <path d="M95 114V98L106 108L117 98V114" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="144" y="113" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Metin Rüzgar · İşletme Otomasyonu</text>
+  <text x="955" y="113" fill="#71717a" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">metinruzgar.com</text>
+
+  <!-- Eyebrow pill -->
+  <rect x="84" y="162" width="600" height="38" rx="19" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="106" y="187" fill="#34d399" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.8">RESTORAN, KUAFÖR OTOMASYONU VE ERP PANEL YÖNETİMİ</text>
+
+  <!-- Main headline -->
+  <text x="84" y="264" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">İşletmenizin 7/24 Çalışan</text>
+  <text x="84" y="324" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700">Dijital Asistanı.</text>
+  <text x="84" y="384" fill="#a1a1aa" font-family="Arial, Helvetica, sans-serif" font-size="22">Çok dilli sosyal medya rezervasyonu, WhatsApp randevu ve tek merkezden ERP yönetimi.</text>
+
+  <!-- Flow diagram -->
+  <rect x="84" y="446" width="320" height="88" rx="16" fill="#121218" stroke="#27272a" stroke-width="2"/>
+  <text x="108" y="482" fill="#fbbf24" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">RESTORAN &amp; KAFE</text>
+  <text x="108" y="512" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Çok Dilli Rezervasyon</text>
+
+  <path d="M420 490H458M448 480L460 490L448 500" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="474" y="446" width="296" height="88" rx="16" fill="#091511" stroke="#34d399" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="498" y="482" fill="#34d399" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">KUAFÖR &amp; BERBER</text>
+  <text x="498" y="512" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">20 sn Randevu &amp; Panel</text>
+
+  <path d="M786 490H824M814 480L826 490L814 500" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="840" y="446" width="276" height="88" rx="16" fill="#121218" stroke="#27272a" stroke-width="2"/>
+  <text x="864" y="482" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">ERP PANEL YÖNETİMİ</text>
+  <text x="864" y="512" fill="#f5f5f7" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Stok, Finans, Üretim &amp; İK</text>
+</svg>
