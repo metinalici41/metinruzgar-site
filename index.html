@@ -1322,6 +1322,50 @@
       color: #fecaca;
     }
 
+    .demo-ready-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .demo-ready-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .demo-ready-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.18);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      color: #6ee7b7;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .demo-ready-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .demo-ready-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .demo-ready-actions .btn {
+      padding: 9px 14px;
+      font-size: 13px;
+    }
+
     /* Footer */
     .site-footer {
       border-top: 1px solid var(--border);
@@ -2411,8 +2455,8 @@
                   <label for="demo-note">Kısa Not (İsteğe Bağlı)</label>
                   <textarea id="demo-note" name="note" rows="2" placeholder="Hedeflediğiniz diller, sosyal medya kanalları, ERP modülleri veya çalışan sayınız hakkında kısa not..."></textarea>
                 </div>
-                <button type="submit" class="btn btn-primary" id="demo-submit-btn" style="width: 100%;">Demo Hesabı Talep Et →</button>
-                <p class="field-note">Talebiniz anında sistemime düşer; demo erişim bilgileriniz belirttiğiniz numaraya iletilir.</p>
+                <button type="submit" class="btn btn-primary" id="demo-submit-btn" style="width: 100%;">30 Dk Canlı Demo Oluştur →</button>
+                <p class="field-note">30 dakika boyunca aktif kalacak özel randevu ekranı ve yönetici paneli linkiniz WhatsApp numaranıza ve bu ekrana anında iletilir.</p>
               </form>
 
               <div class="demo-status" id="demo-status" role="status" aria-live="polite"></div>
@@ -2732,8 +2776,9 @@
           var note = document.getElementById("demo-note").value.trim();
 
           demoSubmitBtn.disabled = true;
-          demoSubmitBtn.textContent = "Gönderiliyor...";
+          demoSubmitBtn.textContent = "30 Dk Demo Hazırlanıyor...";
           demoStatus.className = "demo-status";
+          demoStatus.textContent = "";
 
           var payload = {
             requestId: "demo_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8),
@@ -2743,6 +2788,15 @@
             channelPreference: channelPreference,
             note: note
           };
+
+          function escDemo(str) {
+            return String(str == null ? "" : str)
+              .replace(/&/g, "&amp;")
+              .replace(/</g, "&lt;")
+              .replace(/>/g, "&gt;")
+              .replace(/"/g, "&quot;")
+              .replace(/'/g, "&#39;");
+          }
 
           fetch(DEMO_API_URL, {
             method: "POST",
@@ -2758,7 +2812,47 @@
               if (!result.ok || result.data.ok === false) {
                 throw new Error(result.data.message || "Talebiniz gönderilemedi. Lütfen tekrar deneyin.");
               }
-              demoStatus.textContent = result.data.message || "Demo hesap talebiniz alındı. Kısa süre içinde sizinle iletişime geçeceğim.";
+              var d = result.data;
+              if (d.demoUrl && d.panelUrl) {
+                var expTime = "";
+                try {
+                  if (d.expiresAt) {
+                    expTime = new Date(d.expiresAt).toLocaleTimeString("tr-TR", {
+                      timeZone: "Europe/Istanbul",
+                      hour: "2-digit",
+                      minute: "2-digit"
+                    });
+                  }
+                } catch (_e) {}
+                var waText = d.whatsappSent
+                  ? "WhatsApp hattınıza da gönderildi"
+                  : "Aşağıdaki butonlardan hemen açabilirsiniz";
+                demoStatus.innerHTML =
+                  '<div class="demo-ready-card">' +
+                  '<div class="demo-ready-head">' +
+                  '<span class="demo-ready-badge">⏱️ 30 Dk Canlı Demo Aktif</span>' +
+                  (expTime ? '<span class="demo-ready-meta">Bitiş saati: <strong>' + escDemo(expTime) + '</strong></span>' : '') +
+                  '</div>' +
+                  '<div><strong>' + escDemo(d.salonName || salonName) + '</strong> için demo ortamınız hazır. ' + escDemo(waText) + '.</div>' +
+                  '<div class="demo-ready-actions">' +
+                  '<a class="btn btn-primary" href="' + escDemo(d.demoUrl) + '" target="_blank" rel="noopener noreferrer">Randevu Ekranını Aç →</a>' +
+                  '<a class="btn btn-glass" href="' + escDemo(d.panelUrl) + '" target="_blank" rel="noopener noreferrer">Yönetici Paneline Geç →</a>' +
+                  '<button type="button" class="btn-copy" id="copy-demo-url-btn">Linki Kopyala</button>' +
+                  '</div>' +
+                  '</div>';
+                var copyBtn = document.getElementById("copy-demo-url-btn");
+                if (copyBtn) {
+                  copyBtn.addEventListener("click", function () {
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                      navigator.clipboard.writeText(d.demoUrl).then(function () {
+                        copyBtn.textContent = "Kopyalandı ✓";
+                      }).catch(function () {});
+                    }
+                  });
+                }
+              } else {
+                demoStatus.textContent = d.message || "Demo hesap talebiniz alındı. Kısa süre içinde sizinle iletişime geçeceğim.";
+              }
               demoStatus.className = "demo-status is-visible is-ok";
               demoForm.reset();
             })
@@ -2768,7 +2862,7 @@
             })
             .finally(function () {
               demoSubmitBtn.disabled = false;
-              demoSubmitBtn.textContent = "Demo Hesabı Talep Et →";
+              demoSubmitBtn.textContent = "30 Dk Canlı Demo Oluştur →";
             });
         });
       }
