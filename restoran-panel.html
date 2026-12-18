@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Metin Rüzgar | Restoran Masa &amp; Yönetici Kontrol Paneli Demosu</title>
+  <meta name="description" content="Çok dilli rezervasyonların Türkçe özeti, canlı masa planı, No-Show teyit ve Google Yorum kalkanı restoran yönetici paneli demosu." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#07110d" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="metinruzgar.com" />
+  <meta property="og:title" content="Metin Rüzgar | Restoran Masa &amp; Yönetici Kontrol Paneli Demosu" />
+  <meta property="og:description" content="Yabancı dillerde gelen restoran rezervasyonlarını Türkçe özetle, canlı masalarla ve sıfır komisyonla yönetin." />
+  <meta property="og:url" content="https://metinruzgar.com/restoran-panel" />
+  <meta property="og:image" content="https://metinruzgar.com/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/restoran-demo.css?v=20261218a" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main class="shell">
+    <header class="card hero-header">
+      <div class="brand-row">
+        <div id="panelBrandInitials" class="brand-initials">MR</div>
+        <div>
+          <h1 id="panelSalonTitle" class="hero-title">Restoran Yönetici Paneli</h1>
+          <div id="panelSubText" class="hero-sub">Yabancı Misafir Talepleri Türkçe Özetle Düşer · Müşteri Verisi %100 Sizde</div>
+        </div>
+      </div>
+      <div class="header-badges">
+        <button type="button" id="toggleFullBtn" class="btn btn-ghost btn-sm">Rezervasyona Açık</button>
+        <button type="button" id="openMenusBtn" class="btn btn-ghost btn-sm">Menü &amp; Fiyatlar</button>
+        <a id="backToDemoBtn" href="/restoran-demo?preview=1" class="btn btn-amber btn-sm">Misafir Ekranı →</a>
+      </div>
+    </header>
+
+    <!-- 4 KPI Cards (Starts cleanly at 0) -->
+    <section class="kpi-grid" aria-label="Özet metrikler">
+      <div class="kpi-card primary">
+        <div class="kpi-label">Kurtarılan / Beklenen Masa Cirosu</div>
+        <div id="kpiCiroVal" class="kpi-value">0 ₺</div>
+        <div id="kpiCiroSub" class="kpi-sub">0 aktif rezervasyon · %0 komisyon</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Toplam Misafir &amp; Masa</div>
+        <div id="kpiGuestsVal" class="kpi-value">0 misafir</div>
+        <div id="kpiGuestsSub" class="kpi-sub">0 / 8 masa rezerve</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Sosyal Medya &amp; Çok Dilli Akış</div>
+        <div id="kpiChannelsVal" class="kpi-value">0 kanal</div>
+        <div id="kpiChannelsSub" class="kpi-sub">Henüz çok dilli talep yok</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">No-Show &amp; İtibar Kalkanı</div>
+        <div id="kpiShieldVal" class="kpi-value">0 teyitli</div>
+        <div id="kpiShieldSub" class="kpi-sub">İptal / Gelmedi: 0</div>
+      </div>
+    </section>
+
+    <!-- Live Table Plan & Area/Menu Breakdown -->
+    <section class="panel-split">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px;">
+          <div>
+            <div class="section-label" style="margin-bottom:2px;">Canlı Masa &amp; Bölge Planı</div>
+            <div style="font-size:12.5px; color:var(--muted);">Teras, Bahçe ve İç Mekan masalarının anlık doluluk durumu</div>
+          </div>
+          <div id="areaFilterRow" class="chip-row" style="margin:0;">
+            <button type="button" class="chip-btn active" data-area="">Tümü</button>
+            <button type="button" class="chip-btn" data-area="Teras">Teras</button>
+            <button type="button" class="chip-btn" data-area="Bahçe">Bahçe</button>
+            <button type="button" class="chip-btn" data-area="İç Mekan">İç Mekan</button>
+          </div>
+        </div>
+        <div id="tablePlanGrid" class="table-grid"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-label">Seçilen Bölge, Kanal &amp; Ön Menü Dağılımı</div>
+        <div id="breakdownWrap" class="kv-list">
+          <div class="empty-state">
+            Henüz seçilmiş rezervasyon yok. Misafir ekranından oluşturduğunuz rezervasyonların bölge, kanal/dil ve ön menü cirosu burada anlık hesaplanır.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Turkish Translated Reservations List -->
+    <section class="card">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px;">
+        <div>
+          <div class="section-label" style="margin-bottom:2px;">Türkçe Rezervasyon &amp; İşlem Geçmişi</div>
+          <div id="resCountHint" style="font-size:12.5px; color:var(--muted);">0 kayıt · Yabancı dillerdeki mesajlar otomatik Türkçe özetlenir</div>
+        </div>
+        <button type="button" id="refreshPanelBtn" class="btn btn-ghost btn-sm">Yenile</button>
+      </div>
+      <div id="reservationsList" class="res-list"></div>
+    </section>
+  </main>
+
+  <!-- Reservation Edit Modal -->
+  <div id="editResModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="editResTitle">
+    <div class="modal-backdrop" id="editResBackdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="editResTitle">Rezervasyonu Düzenle</h3>
+        <button type="button" id="editResClose" class="icon-close" aria-label="Kapat">&times;</button>
+      </div>
+      <form id="editResForm">
+        <div class="field">
+          <label for="editStatusSelect">Durum</label>
+          <select id="editStatusSelect">
+            <option value="confirmed">Onaylı (Bekliyor)</option>
+            <option value="teyitli">Teyitlendi (Geliyor ✓)</option>
+            <option value="completed">Tamamlandı</option>
+            <option value="cancelled">İptal Edildi</option>
+            <option value="no_show">Gelmedi (No-Show)</option>
+          </select>
+        </div>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="editAreaSelect">Bölge</label>
+            <select id="editAreaSelect">
+              <option value="Teras">Teras</option>
+              <option value="Bahçe">Bahçe</option>
+              <option value="İç Mekan">İç Mekan</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="editPriceInput">Toplam Tutar (₺)</label>
+            <input id="editPriceInput" type="number" min="0" step="10" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="editNoteInput">Yönetici Notu</label>
+          <input id="editNoteInput" type="text" maxlength="200" placeholder="Özel masa veya ikram notu..." />
+        </div>
+        <div style="display:flex; gap:10px; justify-content:flex-end;">
+          <button type="button" id="editResCancel" class="btn btn-ghost">Vazgeç</button>
+          <button type="submit" class="btn btn-primary">Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Google Review Shield Simulation Modal -->
+  <div id="reviewModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <div class="modal-backdrop" id="reviewBackdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="reviewModalTitle">Yemek Sonrası Google Yorum Kalkanı</h3>
+        <button type="button" id="reviewClose" class="icon-close" aria-label="Kapat">&times;</button>
+      </div>
+      <p id="reviewModalMeta" style="font-size:13px; color:var(--muted); margin-top:0;"></p>
+      <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+        <button type="button" id="simHappyBtn" class="btn btn-primary btn-sm">5★ Memnun Misafiri Test Et</button>
+        <button type="button" id="simUnhappyBtn" class="btn btn-danger btn-sm">2★ Şikayetçi Misafiri Test Et</button>
+      </div>
+      <div id="reviewSimOutput" class="tr-summary-box hidden"></div>
+    </div>
+  </div>
+
+  <!-- Menu & Prices Modal -->
+  <div id="menusModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="menusModalTitle">
+    <div class="modal-backdrop" id="menusBackdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <h3 id="menusModalTitle">Ön Menü &amp; Kişi Başı Fiyatlar</h3>
+        <button type="button" id="menusClose" class="icon-close" aria-label="Kapat">&times;</button>
+      </div>
+      <div id="menusManageList" class="res-list"></div>
+    </div>
+  </div>
+
+  <script src="/restoran-session.js?v=20261218a"></script>
+  <script src="/restoran-panel.js?v=20261218a"></script>
+</body>
+</html>

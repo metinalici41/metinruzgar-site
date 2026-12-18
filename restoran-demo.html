@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Metin Rüzgar | Çok Dilli Restoran Rezervasyon Demosu</title>
+  <meta name="description" content="Instagram DM, WhatsApp ve Web üzerinden çok dilli otomatik restoran masa rezervasyonu ve ön menü seçimi canlı demosu." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#07110d" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="metinruzgar.com" />
+  <meta property="og:title" content="Metin Rüzgar | Çok Dilli Restoran Rezervasyon Demosu" />
+  <meta property="og:description" content="Yabancı misafire kendi dilinde anında yanıt ve otomatik masa rezervasyonu; yöneticiye Türkçe özet." />
+  <meta property="og:url" content="https://metinruzgar.com/restoran-demo" />
+  <meta property="og:image" content="https://metinruzgar.com/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/restoran-demo.css?v=20261218a" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <main class="shell">
+    <header class="card hero-header">
+      <div class="brand-row">
+        <div id="restBrandInitials" class="brand-initials">MR</div>
+        <div>
+          <h1 id="restSalonTitle" class="hero-title">Canlı Restoran Demosu</h1>
+          <div class="hero-sub">Çok Dilli Sosyal Medya &amp; WhatsApp Rezervasyon Akışı · %0 Komisyon</div>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span id="restOpenBadge" class="pill-badge is-open">Rezervasyona Açık</span>
+        <span class="pill-badge is-amber">İki Dilli Köprü Aktif</span>
+        <a id="topPanelLink" href="/restoran-panel?preview=1" class="btn btn-ghost btn-sm">Masa Yönetici Paneli →</a>
+      </div>
+    </header>
+
+    <div class="mode-tabs" role="tablist" aria-label="Demo görünüm modu">
+      <button type="button" class="mode-tab active" data-mode="social" role="tab" aria-selected="true">Çok Dilli Sosyal Medya &amp; WhatsApp Asistanı</button>
+      <button type="button" class="mode-tab" data-mode="direct" role="tab" aria-selected="false">Hızlı Masa &amp; Ön Menü Rezervasyon Ekranı</button>
+    </div>
+
+    <!-- ==================== TAB 1: ÇOK DİLLİ SOSYAL MEDYA & WHATSAPP ASİSTANI ==================== -->
+    <section id="tabSocial" class="demo-grid">
+      <div class="card">
+        <div class="section-label">Misafir Kanalı</div>
+        <div id="channelRow" class="chip-row" role="group" aria-label="Kanal seçimi">
+          <button type="button" class="chip-btn active" data-channel="instagram">Instagram DM</button>
+          <button type="button" class="chip-btn" data-channel="whatsapp">WhatsApp</button>
+          <button type="button" class="chip-btn" data-channel="reels_dm">IG Reels Yorum → DM ("MENÜ")</button>
+        </div>
+
+        <div class="section-label">Misafir Dili (Otomatik Algılama)</div>
+        <div id="langRow" class="chip-row" role="group" aria-label="Misafir dili">
+          <button type="button" class="chip-btn amber active" data-lang="en">🇬🇧 English</button>
+          <button type="button" class="chip-btn amber" data-lang="ar">🇸🇦 العربية</button>
+          <button type="button" class="chip-btn amber" data-lang="ru">🇷🇺 Русский</button>
+          <button type="button" class="chip-btn amber" data-lang="de">🇩🇪 Deutsch</button>
+          <button type="button" class="chip-btn amber" data-lang="tr">🇹🇷 Türkçe</button>
+        </div>
+
+        <form id="socialBookingForm">
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="socDateInput">Tarih</label>
+              <select id="socDateInput"></select>
+            </div>
+            <div class="field">
+              <label for="socGuestsInput">Kişi Sayısı</label>
+              <select id="socGuestsInput">
+                <option value="2">2 Kişi</option>
+                <option value="4" selected>4 Kişi</option>
+                <option value="6">6 Kişi</option>
+                <option value="8">8 Kişi (Grup)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="socAreaInput">Masa Bölgesi</label>
+              <select id="socAreaInput">
+                <option value="Teras">Teras</option>
+                <option value="Bahçe">Bahçe</option>
+                <option value="İç Mekan">İç Mekan</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="socMenuInput">Ön Menü Seçimi (Opsiyonel)</label>
+              <select id="socMenuInput"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Saat Seçimi (Canlı Masa Müsaitliği)</label>
+            <div id="socSlotGrid" class="slot-grid"></div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="socGuestName">Misafir Adı Soyadı</label>
+              <input id="socGuestName" type="text" required placeholder="Örn. Oliver Smith" />
+            </div>
+            <div class="field">
+              <label for="socGuestPhone">Telefon Numarası</label>
+              <input id="socGuestPhone" type="tel" required placeholder="+90 5XX XXX XX XX" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="socMessageInput">Misafirin Gönderdiği Mesaj (Düzenlenebilir)</label>
+            <textarea id="socMessageInput" rows="3" dir="auto" required></textarea>
+          </div>
+
+          <div id="socFormError" class="alert-err hidden"></div>
+
+          <button type="submit" id="socSubmitBtn" class="btn btn-amber" style="width: 100%;">
+            Mesajı Gönder &amp; Otomatik Rezervasyon Oluştur →
+          </button>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="section-label">Canlı İki Dilli Sohbet &amp; Türkçe Yönetici Özeti</div>
+        <div id="socialOutputEmpty" class="empty-state">
+          Sol taraftan bir dil (örneğin İngilizce veya Arapça) ve masa bilgileri seçip mesajı gönderdiğinizde:
+          <br><br>
+          1) Misafire <strong>kendi dilinde</strong> menü açıklaması, helal veya alerjen bilgisi ve masa onay kodu gider.<br>
+          2) İşletmenizin yönetici paneline tüm kayıt ve özel notlar <strong>otomatik Türkçe özet</strong> olarak düşer.
+        </div>
+
+        <div id="socialOutputWrap" class="chat-box hidden">
+          <div id="guestBubble" class="bubble guest">
+            <div class="bubble-meta">
+              <span id="guestBubbleMeta">Instagram DM · Misafir</span>
+              <span id="guestBubbleLang">English</span>
+            </div>
+            <div id="guestBubbleBody" dir="auto"></div>
+          </div>
+
+          <div id="assistantBubble" class="bubble assistant">
+            <div class="bubble-meta">
+              <span id="assistantBubbleMeta">7/24 Dijital Asistan Yanıtı</span>
+              <span id="assistantBubbleCode">#RZ-00000</span>
+            </div>
+            <div id="assistantBubbleBody" dir="auto"></div>
+          </div>
+
+          <div class="tr-summary-box">
+            <h3>Yönetici Paneline Türkçe Düşen Kayıt</h3>
+            <div id="trSummaryKv" class="kv-list"></div>
+          </div>
+
+          <a id="socGoPanelBtn" href="/restoran-panel?preview=1" class="btn btn-primary" style="width: 100%;">
+            Masa Yönetici Paneline Geç (Türkçe Özeti Gör) →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: HIZLI MASA & ÖN MENÜ REZERVASYON EKRANI ==================== -->
+    <section id="tabDirect" class="demo-grid hidden">
+      <div class="card">
+        <div class="section-label">Komisyonsuz Doğrudan Rezervasyon</div>
+        <form id="directBookingForm">
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="dirDateInput">Tarih</label>
+              <select id="dirDateInput"></select>
+            </div>
+            <div class="field">
+              <label for="dirGuestsInput">Kişi Sayısı</label>
+              <select id="dirGuestsInput">
+                <option value="2">2 Kişi</option>
+                <option value="4" selected>4 Kişi</option>
+                <option value="6">6 Kişi</option>
+                <option value="8">8 Kişi</option>
+                <option value="10">10 Kişi (Grup)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="dirAreaInput">Masa Bölgesi</label>
+              <select id="dirAreaInput">
+                <option value="Teras">Teras</option>
+                <option value="Bahçe">Bahçe</option>
+                <option value="İç Mekan">İç Mekan</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="dirMenuInput">Ön Menü / Set Seçimi</label>
+              <select id="dirMenuInput"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Saat Seçimi</label>
+            <div id="dirSlotGrid" class="slot-grid"></div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="field">
+              <label for="dirGuestName">Ad Soyad</label>
+              <input id="dirGuestName" type="text" required placeholder="Adınız Soyadınız" />
+            </div>
+            <div class="field">
+              <label for="dirGuestPhone">WhatsApp / Telefon</label>
+              <input id="dirGuestPhone" type="tel" required placeholder="05XX XXX XX XX" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="dirGuestNote">Özel İstek / Alerjen Notu</label>
+            <input id="dirGuestNote" type="text" maxlength="160" placeholder="Örn. Cam kenarı, glutensiz tatlı, doğum günü..." />
+          </div>
+
+          <div id="dirFormError" class="alert-err hidden"></div>
+
+          <button type="submit" id="dirSubmitBtn" class="btn btn-primary" style="width: 100%;">
+            Rezervasyonu Onayla &amp; Masa Ayırt →
+          </button>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="section-label">Rezervasyon Onay Kartı</div>
+        <div id="dirReceiptEmpty" class="empty-state">
+          Masa bölgesi, saat, ön menü ve iletişim bilgilerinizi onayladığınızda 5 haneli masa onay kartınız burada oluşur ve yönetici paneline anında yansır.
+        </div>
+
+        <div id="dirReceiptWrap" class="chat-box hidden">
+          <div class="tr-summary-box" style="background: rgba(16, 185, 129, 0.1); border-color: rgba(52, 211, 153, 0.4);">
+            <h3 style="color: #6ee7b7;">Masa Rezervasyonunuz Onaylandı ✓</h3>
+            <div id="dirReceiptKv" class="kv-list"></div>
+          </div>
+          <p style="font-size: 13px; color: var(--muted); margin: 0;">
+            Rezervasyondan 3 saat önce misafire WhatsApp üzerinden otomatik <strong>Tek Dokunuş Teyit</strong> mesajı iletilir; böylece boş masa kaybı yaşanmaz.
+          </p>
+          <a id="dirGoPanelBtn" href="/restoran-panel?preview=1" class="btn btn-amber" style="width: 100%;">
+            Masa Yönetici Paneline Geç →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/restoran-session.js?v=20261218a"></script>
+  <script src="/restoran-app.js?v=20261218a"></script>
+</body>
+</html>

@@ -1366,6 +1366,177 @@
       font-size: 13px;
     }
 
+    /* Kayıp Ciro & ROI Hesaplayıcı */
+    .roi-shell {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 860px) {
+      .roi-shell {
+        grid-template-columns: 1.05fr 0.95fr;
+      }
+    }
+
+    .roi-sector-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 5px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--border);
+    }
+
+    .roi-sector-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .roi-sector-btn.is-active {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+
+    .roi-sector-btn[data-roi-sector="kuafor"].is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .roi-sliders {
+      display: grid;
+      gap: 18px;
+    }
+
+    .roi-slider-group {
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: rgba(0, 0, 0, 0.34);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .roi-slider-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .roi-slider-head label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--heading);
+      line-height: 1.4;
+    }
+
+    .roi-val {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--amber);
+      white-space: nowrap;
+    }
+
+    .roi-range {
+      width: 100%;
+      accent-color: #fbbf24;
+      cursor: pointer;
+      height: 6px;
+    }
+
+    .roi-slider-scale {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .roi-results {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .roi-stat {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.38);
+    }
+
+    .roi-stat.is-loss {
+      border-color: rgba(251, 191, 36, 0.35);
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.1) 0%, rgba(248, 113, 113, 0.08) 100%);
+    }
+
+    .roi-stat.is-gain {
+      border-color: var(--accent-border);
+      background: linear-gradient(135deg, rgba(52, 211, 153, 0.14) 0%, rgba(16, 185, 129, 0.05) 100%);
+    }
+
+    .roi-stat-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .roi-stat.is-loss .roi-stat-kicker {
+      color: var(--amber);
+    }
+
+    .roi-stat.is-gain .roi-stat-kicker {
+      color: var(--accent);
+    }
+
+    .roi-stat-num {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--heading);
+    }
+
+    .roi-stat.is-gain .roi-stat-num {
+      color: #6ee7b7;
+    }
+
+    .roi-stat-sub {
+      margin-top: 6px;
+      font-size: 13px;
+      color: #d4d4d8;
+      line-height: 1.45;
+    }
+
+    .roi-anchor-box {
+      padding: 13px 15px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+      color: #d4d4d8;
+      line-height: 1.5;
+    }
+
     /* Footer */
     .site-footer {
       border-top: 1px solid var(--border);
@@ -1734,6 +1905,7 @@
       </a>
 
       <div class="nav-links">
+        <a href="#kayip-ciro">Kayıp Hesapla</a>
         <a href="#cozumler">Çözümler</a>
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
@@ -1741,7 +1913,7 @@
         <a href="#kurulum">Süreç</a>
       </div>
 
-      <a class="nav-cta" href="#demo-hesap">Demo Talep Et</a>
+      <a class="nav-cta" href="#demo-hesap">30 Dk Canlı Demo</a>
     </nav>
   </header>
 
@@ -1751,33 +1923,33 @@
         <div class="hero-copy">
           <div class="hero-badge">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>İşletmeler İçin Dijital Otomasyon &amp; ERP Çözümleri</span>
+            <span>Komisyonsuz · Müşteri Verisi %100 Sizde · 7/24 Aktif</span>
           </div>
-          <h1>İşletmenizin 7/24 Çalışan Dijital Asistanı.</h1>
+          <h1>Cevapsız Kalan Her Telefon Ve Mesaj Rakibe Giden Masadır.</h1>
           <p class="hero-lead">
-            Kuaför salonlarınız ve restoranlarınız için asistanınız; müşterilerinizi istediği dilde karşılar, otomatik rezervasyon oluşturur ve tüm süreçlerinizi işletmenizin kendi markasıyla 7/24 kesintisiz yürütür.
+            Cuma akşamı yoğunlukta açılmayan telefonlar, Instagram DM kutusunda unutulan yabancı turist mesajları ve gelmeyen rezervasyonlar her ay cironuzu eritir. Kuaför salonlarınız ve restoranlarınız için dijital asistanınız; müşterilerinizi istediği dilde karşılar, otomatik rezervasyon oluşturur ve sıfır komisyonla kendi markanız altında 7/24 kesintisiz çalışır.
           </p>
           <div class="proof-chips">
             <span class="proof-chip">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Restoran: Çok Dilli Sosyal Medya &amp; Rezervasyon
+              Rezervasyon Başı %0 Komisyon · Müşteri Verisi Sizde
             </span>
             <span class="proof-chip">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Kuaför: 20 sn Web Randevu &amp; Cep Paneli
+              Turiste Kendi Dilinde Yanıt · Yöneticiye Türkçe Özet
             </span>
             <span class="proof-chip">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              ERP: Muhasebe, Stok, Üretim, Satış &amp; İK
+              Otomatik WhatsApp Teyidi İle Boş Masa Kaybına Son
             </span>
             <span class="proof-chip">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              7/24 Otomatik Yanıt &amp; Hatırlatma
+              Kendi İşletme Adınızla 30 Dk Canlı Deneme
             </span>
           </div>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#demo-hesap">Demo Hesabı Talep Et →</a>
-            <button type="button" class="btn btn-glass" id="hero-open-chat">Canlı Soru Sor</button>
+            <a class="btn btn-primary" href="#kayip-ciro">Aylık Kayıp Cironuzu Hesaplayın →</a>
+            <a class="btn btn-glass" href="#demo-hesap">30 Dk Canlı Demo Aç</a>
           </div>
         </div>
 
@@ -1799,6 +1971,79 @@
           </div>
 
           <div class="video-caption">Canlı Uygulama Örneği · Kuaför &amp; Berber Otomasyonu</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kayip-ciro" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag is-amber">Kayıp Ciro Ve Kazanç Hesaplayıcı</div>
+          <h2>Açılmayan Telefonlar, Unutulan Mesajlar Ve Gelmeyen Masalar Ayda Kaç TL Kaybettiriyor?</h2>
+          <p>İşletmenizin haftalık ortalama rakamlarını seçin; her ay fark etmeden kaçırdığınız ciroyu ve otomasyonla kasada tutacağınız net geliri anında görün.</p>
+        </div>
+
+        <div class="bento-card">
+          <div class="roi-shell">
+            <div>
+              <div class="roi-sector-tabs" role="tablist" aria-label="Sektör seçimi">
+                <button type="button" class="roi-sector-btn is-active" data-roi-sector="restoran" role="tab" aria-selected="true">Restoran &amp; Kafe</button>
+                <button type="button" class="roi-sector-btn" data-roi-sector="kuafor" role="tab" aria-selected="false">Kuaför &amp; Berber</button>
+              </div>
+
+              <div class="roi-sliders">
+                <div class="roi-slider-group">
+                  <div class="roi-slider-head">
+                    <label for="roi-missed" id="roi-missed-label">Haftalık Cevapsız Telefon &amp; Unutulan IG/WhatsApp Mesajı</label>
+                    <span class="roi-val" id="roi-missed-val">12 talep</span>
+                  </div>
+                  <input id="roi-missed" class="roi-range" type="range" min="2" max="80" step="1" value="12">
+                  <div class="roi-slider-scale"><span>2 / hafta</span><span>80 / hafta</span></div>
+                </div>
+
+                <div class="roi-slider-group">
+                  <div class="roi-slider-head">
+                    <label for="roi-noshow" id="roi-noshow-label">Haftalık Rezervasyon Yapıp Gelmeyen (No-Show) Masa</label>
+                    <span class="roi-val" id="roi-noshow-val">5 masa</span>
+                  </div>
+                  <input id="roi-noshow" class="roi-range" type="range" min="0" max="40" step="1" value="5">
+                  <div class="roi-slider-scale"><span>0 / hafta</span><span>40 / hafta</span></div>
+                </div>
+
+                <div class="roi-slider-group">
+                  <div class="roi-slider-head">
+                    <label for="roi-ticket" id="roi-ticket-label">Ortalama Masa Hesabı</label>
+                    <span class="roi-val" id="roi-ticket-val">2.500 ₺</span>
+                  </div>
+                  <input id="roi-ticket" class="roi-range" type="range" min="500" max="15000" step="250" value="2500">
+                  <div class="roi-slider-scale"><span id="roi-ticket-min">500 ₺</span><span id="roi-ticket-max">15.000 ₺</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="roi-results">
+              <div class="roi-stat is-loss">
+                <div class="roi-stat-kicker">Tahmini Aylık Kaçan Ciro</div>
+                <div class="roi-stat-num" id="roi-loss-num">130.000 ₺</div>
+                <div class="roi-stat-sub" id="roi-loss-sub">Yoğun saatte açılmayan telefonlar, cevapsız DM'ler ve boş kalan masaların aylık toplam kaybı</div>
+              </div>
+
+              <div class="roi-stat is-gain">
+                <div class="roi-stat-kicker">Otomasyon İle Aylık Kurtarılabilir Gelir</div>
+                <div class="roi-stat-num" id="roi-gain-num">100.250 ₺</div>
+                <div class="roi-stat-sub" id="roi-gain-sub">Yıllık ~1.203.000 ₺ ek ciro · Ayda ~40 kurtarılan masa</div>
+              </div>
+
+              <div class="roi-anchor-box">
+                <strong style="color: var(--heading);">Komisyon Kesintisi: 0 ₺ · Müşteri Verisi %100 Sizde</strong><br>
+                Sabit aylık sistem bedeli, yalnızca kurtardığınız 1–2 masanın hesabından daha düşüktür; geri kalan tüm kazanç doğrudan kasanızda kalır.
+              </div>
+
+              <button type="button" class="btn btn-primary" id="roi-cta-btn" style="width: 100%; justify-content: center;">
+                Bu Kaybı Durdurun: 30 Dk Canlı Demoyu Başlatın →
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1900,8 +2145,8 @@
       <div class="container">
         <div class="section-header">
           <div class="section-tag is-amber">Restoran &amp; Kafe Otomasyonu</div>
-          <h2>Sosyal Medyadan Gelen Her Misafire Kendi Dilinde Anında Yanıt Ve Otomatik Rezervasyon</h2>
-          <p>Yoğun servis saatlerinde veya mesai dışında gelen mesajlar cevapsız kalmaz. Sistem, sosyal medya ve WhatsApp kanallarınızı tek merkezden yönetir.</p>
+          <h2>Instagram DM'de Unutulan Turist Mesajlarını Ve Cevapsız Telefonları Dolu Masaya Çevirin</h2>
+          <p>Cuma akşamı yoğun serviste açılmayan her telefon ve mesaj kutusunda bekleyen her yabancı turist sorusu doğrudan rakibe gider. Sistem tüm kanallarınızı sıfır komisyonla 7/24 dolu masaya dönüştürür.</p>
         </div>
 
         <div class="bento-grid">
@@ -1912,24 +2157,24 @@
                   <path d="M7 10h10M7 14h6m-8 6l1.5-4.5A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.5-.8L5 20z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Sosyal Medya Ve Mesaj Kanallarında 7/24 Akıllı Karşılama</h3>
-              <p>Instagram DM, Facebook Messenger ve WhatsApp'tan gelen menü, fiyat, alerjen/içerik, otopark, konum ve çalışma saati sorularını işletmenizin güncel bilgilerine göre saniyeler içinde yanıtlar.</p>
+              <h3 style="margin-top: 16px;">Reels Yorumundan Ve Sosyal Medya DM'lerinden Anında Masa Kaydı</h3>
+              <p>Gönderilerinize veya Reels videolarınıza "Menü" ya da "Yer Var Mı" yazan misafire saniyesinde DM atar; WhatsApp ve Instagram mesajlarını 7/24 karşılayıp masayı doldurur.</p>
             </div>
             <div class="micro-steps">
               <div class="micro-step">
                 <span class="micro-num">ÇOKLU KANAL</span>
-                <strong>Sosyal Medya &amp; WhatsApp</strong>
-                <span>Instagram DM, Facebook Messenger ve WhatsApp talepleri tek akışta kesintisiz karşılanır.</span>
+                <strong>Instagram, WhatsApp &amp; Telefon</strong>
+                <span>Cuma akşamı yoğunluğunda dahi hiçbir mesaj veya çağrı cevapsız kalmaz; tüm talepler tek masa takvimine işlenir.</span>
               </div>
               <div class="micro-step">
-                <span class="micro-num">ANINDA BİLGİ</span>
-                <strong>Menü, Konum &amp; Kurallar</strong>
-                <span>Güncel QR menü linki, yol tarifi, servis saatleri, helal/vegan seçenekler ve özel gün bilgisi hatasız paylaşılır.</span>
+                <span class="micro-num">YORUMDAN MASAYA</span>
+                <strong>Otomatik Menü Ve Rezervasyon</strong>
+                <span>Reels veya gönderi altına yazan misafirlerin özel mesaj kutusuna güncel menü, alerjen bilgisi ve hızlı masa rezervasyonu düşer.</span>
               </div>
               <div class="micro-step">
-                <span class="micro-num">AKILLI YÖNLENDİRME</span>
-                <strong>Özel Talepler Yöneticiye</strong>
-                <span>Kalabalık grup, doğum günü organizasyonu veya özel masa isteklerinde ekibinize anında bildirim düşer.</span>
+                <span class="micro-num">ÖN MENÜ SEÇİMİ</span>
+                <strong>Grup Ve Set Menü Siparişi</strong>
+                <span>Kalabalık gruplar rezervasyon anında set menüsünü seçer; mutfağınız önceden hazırlanır, masa başı ciro yükselir.</span>
               </div>
             </div>
           </article>
@@ -1942,8 +2187,8 @@
                   <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" stroke="currentColor" stroke-width="1.6"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">İstenilen Her Dilde Doğal İletişim</h3>
-              <p>Turist ve yabancı misafirler hangi dilde yazarsa yazsın sistem dili otomatik algılar ve aynı dilde akıcı, kurumsal bir dille yanıt verir.</p>
+              <h3 style="margin-top: 16px;">Turiste Kendi Dilinde Yanıt, Yöneticiye Türkçe Özet</h3>
+              <p>Garsonunuz yabancı dil bilmese bile turist misafirler menüyü ve helal veya glutensiz detayları kendi dilinde anlar; masada en ucuz değil en doğru seçimi yapar.</p>
               <div class="lang-pills" aria-label="Desteklenen diller">
                 <span class="lang-pill">Türkçe</span>
                 <span class="lang-pill">English</span>
@@ -1956,15 +2201,15 @@
               <ul class="feature-list">
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Otomatik dil algılama ve aynı dilde doğal, sıcak yanıt</span>
+                  <span>Arapça sağdan sola hizalama dahil tüm dillerde doğal ve hızlı yanıt</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Menü ve rezervasyon onayının misafirin kendi dilinde iletilmesi</span>
+                  <span>Yabancı dillerdeki tüm not ve alerjen taleplerinin panelinize Türkçe düşmesi</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>İşletme paneline ve yöneticiye kayıtların Türkçe özetle düşmesi</span>
+                  <span>10+ kişilik VIP gruplarda yöneticiye anlık Türkçe onay bildirimi</span>
                 </li>
               </ul>
             </div>
@@ -1978,20 +2223,20 @@
                   <path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Otomatik Masa Rezervasyonu</h3>
-              <p>Sohbet akışı içinde eksik bilgileri kibarca tamamlayarak masa rezervasyonunu doğrudan takvime işler.</p>
+              <h3 style="margin-top: 16px;">No-Show Kalkanı Ve Google Yorum Motoru</h3>
+              <p>Boş kalan masa ve olumsuz yorum sürprizlerini yemek öncesi teyit ve yemek sonrası memnuniyet filtresiyle önleyin.</p>
               <ul class="feature-list">
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Kişi sayısı, tarih, saat, iç/dış mekan ve özel notların toplanması</span>
+                  <span>Randevudan 3 saat önce misafirin kendi dilinde tek dokunuş teyit mesajı</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Kapasite ve servis saatine göre çakışmasız rezervasyon kaydı</span>
+                  <span>Yemek sonrası 4-5 yıldız verenleri doğrudan Google Haritalar yorumuna yönlendirme</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span>Rezervasyon öncesi otomatik hatırlatma ve tek tık teyit/iptal</span>
+                  <span>Memnuniyetsiz geri bildirimleri herkese açmadan anında yöneticiye iletme</span>
                 </li>
               </ul>
             </div>
@@ -2005,22 +2250,25 @@
                   <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Operasyon Kontrolü Ve Sıfır Kayıp Rezervasyon</h3>
-              <p>Otomasyon misafir iletişimini kesintisiz yürütürken, salon ve masa kapasitesi kontrolü her an sizin elinizde kalır.</p>
+              <h3 style="margin-top: 16px;">Komisyonsuz Sistem Ve Müşteri Verisi %100 Sizde</h3>
+              <p>Kişi başı kuver komisyonu, mecburi hesap indirimi veya pahalı SMS faturaları olmadan kendi müşteri veritabanınızın tek sahibi olun.</p>
               <ul class="feature-list">
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Anlık Bildirim ve Günlük Özet:</strong> Her yeni rezervasyon anında yöneticiye iletilir; günlük masa listesi düzenli tutulur.</span>
+                  <span><strong>Rezervasyon Başı %0 Komisyon:</strong> Gelen her masa ve ek siparişin tamamı doğrudan restoranınızın kasasında kalır.</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Yoğun Gün Kontrolü:</strong> Dolu saatleri veya özel organizasyon günlerini tek adımla rezervasyona kapatıp açabilirsiniz.</span>
+                  <span><strong>Yoğun Akşam Tek Tık Kontrol:</strong> Dolu saatlerde veya özel günlerde tek tuşla "Bu Akşam Dolu" modunu açarak çakışmayı önleyin.</span>
                 </li>
                 <li>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                  <span><strong>Düşük Gelmeme Oranı:</strong> Rezervasyon saatinden önce giden otomatik teyit mesajı sayesinde boş masa kaybı azalır.</span>
+                  <span><strong>30 Dakikada Kendi Restoranınızla Deneyin:</strong> Aşağıdan restoran adınızı yazıp canlı çok dilli misafir ekranını ve masa panelini hemen test edin.</span>
                 </li>
               </ul>
+              <div class="hero-actions" style="justify-content: flex-start; margin-top: 16px;">
+                <button type="button" class="btn btn-primary" id="restoran-open-demo-btn">30 Dk Canlı Restoran Demosunu Aç →</button>
+              </div>
             </div>
           </article>
         </div>
@@ -2281,25 +2529,25 @@
         <div class="grid-3">
           <article class="bento-card">
             <div>
-              <span class="promise-num">ADIM 01 · CANLI DEMO</span>
+              <span class="promise-num">CANLI DENEME</span>
               <h3>Sistemi Kendi Cihazınızda Görün</h3>
-              <p>Aşağıdaki formdan işletme bilgilerinizi bırakın; sektörünüze uygun canlı demo bağlantısını ve yönetim panelini test etmeniz için paylaşalım.</p>
+              <p>Aşağıdaki formdan işletme bilgilerinizi bırakın; sektörünüze uygun 30 dakikalık canlı demo bağlantısını ve yönetim panelini WhatsApp'ınıza anında gönderelim.</p>
             </div>
           </article>
 
           <article class="bento-card">
             <div>
-              <span class="promise-num">ADIM 02 · İŞLETMEYE UYARLAMA</span>
+              <span class="promise-num">İŞLETMEYE UYARLAMA</span>
               <h3>Kurallarınız Ve Markanız Tanımlansın</h3>
-              <p>Restoranınız için menü ve dil tercihleri; kuaför salonunuz için hizmet ve komisyon listesi; ERP paneliniz için muhasebe, stok, üretim, satış ve İK akışları sisteme işlenir.</p>
+              <p>Restoranınız için menü, masa planı ve dil tercihleri; kuaför salonunuz için hizmet ve komisyon listesi; ERP paneliniz için muhasebe, stok, üretim, satış ve İK akışları sisteme işlenir.</p>
             </div>
           </article>
 
           <article class="bento-card">
             <div>
-              <span class="promise-num">ADIM 03 · YAYIN &amp; DESTEK</span>
-              <h3>Kesintisiz Otomasyon Devreye Alınsın</h3>
-              <p>Sosyal medya ve WhatsApp kanallarınız üzerinden 7/24 otomatik karşılama, rezervasyon veya randevu akışı kendi markanızla yayına alınır.</p>
+              <span class="promise-num">KESİNTİSİZ YAYIN</span>
+              <h3>7/24 Otomasyon Devreye Alınsın</h3>
+              <p>Sosyal medya ve WhatsApp kanallarınız üzerinden 7/24 otomatik karşılama, rezervasyon veya randevu akışı sıfır komisyonla kendi markanız altında yayına alınır.</p>
             </div>
           </article>
         </div>
@@ -2378,6 +2626,7 @@
     <div class="container footer-inner">
       <span>© 2026 Metin Rüzgar · İşletme Otomasyonu &amp; ERP Panel Çözümleri</span>
       <div class="footer-links">
+        <a href="#kayip-ciro">Kayıp Hesapla</a>
         <a href="#cozumler">Çözümler</a>
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
@@ -2518,7 +2767,157 @@
         });
       }
 
-      /* Demo Hesabı Formu -> n8n Webhook */
+      /* Kayıp Ciro & ROI Hesaplayıcı */
+      var roiState = { sector: "restoran" };
+      var roiPresets = {
+        restoran: {
+          missedLabel: "Haftalık Cevapsız Telefon & Unutulan IG/WhatsApp Mesajı",
+          missedUnit: "talep",
+          missedDefault: 12,
+          noshowLabel: "Haftalık Rezervasyon Yapıp Gelmeyen (No-Show) Masa",
+          noshowUnit: "masa",
+          noshowDefault: 5,
+          ticketLabel: "Ortalama Masa Hesabı",
+          ticketMin: 500,
+          ticketMax: 15000,
+          ticketStep: 250,
+          ticketDefault: 2500,
+          lossSub: "Yoğun saatte açılmayan telefonlar, cevapsız DM'ler ve boş kalan masaların aylık toplam kaybı",
+          itemWord: "masa",
+          channelIndex: 0
+        },
+        kuafor: {
+          missedLabel: "Haftalık Cevapsız Mesaj & Kaçan Randevu Talebi",
+          missedUnit: "talep",
+          missedDefault: 10,
+          noshowLabel: "Haftalık Randevuya Gelmeyen (No-Show) Müşteri",
+          noshowUnit: "randevu",
+          noshowDefault: 4,
+          ticketLabel: "Ortalama İşlem Tutarı",
+          ticketMin: 250,
+          ticketMax: 6000,
+          ticketStep: 50,
+          ticketDefault: 850,
+          lossSub: "Meşgulken yanıtlanamayan mesajlar ve unutulan randevuların salonunuza aylık maliyeti",
+          itemWord: "randevu",
+          channelIndex: 1
+        }
+      };
+
+      var roiMissedEl = document.getElementById("roi-missed");
+      var roiNoshowEl = document.getElementById("roi-noshow");
+      var roiTicketEl = document.getElementById("roi-ticket");
+      var roiMissedValEl = document.getElementById("roi-missed-val");
+      var roiNoshowValEl = document.getElementById("roi-noshow-val");
+      var roiTicketValEl = document.getElementById("roi-ticket-val");
+      var roiMissedLabelEl = document.getElementById("roi-missed-label");
+      var roiNoshowLabelEl = document.getElementById("roi-noshow-label");
+      var roiTicketLabelEl = document.getElementById("roi-ticket-label");
+      var roiTicketMinEl = document.getElementById("roi-ticket-min");
+      var roiTicketMaxEl = document.getElementById("roi-ticket-max");
+      var roiLossNumEl = document.getElementById("roi-loss-num");
+      var roiLossSubEl = document.getElementById("roi-loss-sub");
+      var roiGainNumEl = document.getElementById("roi-gain-num");
+      var roiGainSubEl = document.getElementById("roi-gain-sub");
+      var roiSectorBtns = document.querySelectorAll(".roi-sector-btn");
+      var roiCtaBtn = document.getElementById("roi-cta-btn");
+      var restoranOpenDemoBtn = document.getElementById("restoran-open-demo-btn");
+
+      function formatTL(val) {
+        return Math.round(Number(val) || 0).toLocaleString("tr-TR") + " ₺";
+      }
+
+      function renderRoi() {
+        if (!roiMissedEl || !roiNoshowEl || !roiTicketEl) return;
+        var p = roiPresets[roiState.sector] || roiPresets.restoran;
+        var weeklyMissed = Number(roiMissedEl.value) || 0;
+        var weeklyNoShow = Number(roiNoshowEl.value) || 0;
+        var ticket = Number(roiTicketEl.value) || 0;
+
+        if (roiMissedValEl) roiMissedValEl.textContent = weeklyMissed + " " + p.missedUnit;
+        if (roiNoshowValEl) roiNoshowValEl.textContent = weeklyNoShow + " " + p.noshowUnit;
+        if (roiTicketValEl) roiTicketValEl.textContent = formatTL(ticket);
+
+        var missedBookingsPerMonth = weeklyMissed * 4.3 * 0.60;
+        var noShowPerMonth = weeklyNoShow * 4.3;
+        var lostMissed = Math.round(missedBookingsPerMonth * ticket);
+        var lostNoShow = Math.round(noShowPerMonth * ticket);
+        var monthlyLoss = lostMissed + lostNoShow;
+        var monthlyRecovered = Math.round(lostMissed * 0.80 + lostNoShow * 0.70);
+        var recoveredCount = Math.max(1, Math.round(missedBookingsPerMonth * 0.80 + noShowPerMonth * 0.70));
+
+        if (roiLossNumEl) roiLossNumEl.textContent = formatTL(monthlyLoss);
+        if (roiLossSubEl) roiLossSubEl.textContent = p.lossSub;
+        if (roiGainNumEl) roiGainNumEl.textContent = formatTL(monthlyRecovered);
+        if (roiGainSubEl) {
+          roiGainSubEl.textContent = "Yıllık ~" + formatTL(monthlyRecovered * 12) + " ek ciro · Ayda ~" + recoveredCount + " kurtarılan " + p.itemWord;
+        }
+      }
+
+      function switchRoiSector(sector) {
+        var p = roiPresets[sector];
+        if (!p || !roiMissedEl || !roiNoshowEl || !roiTicketEl) return;
+        roiState.sector = sector;
+        roiSectorBtns.forEach(function (btn) {
+          var active = btn.getAttribute("data-roi-sector") === sector;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        if (roiMissedLabelEl) roiMissedLabelEl.textContent = p.missedLabel;
+        if (roiNoshowLabelEl) roiNoshowLabelEl.textContent = p.noshowLabel;
+        if (roiTicketLabelEl) roiTicketLabelEl.textContent = p.ticketLabel;
+        roiTicketEl.min = String(p.ticketMin);
+        roiTicketEl.max = String(p.ticketMax);
+        roiTicketEl.step = String(p.ticketStep);
+        roiMissedEl.value = String(p.missedDefault);
+        roiNoshowEl.value = String(p.noshowDefault);
+        roiTicketEl.value = String(p.ticketDefault);
+        if (roiTicketMinEl) roiTicketMinEl.textContent = formatTL(p.ticketMin);
+        if (roiTicketMaxEl) roiTicketMaxEl.textContent = formatTL(p.ticketMax);
+        renderRoi();
+      }
+
+      function jumpToDemoWithSector(sectorKey) {
+        var channelSelect = document.getElementById("demo-channel");
+        var preset = roiPresets[sectorKey] || roiPresets.restoran;
+        if (channelSelect && channelSelect.options && channelSelect.options[preset.channelIndex]) {
+          channelSelect.selectedIndex = preset.channelIndex;
+        }
+        var target = document.getElementById("demo-hesap");
+        if (target && target.scrollIntoView) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        var nameInput = document.getElementById("demo-fullname");
+        if (nameInput) {
+          setTimeout(function () { nameInput.focus(); }, 350);
+        }
+      }
+
+      if (roiMissedEl && roiNoshowEl && roiTicketEl) {
+        [roiMissedEl, roiNoshowEl, roiTicketEl].forEach(function (input) {
+          input.addEventListener("input", renderRoi);
+        });
+        roiSectorBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            switchRoiSector(btn.getAttribute("data-roi-sector"));
+          });
+        });
+        renderRoi();
+      }
+
+      if (roiCtaBtn) {
+        roiCtaBtn.addEventListener("click", function () {
+          jumpToDemoWithSector(roiState.sector);
+        });
+      }
+
+      if (restoranOpenDemoBtn) {
+        restoranOpenDemoBtn.addEventListener("click", function () {
+          jumpToDemoWithSector("restoran");
+        });
+      }
+
+      /* Demo Hesabı Formu -> Canlı 30 Dk Demo Oluşturucu */
       var DEMO_API_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-demo-talep";
       var CHAT_SEND_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-chat-gonder";
       var CHAT_POLL_URL = "https://n8n.metinruzgar.com/webhook/metinruzgar-chat-mesajlar";
@@ -2588,6 +2987,9 @@
                 var waText = d.whatsappSent
                   ? "WhatsApp hattınıza da gönderildi"
                   : "Aşağıdaki butonlardan hemen açabilirsiniz";
+                var isRestoranDemo = d.demoType === "restoran" || String(d.demoUrl || "").indexOf("restoran-demo") !== -1;
+                var primaryBtnLabel = isRestoranDemo ? "Restoran Misafir Ekranını Aç →" : "Randevu Ekranını Aç →";
+                var panelBtnLabel = isRestoranDemo ? "Masa Yönetici Paneline Geç →" : "Yönetici Paneline Geç →";
                 demoStatus.innerHTML =
                   '<div class="demo-ready-card">' +
                   '<div class="demo-ready-head">' +
@@ -2596,8 +2998,8 @@
                   '</div>' +
                   '<div><strong>' + escDemo(d.salonName || salonName) + '</strong> için demo ortamınız hazır. ' + escDemo(waText) + '.</div>' +
                   '<div class="demo-ready-actions">' +
-                  '<a class="btn btn-primary" href="' + escDemo(d.demoUrl) + '" target="_blank" rel="noopener noreferrer">Randevu Ekranını Aç →</a>' +
-                  '<a class="btn btn-glass" href="' + escDemo(d.panelUrl) + '" target="_blank" rel="noopener noreferrer">Yönetici Paneline Geç →</a>' +
+                  '<a class="btn btn-primary" href="' + escDemo(d.demoUrl) + '" target="_blank" rel="noopener noreferrer">' + primaryBtnLabel + '</a>' +
+                  '<a class="btn btn-glass" href="' + escDemo(d.panelUrl) + '" target="_blank" rel="noopener noreferrer">' + panelBtnLabel + '</a>' +
                   '<button type="button" class="btn-copy" id="copy-demo-url-btn">Linki Kopyala</button>' +
                   '</div>' +
                   '</div>';
