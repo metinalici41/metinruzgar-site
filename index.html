@@ -89,6 +89,60 @@
             }
           ]
         }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://metinruzgar.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Rezervasyon Veya Randevu Başına Komisyon Kesintisi Var Mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Aracı platformların aksine gelen masa rezervasyonları, online randevular ve ön menü siparişlerinden sıfır komisyon alınır; tüm kazanç doğrudan işletmenizin kasasında kalır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mevcut WhatsApp Numaramızı Ve Instagram Hesabımızı Değiştirmemiz Gerekiyor Mu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Mevcut işletme WhatsApp hattınız, Instagram DM hesabınız ve kendi alan adınız korunur; sistem müşterilerinize kendi markanızın adıyla yanıt verir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Yabancı Turist Mesajlarını Ekibimiz Yabancı Dil Bilmeden Nasıl Yönetecek?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Asistan misafirlerinize İngilizce, Arapça, Rusça, Almanca ve Fransızca başta olmak üzere kendi dillerinde yanıt verirken; tüm masa talepleri, menü seçimleri ve notlar yönetici panelinize Türkçe özet olarak düşer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Müşterilerimin Randevu Veya Rezervasyon İçin Uygulama İndirmesi Şart Mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Misafirleriniz WhatsApp veya Instagram üzerinden paylaştığınız size özel bağlantıya dokunarak herhangi bir uygulama indirmeden saniyeler içinde rezervasyon veya randevu oluşturabilir."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kurulum Süreci Ne Kadar Sürer Ve İşletmemize Nasıl Uyarlanır?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Canlı demo talebinizden sonra işletmenizin menüsü, masa planı, personel hizmet listesi, çalışma saatleri ve ERP iş akışları tanımlanarak kısa sürede anahtar teslim yayına alınır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "30 Dakikalık Ücretsiz Canlı Demoda Neleri Test Edebilirim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Formu doldurduğunuzda WhatsApp numaranıza ve ekranınıza 30 dakika aktif kalan size özel demo ortamı gönderilir; çok dilli misafir mesajlaşmasını, masa planını, no-show teyidini ve yönetici panelini canlı test edebilirsiniz."
+            }
+          }
+        ]
       }
     ]
   }
@@ -213,7 +267,7 @@
     }
 
     .nav-pill {
-      max-width: 1060px;
+      max-width: 1140px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -245,13 +299,13 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 14px;
     }
 
     .nav-links a {
       color: var(--text);
       text-decoration: none;
-      font-size: 13.5px;
+      font-size: 13px;
       font-weight: 500;
       transition: color 0.16s ease;
       white-space: nowrap;
@@ -281,7 +335,7 @@
       transform: translateY(-1px);
     }
 
-    @media (max-width: 780px) {
+    @media (max-width: 960px) {
       .header-wrap {
         padding: 10px 14px 0;
       }
@@ -313,7 +367,7 @@
       scroll-margin-top: 96px;
     }
 
-    @media (max-width: 780px) {
+    @media (max-width: 960px) {
       section[id] {
         scroll-margin-top: 138px;
       }
@@ -1842,6 +1896,123 @@
       cursor: not-allowed;
     }
 
+    /* Comparison Cards (#neden-biz) & FAQ Accordion (#sss) */
+    .compare-card.is-old {
+      border-color: rgba(244, 63, 94, 0.24);
+      background: linear-gradient(180deg, rgba(244, 63, 94, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    }
+
+    .compare-card.is-new {
+      border-color: var(--accent-border);
+      background: linear-gradient(180deg, rgba(52, 211, 153, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%);
+    }
+
+    .compare-list {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .compare-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .compare-list li strong {
+      color: var(--heading);
+    }
+
+    .compare-mark {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .compare-card.is-old .compare-mark {
+      background: rgba(244, 63, 94, 0.14);
+      color: #fb7185;
+      border: 1px solid rgba(244, 63, 94, 0.3);
+    }
+
+    .compare-card.is-new .compare-mark {
+      background: rgba(52, 211, 153, 0.14);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      max-width: 880px;
+    }
+
+    details.faq-item {
+      border-radius: var(--radius-md);
+      background: var(--surface-1);
+      border: 1px solid var(--border);
+      padding: 0;
+      overflow: hidden;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--heading);
+      font-weight: 600;
+      font-size: 16.5px;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-icon {
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 18px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+      line-height: 1;
+    }
+
+    details.faq-item[open] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 14px 22px 18px;
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.68;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
     @media (max-width: 540px) {
       .hero {
         padding: 40px 0 36px;
@@ -1906,14 +2077,16 @@
 
       <div class="nav-links">
         <a href="#kayip-ciro">Kayıp Hesapla</a>
-        <a href="#cozumler">Çözümler</a>
+        <a href="#cozumler">Sektörler</a>
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
         <a href="#erp">ERP</a>
-        <a href="#kurulum">Süreç</a>
+        <a href="#neden-biz">Neden Biz</a>
+        <a href="#kurulum">Nasıl Çalışır</a>
+        <a href="#sss">SSS</a>
       </div>
 
-      <a class="nav-cta" href="#demo-hesap">30 Dk Canlı Demo</a>
+      <a class="nav-cta" href="#demo-hesap">Ücretsiz Canlı Demo</a>
     </nav>
   </header>
 
@@ -1923,9 +2096,9 @@
         <div class="hero-copy">
           <div class="hero-badge">
             <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Komisyonsuz · Müşteri Verisi %100 Sizde · 7/24 Aktif</span>
+            <span>Sıfır Komisyon · Müşteri Verisi %100 Sizde · 7/24 Kesintisiz Yanıt</span>
           </div>
-          <h1>Cevapsız Kalan Her Telefon Ve Mesaj Rakibe Giden Masadır.</h1>
+          <h1>Hiçbir Mesaj Gözden Kaçmasın, Cevapsız Her Telefon Rakibe Giden Masadır.</h1>
           <p class="hero-lead">
             Cuma akşamı yoğunlukta açılmayan telefonlar, Instagram DM kutusunda unutulan yabancı turist mesajları ve gelmeyen rezervasyonlar her ay cironuzu eritir. Kuaför salonlarınız ve restoranlarınız için dijital asistanınız; müşterilerinizi istediği dilde karşılar, otomatik rezervasyon oluşturur ve sıfır komisyonla kendi markanız altında 7/24 kesintisiz çalışır.
           </p>
@@ -1949,7 +2122,7 @@
           </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#kayip-ciro">Aylık Kayıp Cironuzu Hesaplayın →</a>
-            <a class="btn btn-glass" href="#demo-hesap">30 Dk Canlı Demo Aç</a>
+            <a class="btn btn-glass" href="#demo-hesap">Ücretsiz Canlı Demo Oluştur</a>
           </div>
         </div>
 
@@ -1979,7 +2152,7 @@
       <div class="container">
         <div class="section-header">
           <div class="section-tag is-amber">Kayıp Ciro Ve Kazanç Hesaplayıcı</div>
-          <h2>Açılmayan Telefonlar, Unutulan Mesajlar Ve Gelmeyen Masalar Ayda Kaç TL Kaybettiriyor?</h2>
+          <h2>Cevapsız Mesajlar Ve Gelmeyen Randevular Size Ayda Ne Kadara Mal Oluyor?</h2>
           <p>İşletmenizin haftalık ortalama rakamlarını seçin; her ay fark etmeden kaçırdığınız ciroyu ve otomasyonla kasada tutacağınız net geliri anında görün.</p>
         </div>
 
@@ -2051,16 +2224,16 @@
     <section id="cozumler" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Sektörel Çözümler</div>
-          <h2>Üç Ana Alanda Uçtan Uca Anahtar Teslim Çözümler</h2>
+          <div class="section-tag">Sektörlere Özel Çözümler</div>
+          <h2>Defter, Excel Ve Dağınık Uygulamalar Yerine Sektörünüze Özel Tek Ekran</h2>
           <p>Müşteri iletişiminden rezervasyonlara, muhasebeden stok ve üretim yönetimine kadar işletmenizin dağınık süreçlerini tek yapıda düzenliyoruz.</p>
         </div>
 
         <div class="grid-3">
           <article class="bento-card">
             <div>
-              <span class="sector-badge is-amber">Restoran &amp; Kafe · Sosyal Medya &amp; Rezervasyon</span>
-              <h3>Çok Dilli Sosyal Medya Asistanı Ve Masa Rezervasyonu</h3>
+              <span class="sector-badge is-amber">Restoran Ve Kafe · Sosyal Medya Ve Rezervasyon</span>
+              <h3>7/24 Çok Dilli Rezervasyon Ve Görsel Masa Yönetimi</h3>
               <p>Instagram DM, Facebook Messenger ve WhatsApp üzerinden gelen soruları müşterinin yazdığı dilde yanıtlar, eksik bilgileri tamamlayarak masa rezervasyonunu otomatik oluşturur.</p>
               <ul class="feature-list">
                 <li>
@@ -2086,8 +2259,8 @@
 
           <article class="bento-card">
             <div>
-              <span class="sector-badge">Kuaför &amp; Berber · Randevu &amp; Salon Paneli</span>
-              <h3>WhatsApp Randevu Ve Gelir Yönetim Sistemi</h3>
+              <span class="sector-badge">Kuaför Ve Berber · Randevu Ve Salon Paneli</span>
+              <h3>Online Randevu, Otomatik Hatırlatma Ve Hakediş Takibi</h3>
               <p>Müşterileriniz uygulama indirmeden saniyeler içinde randevu alır; siz ise günlük cirosunu, personel hakedişini ve takvim doluluğunu telefonunuzdan takip edersiniz.</p>
               <ul class="feature-list">
                 <li>
@@ -2114,7 +2287,7 @@
           <article class="bento-card">
             <div>
               <span class="sector-badge is-sky">ERP Panel Yönetimi · Merkezi Veritabanı</span>
-              <h3>Tek Merkezden Kurumsal ERP Yönetimi</h3>
+              <h3>Ön Muhasebe, Stok, Üretim Ve Satış Tek Panelde</h3>
               <p>Muhasebe, stok, üretim, satış ve insan kaynakları gibi dağınık süreçleri tek bir merkezi veritabanında toplayarak maliyetleri düşürün, otomasyon ve gerçek zamanlı görünürlük kazanın.</p>
               <ul class="feature-list">
                 <li>
@@ -2144,8 +2317,8 @@
     <section id="restoran" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag is-amber">Restoran &amp; Kafe Otomasyonu</div>
-          <h2>Instagram DM'de Unutulan Turist Mesajlarını Ve Cevapsız Telefonları Dolu Masaya Çevirin</h2>
+          <div class="section-tag is-amber">Restoran Ve Kafe Çözümleri</div>
+          <h2>Sıfır Komisyonla Her Masayı Doldurun, Hiçbir Turist Mesajı Gözden Kaçmasın</h2>
           <p>Cuma akşamı yoğun serviste açılmayan her telefon ve mesaj kutusunda bekleyen her yabancı turist sorusu doğrudan rakibe gider. Sistem tüm kanallarınızı sıfır komisyonla 7/24 dolu masaya dönüştürür.</p>
         </div>
 
@@ -2157,7 +2330,7 @@
                   <path d="M7 10h10M7 14h6m-8 6l1.5-4.5A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.5-.8L5 20z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Reels Yorumundan Ve Sosyal Medya DM'lerinden Anında Masa Kaydı</h3>
+              <h3 style="margin-top: 16px;">Tüm Mesajlaşma Kanallarınızı Tek Panelden Yönetin</h3>
               <p>Gönderilerinize veya Reels videolarınıza "Menü" ya da "Yer Var Mı" yazan misafire saniyesinde DM atar; WhatsApp ve Instagram mesajlarını 7/24 karşılayıp masayı doldurur.</p>
             </div>
             <div class="micro-steps">
@@ -2187,7 +2360,7 @@
                   <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" stroke="currentColor" stroke-width="1.6"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Turiste Kendi Dilinde Yanıt, Yöneticiye Türkçe Özet</h3>
+              <h3 style="margin-top: 16px;">Her Dilde Hizmet Verin, Yönetici Paneline Türkçe Düşsün</h3>
               <p>Garsonunuz yabancı dil bilmese bile turist misafirler menüyü ve helal veya glutensiz detayları kendi dilinde anlar; masada en ucuz değil en doğru seçimi yapar.</p>
               <div class="lang-pills" aria-label="Desteklenen diller">
                 <span class="lang-pill">Türkçe</span>
@@ -2223,7 +2396,7 @@
                   <path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">No-Show Kalkanı Ve Google Yorum Motoru</h3>
+              <h3 style="margin-top: 16px;">Hatırlatma Mesajı Gitsin, Gelmeyen Masa Kaybı Azalsın</h3>
               <p>Boş kalan masa ve olumsuz yorum sürprizlerini yemek öncesi teyit ve yemek sonrası memnuniyet filtresiyle önleyin.</p>
               <ul class="feature-list">
                 <li>
@@ -2250,7 +2423,7 @@
                   <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Komisyonsuz Sistem Ve Müşteri Verisi %100 Sizde</h3>
+              <h3 style="margin-top: 16px;">Sıfır Komisyon, Görsel Masa Planı Ve Misafirin Dijital Hafızası</h3>
               <p>Kişi başı kuver komisyonu, mecburi hesap indirimi veya pahalı SMS faturaları olmadan kendi müşteri veritabanınızın tek sahibi olun.</p>
               <ul class="feature-list">
                 <li>
@@ -2278,8 +2451,8 @@
     <section id="kuafor" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Kuaför &amp; Berber Otomasyonu</div>
-          <h2>Randevu Yönetiminden Gelir Takibine Kadar Düzenli Salon Operasyonu</h2>
+          <div class="section-tag">Kuaför, Berber Ve Güzellik Salonu</div>
+          <h2>Müşterileriniz Boş Saati Kendisi Görsün, Kendisi Alsın</h2>
           <p>Müşterilerinize zahmetsiz bir mobil randevu deneyimi sunarken, salonunuzun günlük takvimini, personel hakedişini ve cirosunu tek yerden yönetin.</p>
         </div>
 
@@ -2292,7 +2465,7 @@
                   <path d="M11 18h2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Uygulama İndirmeden 20 Saniyede Mobil Web Randevu</h3>
+              <h3 style="margin-top: 16px;">Uygulama İndirmeden 20 Saniyede 7/24 Online Randevu</h3>
               <p>Müşteri WhatsApp'tan iletilen kişisel linke dokunur; salonunuzun mobil sayfasından hizmetini, uzmanını ve uygun saatini saniyeler içinde seçer.</p>
               <ul class="feature-list">
                 <li>
@@ -2318,7 +2491,7 @@
                   <path d="M7 10h10M7 14h6m-8 6l1.5-4.5A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.5-.8L5 20z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">WhatsApp Onay, Hatırlatma Ve Gizlilik Kalkanı</h3>
+              <h3 style="margin-top: 16px;">Yarının Randevuları Bugünden Hatırlatılsın</h3>
               <p>Yalnızca randevu niyeti taşıyan mesajları karşılar; kişisel sohbetlerinize ve grup mesajlarınıza asla müdahale etmez.</p>
               <ul class="feature-list">
                 <li>
@@ -2344,7 +2517,7 @@
                   <path d="M4 19h16M7 15V9m5 6V5m5 10v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Yönetici &amp; Personel Cep Paneli (PWA)</h3>
+              <h3 style="margin-top: 16px;">İşletmeniz Her Zaman Cebinizde: Ciro Ve Personel Hakediş Takibi</h3>
               <p>Telefonunuza kurulan cep paneline WhatsApp tek kullanımlık doğrulama koduyla güvenle giriş yapın.</p>
               <ul class="feature-list">
                 <li>
@@ -2365,7 +2538,7 @@
 
           <article class="bento-card span-2">
             <div>
-              <h3>Salon İçi Hızlı Kontrol Ve Kendi Markanızla Yayın</h3>
+              <h3>Çakışma Önleme, Hızlı Kayıt Ve Kendi Markanızla Yayın</h3>
               <p>Çalışanlarınız panel açmadan doğrudan WhatsApp komutlarıyla da işlem yapabilir; tüm arayüz işletmenizin kurumsal kimliğiyle yayınlanır.</p>
             </div>
             <div class="micro-steps">
@@ -2375,8 +2548,8 @@
                 <span>Hızlı kayıt, randevu listesi, izin ve gün sonu rapor komutlarıyla salona gelen müşterileri saniyede takvime ekleyin.</span>
               </div>
               <div class="micro-step">
-                <span class="micro-num">VERİTABANI KİLİDİ</span>
-                <strong>Çakışma &amp; İzin Koruması</strong>
+                <span class="micro-num">ÇAKIŞMA ÖNLEME</span>
+                <strong>Çift Randevu Ve İzin Koruması</strong>
                 <span>Aynı çalışana aynı saatte iki randevu engellenir; numara başına aktif randevu limiti kötüye kullanımı önler.</span>
               </div>
               <div class="micro-step">
@@ -2393,8 +2566,8 @@
     <section id="erp" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag is-sky">ERP Panel Yönetimi</div>
-          <h2>Tüm İşletme Süreçlerinizi Tek Bir Merkezi Panelde Birleştirin</h2>
+          <div class="section-tag is-sky">ERP Ve Merkezi İşletme Yönetimi</div>
+          <h2>Faturayı Ayrı, Stoğu, Üretimi Ve Satışı Ayrı Takip Etmeye Son: İşinizi Tek Ekrandan Yönetin</h2>
           <p>Muhasebe, stok, üretim, satış ve insan kaynakları gibi dağınık ilerleyen tüm süreçleri tek bir merkezi veritabanında toplayın. Manuel takipten kaynaklanan hataları ortadan kaldırarak maliyetlerinizi düşürün, süreçlerinizi otomatikleştirin ve işletmenize gerçek zamanlı görünürlük kazandırın.</p>
         </div>
 
@@ -2407,7 +2580,7 @@
                   <path d="M4.5 5.5v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V5.5M4.5 12v6.5c0 1.66 3.36 3 7.5 3s7.5-1.34 7.5-3V12" stroke="currentColor" stroke-width="1.8"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Tek Merkezi Veritabanı İle Dağınık Süreçlere Son</h3>
+              <h3 style="margin-top: 16px;">Muhasebe, Stok, Üretim, Satış Ve İK İçin Gereken Her Şey Tek Programda</h3>
               <p>Farklı Excel tablolarına ve birbirinden kopuk programlara dağılmış veriler tek bir merkezi veritabanında birleşir; her departman aynı güncel ve doğrulanmış veri üzerinden çalışır.</p>
               <div class="erp-module-pills" aria-label="ERP modülleri">
                 <span class="erp-module-pill">Muhasebe</span>
@@ -2444,7 +2617,7 @@
                   <path d="M12 3v18M16.5 7.5c0-1.66-2.01-3-4.5-3s-4.5 1.34-4.5 3 2.01 3 4.5 3 4.5 1.34 4.5 3-2.01 3-4.5 3-4.5-1.34-4.5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Ölçülebilir Maliyet Düşürme</h3>
+              <h3 style="margin-top: 16px;">Stok Ve Maliyet Yönetimi İle Ölçülebilir Tasarruf</h3>
               <p>Gereksiz stok birikimini, veri kaybını ve manuel kontrol için harcanan zaman maliyetini doğrudan azaltır.</p>
               <ul class="feature-list">
                 <li>
@@ -2470,7 +2643,7 @@
                   <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Departmanlar Arası Otomasyon</h3>
+              <h3 style="margin-top: 16px;">Satıştan Depoya Ve Muhasebeye Tüm Akış Birbirine Bağlı</h3>
               <p>Bir birimde tamamlanan işlem, diğer birimlere manuel aktarıma gerek kalmadan otomatik tetiklenir.</p>
               <ul class="feature-list">
                 <li>
@@ -2496,7 +2669,7 @@
                   <path d="M4 19h16M7 15l4-4 3 3 5-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
               </div>
-              <h3 style="margin-top: 16px;">Gerçek Zamanlı Görünürlük Ve Hızlı Karar Alma</h3>
+              <h3 style="margin-top: 16px;">Ofiste, Sahada, Yolda: Gerçek Zamanlı Görünürlük Ve Raporlama</h3>
               <p>Ay sonunu beklemeden işletmenizin finansal sağlığını, depo durumunu, üretim hızını ve ekip performansını tek yönetici ekranından canlı izleyin.</p>
               <ul class="feature-list">
                 <li>
@@ -2518,35 +2691,97 @@
       </div>
     </section>
 
+    <section id="neden-biz" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Neden Kendi Otomasyon Sisteminiz?</div>
+          <h2>Aracı Pazar Yerlerine Komisyon Ödemek Ve Manuel Takip Yerine Tam Kontrol</h2>
+          <p>Klasik defter, telefon trafiği ve komisyonlu pazar yeri uygulamalarıyla size özel kurulan komisyonsuz otomasyon sistemi arasındaki net farkı inceleyin.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="bento-card compare-card is-old">
+            <div>
+              <span class="sector-badge" style="background: rgba(244, 63, 94, 0.12); border-color: rgba(244, 63, 94, 0.32); color: #fda4af;">Eski Yöntem · Komisyon Ve Manuel Takip</span>
+              <h3>Klasik Pazar Yerleri Ve Manuel Mesaj Takibi</h3>
+              <ul class="compare-list">
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✕</span>
+                  <span>Her rezervasyon veya randevu başına %10 ile %25 arası komisyon kesintisi</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✕</span>
+                  <span>Müşteri verisi aracı platformda kalır; aynı sayfada doğrudan rakipleriniz gösterilir</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✕</span>
+                  <span>Yoğun serviste açılmayan telefonlar ve sosyal medya kutusunda unutulan yabancı turist mesajları</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✕</span>
+                  <span>Her ay kabaran SMS paket faturaları, çakışan kayıtlar ve birbirinden kopuk Excel tabloları</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="bento-card compare-card is-new">
+            <div>
+              <span class="sector-badge">Yeni Nesil · Kendi Markanız Ve Sıfır Komisyon</span>
+              <h3>Kendi Markanızla 7/24 Komisyonsuz İşletme Otomasyonu</h3>
+              <ul class="compare-list">
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✓</span>
+                  <span><strong>Rezervasyon Başı %0 Komisyon:</strong> Gelen tüm masa, randevu ve ek satış kazancı doğrudan işletmenizin kasasında kalır</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✓</span>
+                  <span><strong>Müşteri Hafızası %100 Sizde:</strong> İletişim bilgileri, ziyaret geçmişi ve tercih notları yalnızca sizin yönetim panelinizde saklanır</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✓</span>
+                  <span><strong>Her Dilde 7/24 Anında Yanıt:</strong> Yabancı misafire kendi dilinde doğal karşılama yapılır, panelinize Türkçe özet düşer</span>
+                </li>
+                <li>
+                  <span class="compare-mark" aria-hidden="true">✓</span>
+                  <span><strong>Tek Ekrandan Tam Hakimiyet:</strong> WhatsApp teyitleri, Google yorum kalkanı, personel hakedişi ve ERP süreçleri birbirine bağlı çalışır</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="kurulum" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Kurulum Süreci</div>
-          <h2>Üç Adımda İşletmenize Özel Kurulum</h2>
+          <div class="section-tag">Nasıl Çalışır?</div>
+          <h2>Bugün Canlı Deneyin, İşletmenize Özel Kurulumla Hemen Kullanmaya Başlayın</h2>
           <p>Teknik detaylarla uğraşmadan mevcut WhatsApp ve sosyal medya hesaplarınızı kısa sürede canlıya alıyoruz.</p>
         </div>
 
         <div class="grid-3">
           <article class="bento-card">
             <div>
-              <span class="promise-num">CANLI DENEME</span>
-              <h3>Sistemi Kendi Cihazınızda Görün</h3>
+              <span class="promise-num">KAYIT OLMADAN CANLI DENEME</span>
+              <h3>Paneli Kendi İşletme Adınızla Canlı Deneyin</h3>
               <p>Aşağıdaki formdan işletme bilgilerinizi bırakın; sektörünüze uygun 30 dakikalık canlı demo bağlantısını ve yönetim panelini WhatsApp'ınıza anında gönderelim.</p>
             </div>
           </article>
 
           <article class="bento-card">
             <div>
-              <span class="promise-num">İŞLETMEYE UYARLAMA</span>
-              <h3>Kurallarınız Ve Markanız Tanımlansın</h3>
+              <span class="promise-num">SIFIRDAN DEĞİL KALDIĞINIZ YERDEN</span>
+              <h3>Mevcut Numaranız, Menünüz Ve Kurallarınız Tanımlansın</h3>
               <p>Restoranınız için menü, masa planı ve dil tercihleri; kuaför salonunuz için hizmet ve komisyon listesi; ERP paneliniz için muhasebe, stok, üretim, satış ve İK akışları sisteme işlenir.</p>
             </div>
           </article>
 
           <article class="bento-card">
             <div>
-              <span class="promise-num">KESİNTİSİZ YAYIN</span>
-              <h3>7/24 Otomasyon Devreye Alınsın</h3>
+              <span class="promise-num">MESAİ SAATİ TANIMAYAN ASİSTAN</span>
+              <h3>7/24 Otomatik Rezervasyon Ve Yönetim Devreye Alınsın</h3>
               <p>Sosyal medya ve WhatsApp kanallarınız üzerinden 7/24 otomatik karşılama, rezervasyon veya randevu akışı sıfır komisyonla kendi markanız altında yayına alınır.</p>
             </div>
           </article>
@@ -2554,18 +2789,78 @@
       </div>
     </section>
 
+    <section id="sss" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Merak Edilenler</div>
+          <h2>Sıkça Sorulan Sorular</h2>
+          <p>Kurulum süreci, sıfır komisyon yapısı, mevcut WhatsApp numaranızın kullanımı ve çok dilli iletişim hakkında işletme sahiplerinin en sık sorduğu sorular.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>
+              <span>Rezervasyon Veya Randevu Başına Komisyon Kesintisi Var Mı?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Hayır. Aracı pazar yeri uygulamalarının aksine gelen masa rezervasyonları, online randevular ve ön menü siparişlerinden sıfır komisyon alınır; tüm kazanç doğrudan işletmenizin kasasında kalır.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Mevcut WhatsApp Numaramızı Ve Instagram Hesabımızı Değiştirmemiz Gerekiyor Mu?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Hayır. Mevcut işletme WhatsApp hattınız, Instagram DM hesabınız ve kendi alan adınız korunur; sistem müşterilerinize kendi markanızın adıyla yanıt verir.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Yabancı Turist Mesajlarını Ekibimiz Yabancı Dil Bilmeden Nasıl Yönetecek?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Asistan misafirlerinize İngilizce, Arapça, Rusça, Almanca ve Fransızca başta olmak üzere kendi dillerinde yanıt verirken; tüm masa talepleri, menü seçimleri ve alerjen notları yönetici panelinize Türkçe özet olarak düşer.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Müşterilerimin Randevu Veya Rezervasyon İçin Uygulama İndirmesi Şart Mı?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Hayır. Misafirleriniz WhatsApp veya Instagram üzerinden paylaştığınız size özel bağlantıya dokunarak herhangi bir uygulama indirmeden saniyeler içinde rezervasyon veya randevu oluşturabilir.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Kurulum Süreci Ne Kadar Sürer Ve İşletmemize Nasıl Uyarlanır?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Canlı demo talebinizden sonra işletmenizin menüsü, masa planı, personel hizmet listesi, çalışma saatleri ve ERP iş akışları tanımlanarak kısa sürede anahtar teslim yayına alınır.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>30 Dakikalık Ücretsiz Canlı Demoda Neleri Test Edebilirim?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Formu doldurduğunuzda WhatsApp numaranıza ve ekranınıza 30 dakika aktif kalacak size özel demo bağlantısı gönderilir; çok dilli misafir mesajlaşmasını, masa planını, teyit akışını ve yönetici panelini canlı test edebilirsiniz.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section id="demo-hesap" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Demo &amp; İletişim</div>
-          <h2>İşletmeniz İçin Canlı Demo Talep Edin Veya Doğrudan Sorun</h2>
+          <div class="section-tag">Ücretsiz Canlı Demo Ve İletişim</div>
+          <h2>İşletmenize Nasıl Uyduğunu Hemen Canlı Görün</h2>
           <p>Sağ alttaki canlı sohbet penceresinden doğrudan bana ulaşabilir ya da bilgilerinizi bırakarak sektörünüze özel demo ortamını talep edebilirsiniz.</p>
         </div>
 
         <div class="grid-2">
           <div class="bento-card">
             <div>
-              <h3>Doğrudan İletişim</h3>
+              <h3>Bize Doğrudan Sorun</h3>
               <p><strong style="color: var(--heading);">Geliştirici:</strong> Metin Rüzgar</p>
               <p>Kuaför salonunuz veya restoranınız için ihtiyaç duyduğunuz özellikleri sağ alttaki canlı sohbetten hemen sorabilirsiniz; yanıtlarım doğrudan buradaki ekranınıza düşer.</p>
 
@@ -2583,7 +2878,7 @@
 
           <div class="bento-card">
             <div>
-              <h3>Demo Hesabı Talep Edin</h3>
+              <h3>30 Dakikalık Ücretsiz Canlı Demo Oluşturun</h3>
               <form id="demo-form" style="margin-top: 16px;">
                 <div class="field">
                   <label for="demo-fullname">Adınız Soyadınız</label>
@@ -2627,12 +2922,15 @@
       <span>© 2026 Metin Rüzgar · İşletme Otomasyonu &amp; ERP Panel Çözümleri</span>
       <div class="footer-links">
         <a href="#kayip-ciro">Kayıp Hesapla</a>
-        <a href="#cozumler">Çözümler</a>
+        <a href="#cozumler">Sektörler</a>
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
         <a href="#erp">ERP</a>
-        <a href="#demo-hesap">Demo Talep Et</a>
-        <a href="#top">Yukarı dön ↑</a>
+        <a href="#neden-biz">Neden Biz</a>
+        <a href="#kurulum">Nasıl Çalışır</a>
+        <a href="#sss">SSS</a>
+        <a href="#demo-hesap">Ücretsiz Canlı Demo</a>
+        <a href="#top">Yukarı Dön ↑</a>
       </div>
     </div>
   </footer>
