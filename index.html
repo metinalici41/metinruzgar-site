@@ -1738,7 +1738,6 @@
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
         <a href="#erp">ERP</a>
-        <a href="#canli-demo">Örnekler</a>
         <a href="#kurulum">Süreç</a>
       </div>
 
@@ -2271,98 +2270,6 @@
       </div>
     </section>
 
-    <section id="canli-demo" class="simulator-section" aria-label="Sektörel canlı sistem akışı incelemesi">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-tag">Sistem Nasıl Çalışır?</div>
-          <h2>Gerçek Senaryoları Adım Adım İnceleyin</h2>
-          <p>Restoran, kuaför ve ERP süreçleri için tetikleyiciden otomatik işleme ve sonuca kadar akışı canlı olarak görün.</p>
-        </div>
-
-        <div class="app-window">
-          <div class="window-bar">
-            <div class="window-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-            <span class="window-file">isletme-otomasyon-akisi.json</span>
-            <span class="window-pill">Canlı Sistem Örneği</span>
-          </div>
-
-          <div class="sim-tabs" role="tablist" aria-label="Sistem senaryoları">
-            <button class="sim-tab" type="button" role="tab" aria-selected="true" data-scenario="rest_en">Restoran: İngilizce DM &amp; Rezervasyon</button>
-            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="rest_ar">Restoran: Arapça / Çok Dilli Yanıt</button>
-            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="salon_booking">Kuaför: 20 sn Web Randevu</button>
-            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="salon_panel">Kuaför: Ciro &amp; Hakediş Paneli</button>
-            <button class="sim-tab" type="button" role="tab" aria-selected="false" data-scenario="erp_panel">ERP: Merkezi Stok, Satış &amp; Finans</button>
-          </div>
-
-          <div class="sim-stage" role="tabpanel">
-            <div class="stage-box">
-              <div class="stage-label">
-                <span>Tetikleyici / Giriş</span>
-                <span id="sim-channel-badge">Instagram DM</span>
-              </div>
-              <div class="chat-card">
-                <div class="chat-head">
-                  <span class="chat-sender" id="sim-sender">Yabancı Misafir</span>
-                  <span class="chat-channel" id="sim-channel-tag">Dil: English</span>
-                </div>
-                <p class="chat-body" id="sim-message" dir="auto">“Hi! Can we book a terrace table for 4 people this Friday at 20:00? Also, do you have gluten-free options?”</p>
-                <div class="chat-time" id="sim-time">20:14 · Çok dilli otomatik algılama</div>
-              </div>
-            </div>
-
-            <div class="stage-box">
-              <div class="stage-label">
-                <span>Arka Plan Akışı</span>
-                <span>Otomasyon Motoru</span>
-              </div>
-              <div class="pipeline" id="sim-pipeline">
-                <div class="pipe-node is-active" data-step="0">
-                  <span class="pipe-title"><span class="pipe-idx">01</span> <span id="pipe-step-0">Dil Algıla (EN) &amp; Menü Kontrolü</span></span>
-                  <span class="pipe-state">Tamam</span>
-                </div>
-                <div class="pipe-node is-active" data-step="1">
-                  <span class="pipe-title"><span class="pipe-idx">02</span> <span id="pipe-step-1">Cuma 20:00 Teras Müsaitlik</span></span>
-                  <span class="pipe-state">Tamam</span>
-                </div>
-                <div class="pipe-node is-active" data-step="2">
-                  <span class="pipe-title"><span class="pipe-idx">03</span> <span id="pipe-step-2">İngilizce Onay &amp; Masa Kaydı</span></span>
-                  <span class="pipe-state" id="pipe-step-2-state">Onaylandı</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="stage-box">
-              <div class="stage-label">
-                <span>Çıktı &amp; Sonuç</span>
-                <span class="status-chip ok" id="sim-status">Rezervasyon Oluşturuldu</span>
-              </div>
-              <div class="record-list">
-                <div class="record-item">
-                  <span class="record-k" id="out-k1">kanal</span>
-                  <span class="record-v" id="out-v1">Instagram DM · İngilizce yanıt</span>
-                </div>
-                <div class="record-item">
-                  <span class="record-k" id="out-k2">rezervasyon</span>
-                  <span class="record-v" id="out-v2">Cuma 20:00 · 4 Kişi · Teras</span>
-                </div>
-                <div class="record-item">
-                  <span class="record-k" id="out-k3">menu_bilgisi</span>
-                  <span class="record-v" id="out-v3">Glutensiz seçenekler iletildi</span>
-                </div>
-                <div class="record-item">
-                  <span class="record-k" id="out-k4">isletme_ozeti</span>
-                  <span class="record-v" id="out-v4">Panel + Yöneticiye Türkçe bildirim</span>
-                </div>
-              </div>
-              <div class="ai-note" id="sim-ai-note">Misafir hangi dilde yazarsa aynı dilde doğal yanıt alır; işletme yöneticisi ise rezervasyon özetini kendi panelinde Türkçe olarak görür.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="kurulum" class="section">
       <div class="container">
         <div class="section-header">
@@ -2475,7 +2382,6 @@
         <a href="#restoran">Restoran</a>
         <a href="#kuafor">Kuaför</a>
         <a href="#erp">ERP</a>
-        <a href="#canli-demo">Örnekler</a>
         <a href="#demo-hesap">Demo Talep Et</a>
         <a href="#top">Yukarı dön ↑</a>
       </div>
@@ -2571,151 +2477,6 @@
         });
         promoVideo.addEventListener("ended", showCustomOverlay);
       }
-
-      /* Interactive 4-Tab Flow Inspector (Restoran & Kuaför) */
-      var scenarios = {
-        rest_en: {
-          channelBadge: "Instagram DM",
-          sender: "Yabancı Misafir",
-          channelTag: "Dil: English",
-          message: "“Hi! Can we book a terrace table for 4 people this Friday at 20:00? Also, do you have gluten-free options?”",
-          time: "20:14 · Çok dilli otomatik algılama",
-          pipe0: "Dil Algıla (EN) & Menü Kontrolü",
-          pipe1: "Cuma 20:00 Teras Müsaitlik",
-          pipe2: "İngilizce Onay & Masa Kaydı",
-          pipe2State: "Onaylandı",
-          status: "Rezervasyon Oluşturuldu",
-          k1: "kanal", v1: "Instagram DM · İngilizce yanıt",
-          k2: "rezervasyon", v2: "Cuma 20:00 · 4 Kişi · Teras",
-          k3: "menu_bilgisi", v3: "Glutensiz seçenekler iletildi",
-          k4: "isletme_ozeti", v4: "Panel + Yöneticiye Türkçe bildirim",
-          note: "Misafir hangi dilde yazarsa aynı dilde doğal yanıt alır; işletme yöneticisi ise rezervasyon özetini kendi panelinde Türkçe olarak görür."
-        },
-        rest_ar: {
-          channelBadge: "WhatsApp / Messenger",
-          sender: "Turist Misafir",
-          channelTag: "Dil: العربية",
-          message: "«مرحباً، هل يوجد طاولة متاحة لعائلة مكونة من ٦ أشخاص غداً الساعة ٧ مساءً؟ وهل جميع الأطباق حلال؟»",
-          time: "18:42 · İstenilen dilde anında iletişim",
-          pipe0: "Dil Algıla (AR) & Kurallar",
-          pipe1: "Yarın 19:00 6 Kişilik Masa",
-          pipe2: "Arapça Teyit & Hatırlatma Planla",
-          pipe2State: "Planlandı",
-          status: "Arapça Yanıt & Kayıt",
-          k1: "kanal", v1: "WhatsApp · Arapça otomatik yanıt",
-          k2: "rezervasyon", v2: "Yarın 19:00 · 6 Kişi · Aile Masası",
-          k3: "ic_bilgi", v3: "Helal menü & konum linki iletildi",
-          k4: "teyit", v4: "Rezervasyon öncesi Arapça hatırlatma",
-          note: "Ekibiniz yabancı dil bilmese bile turist misafirler kendi dillerinde eksiksiz bilgi alır ve rezervasyonunu saniyeler içinde tamamlar."
-        },
-        salon_booking: {
-          channelBadge: "Mobil Web Randevu",
-          sender: "Salon Müşterisi",
-          channelTag: "Uygulama İndirmeden",
-          message: "Seçim: Saç Kesimi (45 dk · 400 ₺) + Yıkama/Fön (30 dk · 250 ₺) → Uzman: Metin · 14:00",
-          time: "Toplam 75 dk · 650 ₺ · 5 Haneli Kod",
-          pipe0: "Çoklu Hizmet & Süre Hesabı",
-          pipe1: "Çakışma & İzin Kilidi",
-          pipe2: "Onay & 1 Saat Önce Hatırlatma",
-          pipe2State: "Onaylandı",
-          status: "Kod: #54826",
-          k1: "marka", v1: "Kendi Salon Adınız",
-          k2: "sure", v2: "20 saniyede mobilden seçim",
-          k3: "bildirim", v3: "Müşteri + Kuaföre WhatsApp",
-          k4: "hatirlatma", v4: "1 saat önce otomatik mesaj",
-          note: "Randevu oluştuğu anda müşteriye onay kodu gider, kuaföre bildirim düşer ve randevudan 1 saat önce otomatik hatırlatma planlanır."
-        },
-        salon_panel: {
-          channelBadge: "Yönetici & Kuaför Paneli",
-          sender: "Cep Paneli (PWA)",
-          channelTag: "OTP Güvenli Giriş",
-          message: "Tüm Salon / Personel Filtresi: Gerçekleşen Ciro, Planlı İşlemler, Komisyon Hakedişi ve Salon Net Kazancı",
-          time: "WhatsApp Hızlı Kayıt · İzin · Rapor Komutları",
-          pipe0: "WhatsApp OTP Doğrulama",
-          pipe1: "Tamamlanan İşlemleri Topla",
-          pipe2: "Hakediş & Net Kazanç",
-          pipe2State: "Hesaplandı",
-          status: "Ciro & Hakediş Hazır",
-          k1: "ciro", v1: "Gerçekleşen & Planlı Tutar",
-          k2: "hakedis", v2: "Personel % Komisyon Hesabı",
-          k3: "net_kazanc", v3: "Salon Net Kazancı + İptal",
-          k4: "komutlar", v4: "WhatsApp'tan hızlı walk-in kayıt",
-          note: "Yönetici tüm salon cirosunu ve net kazancı görür; her kuaför ise yalnızca kendi takvimini ve komisyon hakedişini telefonundan takip eder."
-        },
-        erp_panel: {
-          channelBadge: "Merkezi ERP Paneli",
-          sender: "Satış & Depo Tetikleyicisi",
-          channelTag: "Tek Veritabanı",
-          message: "Sipariş #4820 onaylandı (120 adet) → Depo stoku, üretim iş emri, muhasebe faturası ve satış primi eşzamanlı güncellenir.",
-          time: "Gerçek zamanlı senkronizasyon · Sıfır manuel aktarım",
-          pipe0: "Stok & Üretim Kapasite Kontrolü",
-          pipe1: "Muhasebe & Cari Otomatik Kayıt",
-          pipe2: "Yönetici Dashboard Güncelle",
-          pipe2State: "Senkronize",
-          status: "Tüm Birimler Güncel",
-          k1: "veritabani", v1: "Tek merkezi veri kaynağı",
-          k2: "otomasyon", v2: "Stok + Fatura + İK otomatik",
-          k3: "maliyet", v3: "Hata ve fazla stokta düşüş",
-          k4: "gorunurluk", v4: "Anlık kârlılık & nakit akışı",
-          note: "Bir departmanda oluşan işlem aynı saniyede muhasebe, stok, üretim ve yönetici raporlarına yansır; tam gerçek zamanlı görünürlük sağlar."
-        }
-      };
-
-      var tabs = document.querySelectorAll(".sim-tab");
-      var pipeNodes = document.querySelectorAll("#sim-pipeline .pipe-node");
-      var animTimers = [];
-
-      function clearTimers() {
-        animTimers.forEach(function (t) { clearTimeout(t); });
-        animTimers = [];
-      }
-
-      function applyScenario(key) {
-        var data = scenarios[key];
-        if (!data) return;
-
-        document.getElementById("sim-channel-badge").textContent = data.channelBadge;
-        document.getElementById("sim-sender").textContent = data.sender;
-        document.getElementById("sim-channel-tag").textContent = data.channelTag;
-        document.getElementById("sim-message").textContent = data.message;
-        document.getElementById("sim-time").textContent = data.time;
-        document.getElementById("pipe-step-0").textContent = data.pipe0;
-        document.getElementById("pipe-step-1").textContent = data.pipe1;
-        document.getElementById("pipe-step-2").textContent = data.pipe2;
-        document.getElementById("pipe-step-2-state").textContent = data.pipe2State;
-        document.getElementById("sim-status").textContent = data.status;
-
-        document.getElementById("out-k1").textContent = data.k1;
-        document.getElementById("out-v1").textContent = data.v1;
-        document.getElementById("out-k2").textContent = data.k2;
-        document.getElementById("out-v2").textContent = data.v2;
-        document.getElementById("out-k3").textContent = data.k3;
-        document.getElementById("out-v3").textContent = data.v3;
-        document.getElementById("out-k4").textContent = data.k4;
-        document.getElementById("out-v4").textContent = data.v4;
-        document.getElementById("sim-ai-note").textContent = data.note;
-
-        clearTimers();
-        if (reducedMotion) {
-          pipeNodes.forEach(function (n) { n.classList.add("is-active"); });
-          return;
-        }
-
-        pipeNodes.forEach(function (n) { n.classList.remove("is-active"); });
-        pipeNodes.forEach(function (node, idx) {
-          animTimers.push(setTimeout(function () {
-            node.classList.add("is-active");
-          }, 80 + idx * 130));
-        });
-      }
-
-      tabs.forEach(function (tab) {
-        tab.addEventListener("click", function () {
-          tabs.forEach(function (t) { t.setAttribute("aria-selected", "false"); });
-          tab.setAttribute("aria-selected", "true");
-          applyScenario(tab.getAttribute("data-scenario"));
-        });
-      });
 
       /* Clipboard Copy */
       var emailText = "iletisim@metinruzgar.com";
