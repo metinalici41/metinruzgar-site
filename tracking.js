@@ -9,7 +9,8 @@
   "use strict";
 
   var DEFAULT_CONFIG = {
-    ga4MeasurementId: "",   // Google Analytics 4 Örn: "G-XXXXXXXXXX"
+    googleTagId: "GTM-M7W952G2", // Google Etiketi    Örn: "GTM-XXXXXXXX"
+    ga4MeasurementId: "G-Q6R6JS9K2B", // Google Analytics 4 Örn: "G-XXXXXXXXXX"
     clarityProjectId: "",   // Microsoft Clarity  Örn: "abc123def4"
     metaPixelId: "",        // Meta / Instagram   Örn: "123456789012345"
     googleAdsId: "",        // Google Ads         Örn: "AW-123456789"
@@ -21,11 +22,12 @@
     : {};
 
   var CONFIG = {
-    ga4MeasurementId: String(override.ga4MeasurementId || DEFAULT_CONFIG.ga4MeasurementId).trim(),
-    clarityProjectId: String(override.clarityProjectId || DEFAULT_CONFIG.clarityProjectId).trim(),
-    metaPixelId: String(override.metaPixelId || DEFAULT_CONFIG.metaPixelId).trim(),
-    googleAdsId: String(override.googleAdsId || DEFAULT_CONFIG.googleAdsId).trim(),
-    googleAdsDemoLabel: String(override.googleAdsDemoLabel || DEFAULT_CONFIG.googleAdsDemoLabel).trim()
+    googleTagId: String(override.googleTagId !== undefined ? override.googleTagId : DEFAULT_CONFIG.googleTagId).trim(),
+    ga4MeasurementId: String(override.ga4MeasurementId !== undefined ? override.ga4MeasurementId : DEFAULT_CONFIG.ga4MeasurementId).trim(),
+    clarityProjectId: String(override.clarityProjectId !== undefined ? override.clarityProjectId : DEFAULT_CONFIG.clarityProjectId).trim(),
+    metaPixelId: String(override.metaPixelId !== undefined ? override.metaPixelId : DEFAULT_CONFIG.metaPixelId).trim(),
+    googleAdsId: String(override.googleAdsId !== undefined ? override.googleAdsId : DEFAULT_CONFIG.googleAdsId).trim(),
+    googleAdsDemoLabel: String(override.googleAdsDemoLabel !== undefined ? override.googleAdsDemoLabel : DEFAULT_CONFIG.googleAdsDemoLabel).trim()
   };
 
   var ATTRIBUTION_KEY = "mr_attribution";
@@ -130,15 +132,26 @@
   var hasClarity = false;
   var hasFbq = false;
 
-  /* 1. Google Analytics 4 & Google Ads */
-  if (CONFIG.ga4MeasurementId || CONFIG.googleAdsId) {
-    var primaryId = CONFIG.ga4MeasurementId || CONFIG.googleAdsId;
+  function hasScriptMatching(needle) {
+    var doc = global.document;
+    if (!doc || !doc.querySelectorAll || !needle) return false;
+    var scripts = doc.querySelectorAll("script[src]");
+    for (var i = 0; i < scripts.length; i++) {
+      var src = (scripts[i].getAttribute && scripts[i].getAttribute("src")) || scripts[i].src || "";
+      if (src.indexOf(needle) !== -1) return true;
+    }
+    return false;
+  }
+
+  /* 1. Google Etiketi (GTM / GA4) & Google Ads */
+  if (CONFIG.googleTagId || CONFIG.ga4MeasurementId || CONFIG.googleAdsId) {
+    var primaryId = CONFIG.googleTagId || CONFIG.ga4MeasurementId || CONFIG.googleAdsId;
     global.dataLayer = global.dataLayer || [];
     global.gtag = global.gtag || function () {
       global.dataLayer.push(arguments);
     };
     global.gtag("js", new Date());
-    if (CONFIG.ga4MeasurementId) {
+    if (!CONFIG.googleTagId && CONFIG.ga4MeasurementId) {
       global.gtag("config", CONFIG.ga4MeasurementId, {
         send_page_view: true,
         content_group: pageSector
@@ -147,7 +160,13 @@
     if (CONFIG.googleAdsId) {
       global.gtag("config", CONFIG.googleAdsId);
     }
-    injectScript("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(primaryId), true);
+    var alreadyLoaded = hasScriptMatching(primaryId) || hasScriptMatching("googletagmanager.com/");
+    if (!alreadyLoaded) {
+      var tagUrl = /^GTM-/i.test(primaryId)
+        ? "https://www.googletagmanager.com/gtm.js?id=" + encodeURIComponent(primaryId)
+        : "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(primaryId);
+      injectScript(tagUrl, true);
+    }
     hasGtag = true;
   }
 
