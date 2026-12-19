@@ -2253,7 +2253,7 @@
                   <span>Güncel menü linki, konum, alerjen bilgisi ve rezervasyon teyit hatırlatması</span>
                 </li>
               </ul>
-              <a class="sector-link is-amber" href="#restoran">Restoran özelliklerini incele →</a>
+              <a class="sector-link is-amber" href="/restoran-rezervasyon-otomasyonu">Restoran çözüm sayfasını incele →</a>
             </div>
           </article>
 
@@ -2280,7 +2280,7 @@
                   <span>Çakışma koruması, çalışan WhatsApp komutları ve kendi markanızla yayın</span>
                 </li>
               </ul>
-              <a class="sector-link" href="#kuafor">Kuaför özelliklerini incele →</a>
+              <a class="sector-link" href="/kuafor-randevu-sistemi">Kuaför çözüm sayfasını incele →</a>
             </div>
           </article>
 
@@ -2307,7 +2307,7 @@
                   <span>Yönetici panelinden gerçek zamanlı kârlılık, stok ve performans takibi</span>
                 </li>
               </ul>
-              <a class="sector-link is-sky" href="#erp">ERP faydalarını incele →</a>
+              <a class="sector-link is-sky" href="/erp-panel-yonetimi">ERP çözüm sayfasını incele →</a>
             </div>
           </article>
         </div>
@@ -2922,10 +2922,9 @@
       <span>© 2026 Metin Rüzgar · İşletme Otomasyonu &amp; ERP Panel Çözümleri</span>
       <div class="footer-links">
         <a href="#kayip-ciro">Kayıp Hesapla</a>
-        <a href="#cozumler">Sektörler</a>
-        <a href="#restoran">Restoran</a>
-        <a href="#kuafor">Kuaför</a>
-        <a href="#erp">ERP</a>
+        <a href="/restoran-rezervasyon-otomasyonu">Restoran Otomasyonu</a>
+        <a href="/kuafor-randevu-sistemi">Kuaför Randevu</a>
+        <a href="/erp-panel-yonetimi">ERP Yönetimi</a>
         <a href="#neden-biz">Neden Biz</a>
         <a href="#kurulum">Nasıl Çalışır</a>
         <a href="#sss">SSS</a>
@@ -2980,6 +2979,7 @@
     </form>
   </aside>
 
+  <script src="/tracking.js?v=20261219a"></script>
   <script>
     (function () {
       /* Mouse spotlight on glass bento cards */
@@ -3286,6 +3286,9 @@
                   ? "WhatsApp hattınıza da gönderildi"
                   : "Aşağıdaki butonlardan hemen açabilirsiniz";
                 var isRestoranDemo = d.demoType === "restoran" || String(d.demoUrl || "").indexOf("restoran-demo") !== -1;
+                if (window.MRTrackLead) {
+                  window.MRTrackLead(isRestoranDemo ? "restoran" : "kuafor", d.demoType || "");
+                }
                 var primaryBtnLabel = isRestoranDemo ? "Restoran Misafir Ekranını Aç →" : "Randevu Ekranını Aç →";
                 var panelBtnLabel = isRestoranDemo ? "Masa Yönetici Paneline Geç →" : "Yönetici Paneline Geç →";
                 demoStatus.innerHTML =
