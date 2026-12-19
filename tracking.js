@@ -11,7 +11,7 @@
   var DEFAULT_CONFIG = {
     googleTagId: "GTM-M7W952G2", // Google Etiketi    Örn: "GTM-XXXXXXXX"
     ga4MeasurementId: "G-Q6R6JS9K2B", // Google Analytics 4 Örn: "G-XXXXXXXXXX"
-    clarityProjectId: "",   // Microsoft Clarity  Örn: "abc123def4"
+    clarityProjectId: "zvhzib1btn", // Microsoft Clarity  Örn: "abc123def4"
     metaPixelId: "",        // Meta / Instagram   Örn: "123456789012345"
     googleAdsId: "",        // Google Ads         Örn: "AW-123456789"
     googleAdsDemoLabel: ""  // Google Ads Dönüşüm Örn: "AbCdEfGhIjKlMnOpQr"
