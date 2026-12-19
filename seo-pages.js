@@ -30,6 +30,12 @@
       lossSub: "Yoğun saatte açılmayan telefonlar, cevapsız DM'ler ve boş kalan masaların aylık toplam kaybı",
       itemWord: "masa"
     },
+    "restoran-sesli": {
+      missedUnit: "çağrı",
+      noshowUnit: "masa",
+      lossSub: "Cumartesi akşamı yoğun serviste açılmayan telefonlar, meşgule düşen aramalar ve boş kalan masaların aylık toplam kaybı",
+      itemWord: "masa"
+    },
     kuafor: {
       missedUnit: "talep",
       noshowUnit: "randevu",
@@ -86,6 +92,58 @@
     });
     renderRoi();
   }
+
+  /* 2b. Örnek Telefon Görüşmesi Sekmeleri */
+  var voiceTabs = document.querySelectorAll("[data-voice-tab]");
+  var voicePanels = document.querySelectorAll("[data-voice-panel]");
+  if (voiceTabs.length && voicePanels.length) {
+    voiceTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var targetKey = tab.getAttribute("data-voice-tab");
+        voiceTabs.forEach(function (btn) {
+          var active = btn === tab;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        voicePanels.forEach(function (panel) {
+          panel.hidden = panel.getAttribute("data-voice-panel") !== targetKey;
+        });
+      });
+    });
+  }
+
+  /* 2c. Paket Seçimi -> Demo Formu Ön Doldurma */
+  var pkgButtons = document.querySelectorAll("[data-select-package]");
+  pkgButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pkgName = btn.getAttribute("data-select-package") || "";
+      var channelSel = document.getElementById("demo-channel");
+      var noteEl = document.getElementById("demo-note");
+      var preferredVal = "Restoran / Kafe — Sesli Telefon Yapay Zekâ Karşılama & Rezervasyon";
+      if (channelSel && preferredVal) {
+        for (var i = 0; i < channelSel.options.length; i++) {
+          if (channelSel.options[i].value === preferredVal) {
+            channelSel.selectedIndex = i;
+            break;
+          }
+        }
+      }
+      if (noteEl && pkgName) {
+        var current = noteEl.value.trim();
+        if (!current || current.indexOf("Seçilen Paket:") === 0) {
+          noteEl.value = "Seçilen Paket: " + pkgName;
+        }
+      }
+      var target = document.getElementById("demo-hesap");
+      if (target && target.scrollIntoView) {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      var nameInput = document.getElementById("demo-fullname");
+      if (nameInput) {
+        setTimeout(function () { nameInput.focus(); }, 350);
+      }
+    });
+  });
 
   /* 3. Demo Formuna Yumuşak Kaydırma */
   var scrollBtns = document.querySelectorAll("[data-scroll-demo]");
