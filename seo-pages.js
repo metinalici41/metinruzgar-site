@@ -41,6 +41,12 @@
       noshowUnit: "randevu",
       lossSub: "Yoğun saatte kaçan telefonlar, unutulan mesajlar ve gelmeyen randevuların aylık toplam kaybı",
       itemWord: "randevu"
+    },
+    whatsapp: {
+      missedUnit: "mesaj",
+      noshowUnit: "randevu",
+      lossSub: "Mesai dışında yanıtlanamayan WhatsApp ve Instagram mesajları ile gelmeyen randevu ve masaların aylık toplam kaybı",
+      itemWord: "kayıt"
     }
   };
 
@@ -112,14 +118,15 @@
     });
   }
 
-  /* 2c. Paket Seçimi -> Demo Formu Ön Doldurma */
+  /* 2c. Paket / Sektör Seçimi -> Demo Formu Ön Doldurma */
   var pkgButtons = document.querySelectorAll("[data-select-package]");
   pkgButtons.forEach(function (btn) {
     btn.addEventListener("click", function () {
       var pkgName = btn.getAttribute("data-select-package") || "";
+      var customChannel = btn.getAttribute("data-select-channel") || "";
       var channelSel = document.getElementById("demo-channel");
       var noteEl = document.getElementById("demo-note");
-      var preferredVal = "Restoran / Kafe — Sesli Telefon Yapay Zekâ Karşılama & Rezervasyon";
+      var preferredVal = customChannel || "Restoran / Kafe — Sesli Telefon Yapay Zekâ Karşılama & Rezervasyon";
       if (channelSel && preferredVal) {
         for (var i = 0; i < channelSel.options.length; i++) {
           if (channelSel.options[i].value === preferredVal) {

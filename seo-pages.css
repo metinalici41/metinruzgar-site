@@ -140,7 +140,7 @@ body[data-sector="erp"] .ambient-canvas {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 
 .nav-links a {
@@ -534,9 +534,11 @@ body[data-sector="erp"] .feature-list li svg { color: var(--sky); }
 }
 .roi-slider-head label { font-size: 14px; font-weight: 500; color: var(--heading); }
 .roi-val { font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--amber); white-space: nowrap; }
-body[data-sector="kuafor"] .roi-val { color: var(--accent); }
+body[data-sector="kuafor"] .roi-val,
+body[data-sector="whatsapp"] .roi-val { color: var(--accent); }
 .roi-range { width: 100%; accent-color: var(--amber); cursor: pointer; }
-body[data-sector="kuafor"] .roi-range { accent-color: var(--accent); }
+body[data-sector="kuafor"] .roi-range,
+body[data-sector="whatsapp"] .roi-range { accent-color: var(--accent); }
 .roi-slider-scale {
   display: flex;
   justify-content: space-between;
@@ -923,6 +925,11 @@ details.faq-item[open] .faq-icon { transform: rotate(45deg); }
   border-color: var(--amber-border);
   color: var(--amber);
 }
+body[data-sector="whatsapp"] .voice-tab.is-active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
 .voice-panel { padding: 24px 20px; }
 .voice-panel[hidden] { display: none; }
 .voice-thread {
@@ -952,6 +959,11 @@ details.faq-item[open] .faq-icon { transform: rotate(45deg); }
   border-color: rgba(251, 191, 36, 0.28);
   color: #fef3c7;
 }
+body[data-sector="whatsapp"] .voice-turn.is-assistant {
+  background: rgba(52, 211, 153, 0.08);
+  border-color: var(--accent-border);
+  color: #d1fae5;
+}
 .voice-role {
   display: block;
   font-family: var(--font-mono);
@@ -964,6 +976,7 @@ details.faq-item[open] .faq-icon { transform: rotate(45deg); }
 }
 .voice-turn.is-caller .voice-role { color: #d4d4d8; }
 .voice-turn.is-assistant .voice-role { color: var(--amber); }
+body[data-sector="whatsapp"] .voice-turn.is-assistant .voice-role { color: var(--accent); }
 .voice-summary-bar {
   margin: 18px auto 0;
   max-width: 780px;
