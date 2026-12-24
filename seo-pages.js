@@ -8,9 +8,11 @@
 
   var pageSector = (document.body && document.body.getAttribute("data-sector")) || "genel";
 
-  /* 1. Tanıtım Videosu (Kuaför ve Restoran Sayfaları) */
+  /* 1. Tanıtım Videosu (Kuaför, Restoran ve İzleme Sayfaları + Bölüm/Zaman Damgası Bağlantıları) */
   var promoVideo = document.getElementById("promo-video");
   var videoOverlay = document.getElementById("video-play-overlay");
+  var chapterLinks = Array.prototype.slice.call(document.querySelectorAll("[data-video-seek]"));
+
   function showSpokeOverlay() {
     if (!promoVideo || !videoOverlay) return;
     promoVideo.removeAttribute("controls");
@@ -22,6 +24,19 @@
     promoVideo.setAttribute("controls", "controls");
     promoVideo.controls = true;
     videoOverlay.hidden = true;
+  }
+  function setActiveChapterByTime(sec) {
+    if (!chapterLinks.length) return;
+    var activeLink = null;
+    chapterLinks.forEach(function (link) {
+      var start = Number(link.getAttribute("data-video-seek"));
+      if (!isNaN(start) && sec >= start - 0.1) {
+        activeLink = link;
+      }
+    });
+    chapterLinks.forEach(function (link) {
+      link.classList.toggle("is-active", link === activeLink);
+    });
   }
   if (promoVideo && videoOverlay) {
     videoOverlay.addEventListener("click", function () {
@@ -35,6 +50,49 @@
       if (promoVideo.ended) showSpokeOverlay();
     });
     promoVideo.addEventListener("ended", showSpokeOverlay);
+  }
+  if (promoVideo && chapterLinks.length) {
+    var applyInitialSeek = function () {
+      var params = new URLSearchParams(window.location.search || "");
+      var rawT = params.get("t");
+      if (rawT === null || rawT === "") {
+        setActiveChapterByTime(0);
+        return;
+      }
+      var targetSec = parseFloat(rawT);
+      if (isNaN(targetSec) || targetSec < 0) return;
+      if (promoVideo.duration && !isNaN(promoVideo.duration)) {
+        targetSec = Math.min(targetSec, Math.max(0, promoVideo.duration - 0.25));
+      }
+      try {
+        promoVideo.currentTime = targetSec;
+      } catch (_e) {}
+      setActiveChapterByTime(targetSec);
+    };
+    if (promoVideo.readyState >= 1) {
+      applyInitialSeek();
+    } else {
+      promoVideo.addEventListener("loadedmetadata", applyInitialSeek, { once: true });
+    }
+    promoVideo.addEventListener("timeupdate", function () {
+      setActiveChapterByTime(promoVideo.currentTime || 0);
+    });
+    chapterLinks.forEach(function (link) {
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        var sec = parseFloat(link.getAttribute("data-video-seek"));
+        if (isNaN(sec) || sec < 0) return;
+        hideSpokeOverlay();
+        try {
+          promoVideo.currentTime = sec;
+        } catch (_e) {}
+        setActiveChapterByTime(sec);
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", "?t=" + Math.round(sec));
+        }
+        promoVideo.play().catch(function () {});
+      });
+    });
   }
 
   /* 2. Sektörel Kayıp Ciro / ROI Hesaplayıcı */
