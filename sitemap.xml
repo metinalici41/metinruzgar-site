@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://metinruzgar.com/restoran-rezervasyon-otomasyonu</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -153,7 +153,7 @@
   </url>
   <url>
     <loc>https://metinruzgar.com/kuafor-randevu-sistemi</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <video:video>
@@ -181,5 +181,35 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/rehber</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/rehber/kuafor-gelmeyen-musteri-no-show-nasil-azaltilir</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/rehber/restoran-sabit-hat-yapay-zeka-sesli-asistan-kurulumu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/rehber/komisyonsuz-restoran-rezervasyon-vs-araci-platformlar</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
