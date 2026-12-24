@@ -3,9 +3,18 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://metinruzgar.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://metinruzgar.com/assets/restoran-tanitim-poster.jpg</video:thumbnail_loc>
+      <video:title>Restoran Sesli Yapay Zekâ Menü ve Rezervasyon Asistanı Canlı Görüşme Örneği</video:title>
+      <video:description>Müşterinin restoranı telefonla arayıp hoparlörde sesli yapay zekâ asistanından güncel menüleri ve fiyatları dinlediği, Cumartesi akşamı 20:00 teras masası ile ön menü seçimini yaptığı ve telefon teyidiyle anında rezervasyon onayı aldığı canlı görüşme örneği.</video:description>
+      <video:content_loc>https://metinruzgar.com/assets/restoran-tanitim-video.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-24T13:30:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://metinruzgar.com/assets/tanitim-poster.jpg</video:thumbnail_loc>
       <video:title>Uygulamasız Kuaför ve Berber WhatsApp Randevu Sistemi Canlı Örneği</video:title>
@@ -24,15 +33,33 @@
   </url>
   <url>
     <loc>https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://metinruzgar.com/assets/restoran-tanitim-poster.jpg</video:thumbnail_loc>
+      <video:title>Restoran Sesli Yapay Zekâ Menü ve Rezervasyon Asistanı Canlı Görüşme Örneği</video:title>
+      <video:description>Müşterinin restoranı telefonla arayıp hoparlörde sesli yapay zekâ asistanından güncel menüleri ve fiyatları dinlediği, Cumartesi akşamı 20:00 teras masası ile ön menü seçimini yaptığı ve telefon teyidiyle anında rezervasyon onayı aldığı canlı görüşme örneği.</video:description>
+      <video:content_loc>https://metinruzgar.com/assets/restoran-tanitim-video.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-24T13:30:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://metinruzgar.com/restoran-rezervasyon-otomasyonu</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://metinruzgar.com/assets/restoran-tanitim-poster.jpg</video:thumbnail_loc>
+      <video:title>Restoran Sesli Yapay Zekâ Menü ve Rezervasyon Asistanı Canlı Görüşme Örneği</video:title>
+      <video:description>Müşterinin restoranı telefonla arayıp hoparlörde sesli yapay zekâ asistanından güncel menüleri ve fiyatları dinlediği, Cumartesi akşamı 20:00 teras masası ile ön menü seçimini yaptığı ve telefon teyidiyle anında rezervasyon onayı aldığı canlı görüşme örneği.</video:description>
+      <video:content_loc>https://metinruzgar.com/assets/restoran-tanitim-video.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-24T13:30:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://metinruzgar.com/kuafor-randevu-sistemi</loc>

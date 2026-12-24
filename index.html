@@ -59,6 +59,20 @@
       },
       {
         "@type": "VideoObject",
+        "@id": "https://metinruzgar.com/#restoran-promo-video",
+        "name": "Restoran Sesli Yapay Zekâ Menü ve Rezervasyon Asistanı Canlı Görüşme Örneği",
+        "description": "Müşterinin restoranı telefonla arayıp hoparlörde sesli yapay zekâ asistanından güncel menüleri ve fiyatları dinlediği, Cumartesi akşamı 20:00 teras masası ile ön menü seçimini yaptığı ve telefon teyidiyle anında rezervasyon onayı aldığı canlı görüşme örneği.",
+        "thumbnailUrl": ["https://metinruzgar.com/assets/restoran-tanitim-poster.jpg"],
+        "uploadDate": "2026-12-24T13:30:00+03:00",
+        "duration": "PT1M",
+        "contentUrl": "https://metinruzgar.com/assets/restoran-tanitim-video.mp4",
+        "inLanguage": "tr-TR",
+        "publisher": {
+          "@id": "https://metinruzgar.com/#person"
+        }
+      },
+      {
+        "@type": "VideoObject",
         "@id": "https://metinruzgar.com/#promo-video",
         "name": "Uygulamasız Kuaför ve Berber WhatsApp Randevu Sistemi Canlı Örneği",
         "description": "Müşterilerin uygulama indirmeden WhatsApp üzerinden 20 saniyede hizmet, kuaför ve saat seçtiği; otomatik onay, 1 saat önce hatırlatma ve personel hakediş takibi sunan salon otomasyonu örneği.",
@@ -703,6 +717,64 @@
       background: rgba(12, 12, 16, 0.82);
       border: 1px solid var(--border-strong);
       color: var(--heading);
+    }
+
+    .video-tabs {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-strong);
+    }
+
+    .video-tab-btn {
+      appearance: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .video-tab-btn:hover {
+      color: var(--heading);
+    }
+
+    .video-tab-btn[data-video-tab="restoran"].is-active {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+
+    .video-tab-btn[data-video-tab="kuafor"].is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .video-frame.is-amber {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.18),
+        0 34px 90px -20px rgba(0, 0, 0, 0.88),
+        0 0 85px -25px rgba(251, 191, 36, 0.24);
+    }
+
+    .video-frame.is-amber .video-play-circle {
+      border-color: rgba(251, 191, 36, 0.55);
+      box-shadow: 0 0 36px rgba(251, 191, 36, 0.30);
+      color: var(--amber);
+    }
+
+    .video-frame.is-amber .video-overlay:hover .video-play-circle {
+      background: var(--amber);
+      color: var(--bg);
     }
 
     .video-caption {
@@ -2209,23 +2281,27 @@
         </div>
 
         <div id="tanitim-videosu" class="video-showcase">
-          <div class="video-frame">
+          <div class="video-tabs" role="tablist" aria-label="Örnek sistem videoları">
+            <button type="button" class="video-tab-btn is-active" data-video-tab="restoran" role="tab" aria-selected="true">Restoran · 1:00</button>
+            <button type="button" class="video-tab-btn" data-video-tab="kuafor" role="tab" aria-selected="false">Kuaför · 0:29</button>
+          </div>
+          <div class="video-frame is-amber" id="promo-video-frame">
             <div class="video-inner">
-              <video id="promo-video" src="/assets/tanitim-video.mp4" poster="/assets/tanitim-poster.jpg" playsinline preload="metadata">
+              <video id="promo-video" src="/assets/restoran-tanitim-video.mp4" poster="/assets/restoran-tanitim-poster.jpg" playsinline preload="metadata">
                 Tarayıcınız video etiketini desteklemiyor.
               </video>
-              <button type="button" class="video-overlay" id="video-play-overlay" aria-label="Örnek sistem videosunu oynat">
+              <button type="button" class="video-overlay" id="video-play-overlay" aria-label="Restoran sesli asistan tanıtım videosunu oynat">
                 <span class="video-play-circle" aria-hidden="true">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M8 5.5v13l11-6.5-11-6.5z"/>
                   </svg>
                 </span>
-                <span class="video-overlay-label">Örnek Sistemi İzle · 0:29</span>
+                <span class="video-overlay-label" id="video-overlay-label">Sesli Asistanı İzle · 1:00</span>
               </button>
             </div>
           </div>
 
-          <div class="video-caption">Canlı Uygulama Örneği · Kuaför &amp; Berber Otomasyonu</div>
+          <div class="video-caption" id="video-caption">Canlı Görüşme Örneği · Restoran Sesli Asistanı</div>
         </div>
       </div>
     </section>
@@ -3090,18 +3166,43 @@
         });
       }
 
-      /* Embedded Video Player */
+      /* Embedded Video Player + 2-Tab Sector Switcher */
       var promoVideo = document.getElementById("promo-video");
+      var promoVideoFrame = document.getElementById("promo-video-frame");
       var playOverlay = document.getElementById("video-play-overlay");
+      var overlayLabel = document.getElementById("video-overlay-label");
+      var videoCaption = document.getElementById("video-caption");
+      var videoTabs = document.querySelectorAll("[data-video-tab]");
+
+      var videoCatalog = {
+        restoran: {
+          src: "/assets/restoran-tanitim-video.mp4",
+          poster: "/assets/restoran-tanitim-poster.jpg",
+          label: "Sesli Asistanı İzle · 1:00",
+          caption: "Canlı Görüşme Örneği · Restoran Sesli Asistanı",
+          aria: "Restoran sesli asistan tanıtım videosunu oynat",
+          amber: true
+        },
+        kuafor: {
+          src: "/assets/tanitim-video.mp4",
+          poster: "/assets/tanitim-poster.jpg",
+          label: "Örnek Sistemi İzle · 0:29",
+          caption: "Canlı Uygulama Örneği · Kuaför & Berber Otomasyonu",
+          aria: "Kuaför randevu sistemi videosunu oynat",
+          amber: false
+        }
+      };
 
       function showCustomOverlay() {
         if (!promoVideo || !playOverlay) return;
+        promoVideo.removeAttribute("controls");
         promoVideo.controls = false;
         playOverlay.hidden = false;
       }
 
       function showNativeControls() {
         if (!promoVideo || !playOverlay) return;
+        promoVideo.setAttribute("controls", "controls");
         promoVideo.controls = true;
         playOverlay.hidden = true;
       }
@@ -3118,6 +3219,30 @@
           if (promoVideo.ended) showCustomOverlay();
         });
         promoVideo.addEventListener("ended", showCustomOverlay);
+      }
+
+      if (videoTabs.length && promoVideo) {
+        videoTabs.forEach(function (tab) {
+          tab.addEventListener("click", function () {
+            var key = tab.getAttribute("data-video-tab");
+            var cfg = videoCatalog[key];
+            if (!cfg) return;
+            videoTabs.forEach(function (btn) {
+              var active = btn === tab;
+              btn.classList.toggle("is-active", active);
+              btn.setAttribute("aria-selected", active ? "true" : "false");
+            });
+            promoVideo.pause();
+            showCustomOverlay();
+            promoVideo.setAttribute("src", cfg.src);
+            promoVideo.setAttribute("poster", cfg.poster);
+            if (overlayLabel) overlayLabel.textContent = cfg.label;
+            if (videoCaption) videoCaption.textContent = cfg.caption;
+            if (playOverlay) playOverlay.setAttribute("aria-label", cfg.aria);
+            if (promoVideoFrame) promoVideoFrame.classList.toggle("is-amber", cfg.amber);
+            promoVideo.load();
+          });
+        });
       }
 
       /* Clipboard Copy */

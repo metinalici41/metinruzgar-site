@@ -8,18 +8,33 @@
 
   var pageSector = (document.body && document.body.getAttribute("data-sector")) || "genel";
 
-  /* 1. Tanıtım Videosu (Kuaför Sayfası) */
+  /* 1. Tanıtım Videosu (Kuaför ve Restoran Sayfaları) */
   var promoVideo = document.getElementById("promo-video");
   var videoOverlay = document.getElementById("video-play-overlay");
+  function showSpokeOverlay() {
+    if (!promoVideo || !videoOverlay) return;
+    promoVideo.removeAttribute("controls");
+    promoVideo.controls = false;
+    videoOverlay.hidden = false;
+  }
+  function hideSpokeOverlay() {
+    if (!promoVideo || !videoOverlay) return;
+    promoVideo.setAttribute("controls", "controls");
+    promoVideo.controls = true;
+    videoOverlay.hidden = true;
+  }
   if (promoVideo && videoOverlay) {
     videoOverlay.addEventListener("click", function () {
-      promoVideo.setAttribute("controls", "controls");
-      videoOverlay.hidden = true;
-      promoVideo.play().catch(function () {});
+      hideSpokeOverlay();
+      promoVideo.play().catch(function () {
+        showSpokeOverlay();
+      });
     });
-    promoVideo.addEventListener("play", function () {
-      videoOverlay.hidden = true;
+    promoVideo.addEventListener("play", hideSpokeOverlay);
+    promoVideo.addEventListener("pause", function () {
+      if (promoVideo.ended) showSpokeOverlay();
     });
+    promoVideo.addEventListener("ended", showSpokeOverlay);
   }
 
   /* 2. Sektörel Kayıp Ciro / ROI Hesaplayıcı */

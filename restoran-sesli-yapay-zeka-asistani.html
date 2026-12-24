@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/seo-pages.css?v=20261221b">
+  <link rel="stylesheet" href="/seo-pages.css?v=20261224a">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
@@ -83,6 +83,18 @@
             }
           ]
         }
+      },
+      {
+        "@type": "VideoObject",
+        "@id": "https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani#promo-video",
+        "name": "Restoran Sesli Yapay Zekâ Menü ve Rezervasyon Asistanı Canlı Görüşme Örneği",
+        "description": "Müşterinin restoranı telefonla arayıp hoparlörde sesli yapay zekâ asistanından güncel menüleri ve fiyatları dinlediği, Cumartesi akşamı 20:00 teras masası ile ön menü seçimini yaptığı ve telefon teyidiyle anında rezervasyon onayı aldığı canlı görüşme örneği.",
+        "thumbnailUrl": ["https://metinruzgar.com/assets/restoran-tanitim-poster.jpg"],
+        "uploadDate": "2026-12-24T13:30:00+03:00",
+        "duration": "PT1M",
+        "contentUrl": "https://metinruzgar.com/assets/restoran-tanitim-video.mp4",
+        "inLanguage": "tr-TR",
+        "publisher": { "@type": "Person", "@id": "https://metinruzgar.com/#person", "name": "Metin Rüzgar", "url": "https://metinruzgar.com/" }
       },
       {
         "@type": "FAQPage",
@@ -164,7 +176,7 @@
           <span>Restoran Sesli Yapay Zekâ Asistanı</span>
         </nav>
 
-        <div class="hero-grid single-col">
+        <div class="hero-grid has-media">
           <div>
             <div class="hero-badge">
               <span class="pulse-dot is-amber" aria-hidden="true"></span>
@@ -193,6 +205,23 @@
               <button type="button" class="btn btn-glass" data-scroll-demo data-track-cta="hero_sesli_demo">30 Dk Canlı Demo Oluştur</button>
               <a class="btn btn-glass" href="/restoran-panel?preview=1" data-track-cta="preview_sesli_panel">Masa Panelini Önizle</a>
             </div>
+          </div>
+
+          <div class="video-showcase">
+            <div class="video-frame is-amber">
+              <div class="video-inner">
+                <video id="promo-video" src="/assets/restoran-tanitim-video.mp4" poster="/assets/restoran-tanitim-poster.jpg" playsinline preload="metadata">
+                  Tarayıcınız video etiketini desteklemiyor.
+                </video>
+                <button type="button" class="video-overlay" id="video-play-overlay" aria-label="Restoran sesli asistan tanıtım videosunu oynat">
+                  <span class="video-play-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+                  </span>
+                  <span class="video-overlay-label">Sesli Asistanı İzle · 1:00</span>
+                </button>
+              </div>
+            </div>
+            <div class="video-caption">Canlı Görüşme Örneği · Menü ve Rezervasyon Asistanı</div>
           </div>
         </div>
       </div>
@@ -680,6 +709,6 @@
     </form>
   </aside>
 
-  <script src="/seo-pages.js?v=20261221a"></script>
+  <script src="/seo-pages.js?v=20261224a"></script>
 </body>
 </html>
