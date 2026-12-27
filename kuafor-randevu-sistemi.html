@@ -119,17 +119,17 @@
           },
           {
             "@type": "Question",
-            "name": "Aynı anda birden fazla işlem veya VIP bakım paketi seçilebilir mi?",
+            "name": "Aynı Anda Birden Fazla İşlem veya VIP Bakım Paketi Seçilebilir mi?",
             "acceptedAnswer": { "@type": "Answer", "text": "Evet. Birden fazla hizmet seçildiğinde sistem toplam süreyi otomatik toplar ve VIP bakım paketi gibi kapsayıcı paketlerle çakışan alt hizmetlerin aynı anda seçilmesini engeller." }
           },
           {
             "@type": "Question",
-            "name": "Kapıdan randevusuz gelen müşteri takvime nasıl işlenir?",
+            "name": "Kapıdan Randevusuz Gelen Müşteri Takvime Nasıl İşlenir?",
             "acceptedAnswer": { "@type": "Answer", "text": "Kayıtlı kuaför kendi WhatsApp hattından /kayıt yazıp müşteri adı ve hizmeti belirtir; çalışan o an müsaitse sistem saat sormadan doğrudan takvime işler." }
           },
           {
             "@type": "Question",
-            "name": "Kuaför izinli olduğunda veya salon erken kapatıldığında o günkü randevular ne olur?",
+            "name": "Kuaför İzinli Olduğunda veya Salon Erken Kapatıldığında O Günkü Randevular Ne Olur?",
             "acceptedAnswer": { "@type": "Answer", "text": "Yönetici panelinden salon tek tuşla kapatıldığında veya çalışan /izinliyim yazdığında çakışan müşterilere otomatik iptal ve yeni randevu bağlantısı gönderilir." }
           }
         ]
@@ -364,6 +364,100 @@
             </ul>
           </article>
         </div>
+
+        <div class="guide-table-wrap" style="margin-top: 28px;">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th>Kriter</th>
+                <th>Defter ve Manuel Mesaj</th>
+                <th>Pazar Yeri Uygulamaları</th>
+                <th>Metin Rüzgar Salon Sistemi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Müşteri Uygulama İndirme</strong></td>
+                <td>Gerekmez ama telefon trafiği yoğundur</td>
+                <td>Uygulama ve üyelik zorunluluğu vardır</td>
+                <td>Uygulamasız bağlantı, 20 saniyede randevu</td>
+              </tr>
+              <tr>
+                <td><strong>Komisyon ve Rakip Görünümü</strong></td>
+                <td>Yok</td>
+                <td>Komisyon kesilir, rakipleriniz yanında görünür</td>
+                <td>%0 komisyon, yalnızca sizin salon markanız</td>
+              </tr>
+              <tr>
+                <td><strong>İşlem Süresi ve Çakışma Koruması</strong></td>
+                <td>Elle kontrol, çifte randevu riski</td>
+                <td>Sabit aralıklar veya kısıtlı paket kuralı</td>
+                <td>Otomatik süre toplama, dolu saatler gizlenir</td>
+              </tr>
+              <tr>
+                <td><strong>Otomatik WhatsApp Hatırlatma</strong></td>
+                <td>Tek tek mesaj atmak gerekir</td>
+                <td>Uygulama bildirimi veya ek SMS paketi</td>
+                <td>1 saat önce otomatik WhatsApp hatırlatması</td>
+              </tr>
+              <tr>
+                <td><strong>Kapıdan Gelen Müşteri Kaydı</strong></td>
+                <td>Deftere yazılır, online takvim şaşar</td>
+                <td>Panele girip manuel kayıt açmak gerekir</td>
+                <td>WhatsApp'tan tek komutla anında takvimde</td>
+              </tr>
+              <tr>
+                <td><strong>Personel Hakediş ve Net Kazanç</strong></td>
+                <td>Ay sonunda hesap makinesiyle yapılır</td>
+                <td>Genellikle temel ciro özetiyle sınırlıdır</td>
+                <td>Personel oranına göre anlık prim ve Excel raporu</td>
+              </tr>
+              <tr>
+                <td><strong>Şahsi Sohbet ve Grup Kalkanı</strong></td>
+                <td>Yok</td>
+                <td>Ayrı uygulama kullanımı gerektirir</td>
+                <td>Özel mesaj ve gruplara kesinlikle karışmaz</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="ornek-senaryo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Örnek Salon Akışı</div>
+          <h2>Sabah Açılıştan Gün Sonu Hakedişine Tek Düzen</h2>
+          <p>Uygulamasız randevu akışının bir salonun günlük çalışma temposunda kesimden kasa kapanışına kadar nasıl işlediğini inceleyin.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="bento-card">
+            <span class="sector-badge">Sabah 09:00 · Akıllı Takvim</span>
+            <h3>Çakışmasız Saatler ve Kapıdan Müşteri Kaydı</h3>
+            <p>Her hizmetin gerçek süresi otomatik hesaplanır, izinli çalışanların saatleri takvimde gizlenir. Salona randevusuz gelen misafirler ise çalışanın WhatsApp hattından gönderdiği tek komutla çakışma olmadan günün planına eklenir.</p>
+            <a class="sector-link" href="/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi">WhatsApp randevu rehberi →</a>
+          </article>
+
+          <article class="bento-card">
+            <span class="sector-badge">Cumartesi Yoğunluğu · Hatırlatma</span>
+            <h3>20 Saniyede Onay ve Boş Koltuk Koruması</h3>
+            <p>Müşteriniz uygulama indirmeden randevusunu oluşturur ve saatinden 1 saat önce otomatik WhatsApp hatırlatması alır. Plan değişikliği olursa tek dokunuşla iptal edilir ve o saat beklemeden başka bir müşteriye açılır.</p>
+            <a class="sector-link" href="/rehber/kuafor-gelmeyen-musteri-no-show-nasil-azaltilir">No-show azaltma rehberi →</a>
+          </article>
+
+          <article class="bento-card">
+            <span class="sector-badge">Akşam 20:30 · Hakediş Özeti</span>
+            <h3>Defter ve Hesap Makinesi Olmadan Net Kazanç</h3>
+            <p>Tamamlanan her hizmet seçilen kuaför veya uzmanın komisyon oranıyla otomatik eşleşir. Günlük ciro, personel hakedişi ve salonun net kazancı telefonunuzda hazırdır; isterseniz tek tıkla Excel raporu alabilirsiniz.</p>
+            <a class="sector-link" href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">Hakediş ve prim rehberi →</a>
+          </article>
+        </div>
+
+        <div class="guide-callout" style="margin-top: 24px;">
+          <strong>Çoklu Salon Uyumluluğu:</strong> Bu yapı bay ve bayan kuaförleri, berberler ve çoklu hizmet veren estetik salonları için aynı sadelikle çalışır. Cilt bakımı, lazer epilasyon ve protez tırnak gibi farklı süreli işlemlerin planlanması için <a href="/rehber/guzellik-merkezi-whatsapp-randevu-sistemi">güzellik merkezi WhatsApp randevu rehberimizi</a> inceleyebilirsiniz. Müşteri listesi ve işlem geçmişi tamamen salonunuzda kaldığı için düzenli müşterilerinize doğrudan kendi markanızla ulaşmaya devam edersiniz; ek komisyon veya reklam ücreti ödemeden randevu alışkanlığını doğrudan kendi işletme kanalınızda büyütürsünüz.
+        </div>
       </div>
     </section>
 
@@ -395,15 +489,15 @@
             <div class="faq-answer">Kendi salon adınızla randevu oluşturabilir, yönetici paneline geçip ciro, personel hakedişi ve takvim yönetimini canlı olarak test edebilirsiniz.</div>
           </details>
           <details class="faq-item">
-            <summary><span>Aynı anda birden fazla işlem veya VIP bakım paketi seçilebilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <summary><span>Aynı Anda Birden Fazla İşlem veya VIP Bakım Paketi Seçilebilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">Evet. Birden fazla hizmet seçildiğinde sistem toplam süreyi otomatik toplar ve VIP bakım paketi gibi kapsayıcı paketlerle çakışan alt hizmetlerin aynı anda seçilmesini engeller.</div>
           </details>
           <details class="faq-item">
-            <summary><span>Kapıdan randevusuz gelen müşteri takvime nasıl işlenir?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <summary><span>Kapıdan Randevusuz Gelen Müşteri Takvime Nasıl İşlenir?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">Kayıtlı kuaför kendi WhatsApp hattından /kayıt yazıp müşteri adı ve hizmeti belirtir; çalışan o an müsaitse sistem saat sormadan doğrudan takvime işler.</div>
           </details>
           <details class="faq-item">
-            <summary><span>Kuaför izinli olduğunda veya salon erken kapatıldığında o günkü randevular ne olur?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+            <summary><span>Kuaför İzinli Olduğunda veya Salon Erken Kapatıldığında O Günkü Randevular Ne Olur?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">Yönetici panelinden salon tek tuşla kapatıldığında veya çalışan /izinliyim yazdığında çakışan müşterilere otomatik iptal ve yeni randevu bağlantısı gönderilir.</div>
           </details>
         </div>
@@ -492,7 +586,7 @@
           <div class="bento-card">
             <span class="sector-badge is-sky">Diğer Rehberler</span>
             <h3>Hakediş ve 2026 Fiyat Rehberi</h3>
-            <p>Otomatik prim hesaplama, CSV raporlama ve 2026 randevu programı fiyat modeli karşılaştırması.</p>
+            <p>Otomatik prim hesaplama, Excel raporlama ve 2026 randevu programı fiyat modeli karşılaştırması.</p>
             <a class="sector-link" href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">Hakediş rehberi →</a><br>
             <a class="sector-link" href="/rehber/kuafor-berber-randevu-programi-fiyatlari-2026" style="margin-top: 6px;">2026 fiyat rehberi →</a><br>
             <a class="sector-link is-sky" href="/rehber" style="margin-top: 6px;">Tüm rehberler →</a>
