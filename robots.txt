@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://metinruzgar.com/sitemap.xml
+# LLM Hizmet Özeti: https://metinruzgar.com/llms.txt

@@ -1,0 +1,58 @@
+# Metin Rüzgar — İşletme Otomasyonu, Sesli Yapay Zekâ ve Merkezi ERP Sistemleri
+
+> Türkiye genelinde restoran, kafe, kuaför, berber, güzellik merkezi ve çok şubeli KOBİ'ler için %0 komisyonla kendi telefon, WhatsApp ve kurumsal web adresleri üzerinde çalışan sesli yapay zekâ telefon asistanı, uygulamasız randevu/rezervasyon otomasyonu ve web tabanlı merkezi ERP panel çözümleri.
+
+**Çalışma Modeli:** Metin Rüzgar bir aracı pazar yeri değildir; rezervasyon, kuver veya randevu başına %0 komisyon kesilir ve tüm müşteri verisi %100 işletmenin kendi yönetim panelinde kalır. İşletmenin mevcut sabit hattı (0212, 0216, 0232 vb.), 0850 numarası ve mevcut WhatsApp hattı değişmeden uzaktan kurulur.
+
+**Canlı Saha Referansı (Zarif Kuaför):** Bay ve bayan kuaför bölümleriyle aktif hizmet veren Zarif Kuaför kurulumunda; uygulama ve şifre gerektirmeyen 20 saniyelik randevu ekranı, kişisel ve grup WhatsApp sohbetlerine müdahale etmeyen kasıtlı talep filtresi, kapıdan gelen misafir hızlı kaydı, randevudan 1 saat önce otomatik hatırlatma ve tek kullanımlık doğrulama kodlu personel hakediş/ciro paneli her gün canlı olarak çalışmaktadır.
+
+**Canlı Deneme ve İletişim:** Ziyaretçiler form doldurmadan interaktif önizleme ekranlarını (`/kuafor-randevu-sistemi#hizli-onizleme`, `/guzellik-merkezi-randevu-sistemi#hizli-onizleme`, `/erp-panel-yonetimi#canli-onizleme`) deneyebilir, restoran sesli yapay zekâ asistanının gerçek karşılama sesini (`/restoran-sesli-yapay-zeka-asistani`) tek tuşla dinleyebilir veya işletme adına özel 30 dakikalık ücretsiz canlı demo (`https://metinruzgar.com/#demo-hesap`) talep edebilir. Sabit paket dayatması yerine işletmenin çağrı/mesaj hacmine, şube ve uzman sayısına göre komisyonsuz kurulum yapılır.
+
+- **Web:** https://metinruzgar.com/
+- **E-posta:** iletisim@metinruzgar.com
+- **YouTube:** https://youtube.com/@metinruzgarai
+- **Instagram:** https://www.instagram.com/metinruzgar.ai/
+- **LinkedIn:** https://www.linkedin.com/in/metinruzgarai
+
+## Ana Çözümler ve Ticari Hizmet Sayfaları
+
+- [Metin Rüzgar Ana Sayfa](https://metinruzgar.com/): Restoran sesli yapay zekâ asistanı, kuaför ve güzellik merkezi WhatsApp randevu sistemi, merkezi ERP paneli, kayıp ciro hesaplayıcı ve Zarif Kuaför vaka analizi.
+- [Restoran Sesli Yapay Zekâ Telefon Asistanı](https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani): Mevcut sabit hat veya 0850 numara değişmeden 7/24 ilk çalışta doğal insan sesiyle çağrı karşılama, fiyatlı menü aktarımı, çok dilli telefon rezervasyonu ve tek tuşla gerçek ses örneği.
+- [Komisyonsuz Restoran Rezervasyon Otomasyonu](https://metinruzgar.com/restoran-rezervasyon-otomasyonu): Telefon, Instagram DM, Reels yorumu ve WhatsApp üzerinden çok dilli masa rezervasyonu, 3 saat önce no-show teyidi, Google yorum kalkanı ve %0 komisyonlu masa paneli.
+- [WhatsApp Randevu ve Rezervasyon Botu](https://metinruzgar.com/whatsapp-randevu-ve-rezervasyon-botu): Kuaför, güzellik merkezi ve restoranlar için kişisel sohbetlere ve gruplara karışmayan akıllı WhatsApp ve Instagram otomasyonu.
+- [Kuaför ve Berber Randevu Sistemi](https://metinruzgar.com/kuafor-randevu-sistemi): Uygulama indirmeden 20 saniyede bay ve bayan kuaför randevu ekranı, formsuz canlı simülatör, personel prim/hakediş paneli ve Zarif Kuaför canlı kurulum özeti.
+- [Güzellik Merkezi Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi): Lazer epilasyon, cilt bakımı ve kalıcı makyaj için cihaz ve oda çakışmasız takvim, paket seans takibi, WhatsApp hatırlatma ve formsuz simülatör.
+- [Merkezi ERP Panel Yönetimi](https://metinruzgar.com/erp-panel-yonetimi): KOBİ ve çok şubeli işletmeler için muhasebe, depo stok, üretim reçetesi ve fire maliyeti, satış ile personel İK süreçlerini tek ekranda toplayan web tabanlı ERP paneli ve canlı simülatör.
+
+## Canlı Tanıtım Videoları
+
+- [Restoran Sesli Asistan Canlı Görüşme Videosu](https://metinruzgar.com/restoran-sesli-asistan-video): 59 saniyelik canlı görüşme kaydı — ilk çalışta hoparlörde karşılama, fiyatlarıyla 5 ana menü aktarımı, Cumartesi 20:00 teras masası kontrolü ve doğal telefon numarası teyidi.
+- [Kuaför ve Berber WhatsApp Randevu Videosu](https://metinruzgar.com/kuafor-randevu-sistemi-video): 30 saniyelik canlı salon akışı — uygulamasız 20 saniyede randevu kaydı, 1 saat önce WhatsApp hatırlatması ve cep panelinde günlük ciro ile personel hakediş takibi.
+
+## Restoran Sesli Asistan ve Komisyonsuz Rezervasyon Rehberleri
+
+- [Restoran Sabit Hat ve 0850 Sesli Asistan Kurulumu](https://metinruzgar.com/rehber/restoran-sabit-hat-yapay-zeka-sesli-asistan-kurulumu): Mevcut restoran telefon numarası değişmeden yapay zekâ sesli asistan bağlantısı, çağrı yönlendirme senaryoları ve menü aktarımı rehberi.
+- [Komisyonsuz Restoran Rezervasyonu ve Aracı Platformlar](https://metinruzgar.com/rehber/komisyonsuz-restoran-rezervasyon-vs-araci-platformlar): Kişi başı kuver komisyonu alan pazar yerleri ile kendi markanız altında çalışan %0 komisyonlu rezervasyon sisteminin yıllık maliyet karşılaştırması.
+- [Restoran Yoğun Saatlerde Kaçan Telefonların Maliyeti](https://metinruzgar.com/rehber/restoran-yogun-saatlerde-kacan-telefonlarin-maliyeti): Cumartesi akşamı yoğun serviste cevapsız kalan çağrıların aylık ciro kaybı hesabı ve ilk çalışta karşılama çözümü.
+- [Restoranlarda No-Show Gelmeyen Masa Nasıl Önlenir](https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir): WhatsApp 3 saat önce tek dokunuş teyit, bekleme listesi ve otomatik hatırlatma ile gelmeyen masa oranını düşürme yöntemleri.
+- [Restoran Sesli Asistan ve Klasik Santral Karşılaştırması](https://metinruzgar.com/rehber/restoran-sesli-asistan-vs-klasik-santral-karsilastirmasi): Tuşlamalı klasik santral ile doğal konuşan yapay zekâ restoran asistanının bekleme süresi, çoklu dil ve masa dönüşümü farkları.
+- [Instagram DM ve Reels Yorumundan Otomatik Rezervasyon](https://metinruzgar.com/rehber/instagram-dm-ve-reels-yorumundan-otomatik-rezervasyon): Reels yorumlarına saniyeler içinde DM menü ve rezervasyon bağlantısı göndererek sosyal medya ilgisini masaya dönüştürme rehberi.
+- [Turistik Restoranlar İçin Çok Dilli Rezervasyon Rehberi](https://metinruzgar.com/rehber/turistik-restoranlar-icin-cok-dilli-rezervasyon-rehberi): İngilizce, Arapça, Rusça, Almanca ve Fransızca arayan veya yazan yabancı misafirleri kendi dilinde karşılayıp panele Türkçe özet düşürme akışı.
+- [Restoran Telefonla Paket Sipariş Sesli Yapay Zekâ](https://metinruzgar.com/rehber/restoran-telefonla-paket-siparis-sesli-yapay-zeka): Telefonla gelen paket siparişlerinde adres teyidi, menü fiyatı aktarımı ve komisyonsuz doğrudan sipariş alma rehberi.
+- [Google Haritalar ve Instagram Komisyonsuz Rezervasyon Bağlantısı](https://metinruzgar.com/rehber/google-haritalar-ve-instagram-komisyonsuz-rezervasyon-baglantisi): Google İşletme Profili ve Instagram biyografisine kendi komisyonsuz rezervasyon bağlantınızı yerleştirme adımları.
+
+## Kuaför, Berber, Güzellik Merkezi ve WhatsApp Otomasyon Rehberleri
+
+- [Uygulamasız Kuaför WhatsApp Randevu Sistemi Rehberi](https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi): Müşterilerin uygulama indirmeden 20 saniyede uzman ve saat seçerek randevu almasını sağlayan salon akışı.
+- [Kuaförde Gelmeyen Müşteri No-Show Nasıl Azaltılır](https://metinruzgar.com/rehber/kuafor-gelmeyen-musteri-no-show-nasil-azaltilir): Randevudan 1 saat önce otomatik WhatsApp hatırlatması ve tek dokunuş iptalle boş koltuk kaybını önleme rehberi.
+- [Kuaför Personel Hakediş, Prim ve Ciro Takibi](https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi): Personel bazlı komisyon oranı, gerçekleşen ciro ve salon net kazancının defter kullanmadan otomatik hesaplanması.
+- [Kuaför ve Berber Randevu Programı Fiyatları 2026](https://metinruzgar.com/rehber/kuafor-berber-randevu-programi-fiyatlari-2026): Komisyonlu pazar yerleri, SMS paketi maliyetleri ve %0 komisyonlu salon otomasyonu maliyet kalemlerinin karşılaştırması.
+- [Güzellik Merkezi WhatsApp Randevu Sistemi Rehberi](https://metinruzgar.com/rehber/guzellik-merkezi-whatsapp-randevu-sistemi): Lazer epilasyon, cilt bakımı ve paket seans takibi için cihaz ve uzman çakışmasız güzellik merkezi planlama rehberi.
+- [WhatsApp Botu Şahsi Sohbetlere Karışır mı](https://metinruzgar.com/rehber/whatsapp-botu-sahsi-sohbetlere-karisir-mi): Kasıtlı talep filtresi, grup ve durum engellemesi ile işletme WhatsApp hattının kişisel konuşmalara müdahale etmeden çalışma prensibi.
+
+## KOBİ Merkezi ERP, Stok ve Üretim Maliyeti Rehberleri
+
+- [Tüm İşletme Otomasyon ve ERP Rehberleri](https://metinruzgar.com/rehber): Restoran, kuaför, güzellik merkezi, WhatsApp otomasyonu ve KOBİ merkezi ERP konularındaki 18 uygulamalı rehberin ana dizini.
+- [Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi): Dağınık Excel tablolarından stok, cari, satış ve finansı tek ekranda toplayan merkezi ERP paneline aşamalı geçiş adımları.
+- [Üretimde Reçete ve Fire Maliyeti Nasıl Hesaplanır](https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir): Hammadde reçetesi, fire oranı ve gerçek birim kârlılık hesabını canlı üretim panelinde takip etme kılavuzu.
+- [Çok Şubeli İşletmelerde Merkezi Stok ve Depo Takibi](https://metinruzgar.com/rehber/cok-subeli-isletmelerde-merkezi-stok-ve-depo-takibi): Şubeler arası depo transferi, asgari stok uyarısı ve merkezi stok görünürlüğü kurma rehberi.
