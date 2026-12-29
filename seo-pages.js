@@ -95,6 +95,164 @@
     });
   }
 
+  /* 1b. Tek Tuşla Sesini Dinle — Mini Sesli Karşılama Oynatıcısı */
+  var voiceAudioCard = document.getElementById("voice-audio-player");
+  var voiceSampleAudio = document.getElementById("voice-sample-audio");
+  var voiceAudioToggle = document.getElementById("voice-audio-toggle");
+  var voiceAudioSeek = document.getElementById("voice-audio-seek");
+  var voiceAudioTime = document.getElementById("voice-audio-time");
+  var voiceJumpButtons = Array.prototype.slice.call(document.querySelectorAll("[data-audio-seek]"));
+
+  if (voiceAudioCard && voiceSampleAudio && voiceAudioToggle) {
+    var audioDuration = 52;
+    var pendingAudioSeek = null;
+
+    var formatAudioClock = function (sec) {
+      var safe = Math.max(0, Math.floor(Number(sec) || 0));
+      var m = Math.floor(safe / 60);
+      var s = safe % 60;
+      return m + ":" + (s < 10 ? "0" : "") + s;
+    };
+
+    var setActiveAudioJump = function (sec) {
+      if (!voiceJumpButtons.length) return;
+      var activeBtn = voiceJumpButtons[0];
+      voiceJumpButtons.forEach(function (btn) {
+        var start = parseFloat(btn.getAttribute("data-audio-seek"));
+        if (!isNaN(start) && sec >= start - 0.15) {
+          activeBtn = btn;
+        }
+      });
+      voiceJumpButtons.forEach(function (btn) {
+        btn.classList.toggle("is-active", btn === activeBtn);
+      });
+    };
+
+    var syncAudioUI = function () {
+      var cur = voiceSampleAudio.currentTime || 0;
+      var dur = (voiceSampleAudio.duration && isFinite(voiceSampleAudio.duration) && voiceSampleAudio.duration > 0)
+        ? voiceSampleAudio.duration
+        : audioDuration;
+      audioDuration = dur;
+      if (voiceAudioSeek) {
+        voiceAudioSeek.max = String(Math.round(dur * 10) / 10);
+        voiceAudioSeek.value = String(Math.min(dur, cur));
+      }
+      if (voiceAudioTime) {
+        voiceAudioTime.textContent = formatAudioClock(cur) + " / " + formatAudioClock(dur);
+      }
+      setActiveAudioJump(cur);
+    };
+
+    var setAudioPlayingState = function (isPlaying) {
+      voiceAudioCard.classList.toggle("is-playing", isPlaying);
+      voiceAudioToggle.setAttribute("aria-pressed", isPlaying ? "true" : "false");
+      voiceAudioToggle.setAttribute(
+        "aria-label",
+        isPlaying
+          ? "Restoran sesli asistan karşılama örneğini duraklat"
+          : "Restoran sesli asistan karşılama örneğini dinle"
+      );
+    };
+
+    voiceAudioToggle.addEventListener("click", function () {
+      if (voiceSampleAudio.paused) {
+        if (promoVideo && !promoVideo.paused) {
+          promoVideo.pause();
+        }
+        voiceSampleAudio.play().catch(function () {
+          setAudioPlayingState(false);
+        });
+      } else {
+        voiceSampleAudio.pause();
+      }
+    });
+
+    voiceSampleAudio.addEventListener("loadedmetadata", function () {
+      if (pendingAudioSeek !== null) {
+        try {
+          voiceSampleAudio.currentTime = pendingAudioSeek;
+        } catch (_e) {}
+        pendingAudioSeek = null;
+      }
+      syncAudioUI();
+    });
+
+    voiceSampleAudio.addEventListener("play", function () {
+      if (promoVideo && !promoVideo.paused) {
+        promoVideo.pause();
+      }
+      setAudioPlayingState(true);
+    });
+
+    voiceSampleAudio.addEventListener("pause", function () {
+      setAudioPlayingState(false);
+    });
+
+    voiceSampleAudio.addEventListener("ended", function () {
+      setAudioPlayingState(false);
+      try {
+        voiceSampleAudio.currentTime = 0;
+      } catch (_e) {}
+      syncAudioUI();
+    });
+
+    voiceSampleAudio.addEventListener("timeupdate", syncAudioUI);
+
+    if (voiceAudioSeek) {
+      voiceAudioSeek.addEventListener("input", function () {
+        var target = parseFloat(voiceAudioSeek.value);
+        if (isNaN(target) || target < 0) return;
+        if (voiceSampleAudio.readyState >= 1) {
+          try {
+            voiceSampleAudio.currentTime = target;
+          } catch (_e) {}
+        } else {
+          pendingAudioSeek = target;
+        }
+        if (voiceAudioTime) {
+          voiceAudioTime.textContent = formatAudioClock(target) + " / " + formatAudioClock(audioDuration);
+        }
+        setActiveAudioJump(target);
+      });
+    }
+
+    voiceJumpButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var target = parseFloat(btn.getAttribute("data-audio-seek"));
+        if (isNaN(target) || target < 0) return;
+        if (promoVideo && !promoVideo.paused) {
+          promoVideo.pause();
+        }
+        if (voiceSampleAudio.readyState >= 1) {
+          try {
+            voiceSampleAudio.currentTime = target;
+          } catch (_e) {}
+        } else {
+          pendingAudioSeek = target;
+        }
+        if (voiceAudioSeek) voiceAudioSeek.value = String(target);
+        if (voiceAudioTime) {
+          voiceAudioTime.textContent = formatAudioClock(target) + " / " + formatAudioClock(audioDuration);
+        }
+        setActiveAudioJump(target);
+        voiceSampleAudio.play().catch(function () {
+          setAudioPlayingState(false);
+        });
+      });
+    });
+
+    if (promoVideo) {
+      promoVideo.addEventListener("play", function () {
+        if (!voiceSampleAudio.paused) {
+          voiceSampleAudio.pause();
+        }
+      });
+    }
+
+    syncAudioUI();
+  }
+
   /* 2. Sektörel Kayıp Ciro / ROI Hesaplayıcı */
   var roiPresets = {
     restoran: {

@@ -2358,3 +2358,172 @@ body[data-sector="erp"] .guide-article .guide-author-links a:hover {
     justify-content: center;
   }
 }
+
+/* Instant Voice Greeting Mini Audio Sample Player */
+.voice-audio-card {
+  margin-top: 20px;
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(360px 140px at 0% 0%, rgba(251, 191, 36, 0.12), transparent 72%),
+    rgba(16, 16, 22, 0.90);
+  border: 1px solid rgba(251, 191, 36, 0.30);
+  box-shadow: 0 18px 42px -22px rgba(0, 0, 0, 0.80);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.voice-audio-card.is-playing {
+  border-color: rgba(251, 191, 36, 0.62);
+  box-shadow:
+    0 18px 44px -20px rgba(0, 0, 0, 0.86),
+    0 0 36px -14px rgba(251, 191, 36, 0.32);
+}
+.voice-audio-main {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.voice-audio-btn {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.52);
+  color: var(--amber);
+  cursor: pointer;
+  transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+.voice-audio-btn:hover {
+  transform: scale(1.05);
+  background: var(--amber);
+  color: var(--bg);
+}
+.voice-audio-btn .icon-pause {
+  display: none;
+}
+.voice-audio-card.is-playing .voice-audio-btn {
+  background: var(--amber);
+  color: var(--bg);
+}
+.voice-audio-card.is-playing .voice-audio-btn .icon-play {
+  display: none;
+}
+.voice-audio-card.is-playing .voice-audio-btn .icon-pause {
+  display: block;
+}
+.voice-audio-body {
+  flex: 1;
+  min-width: 0;
+}
+.voice-audio-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+.voice-audio-title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.voice-audio-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.voice-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 13px;
+  flex-shrink: 0;
+}
+.voice-eq i {
+  display: block;
+  width: 3px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--amber);
+  opacity: 0.45;
+  transition: opacity 0.18s ease;
+}
+.voice-eq i:nth-child(2) { height: 9px; }
+.voice-eq i:nth-child(3) { height: 12px; }
+.voice-eq i:nth-child(4) { height: 7px; }
+.voice-audio-card.is-playing .voice-eq i {
+  opacity: 1;
+  animation: voiceEqBounce 0.72s ease-in-out infinite alternate;
+}
+.voice-audio-card.is-playing .voice-eq i:nth-child(2) { animation-delay: 0.16s; }
+.voice-audio-card.is-playing .voice-eq i:nth-child(3) { animation-delay: 0.32s; }
+.voice-audio-card.is-playing .voice-eq i:nth-child(4) { animation-delay: 0.48s; }
+@keyframes voiceEqBounce {
+  0% { height: 4px; }
+  100% { height: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voice-audio-card.is-playing .voice-eq i {
+    animation: none;
+  }
+}
+.voice-audio-time {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--amber);
+  flex-shrink: 0;
+}
+.voice-audio-seek {
+  display: block;
+  width: 100%;
+  height: 6px;
+  margin: 0;
+  accent-color: var(--amber);
+  cursor: pointer;
+}
+.voice-audio-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 11px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.voice-jump-btn {
+  appearance: none;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.3;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+.voice-jump-btn:hover,
+.voice-jump-btn.is-active {
+  background: rgba(251, 191, 36, 0.12);
+  border-color: rgba(251, 191, 36, 0.46);
+  color: var(--amber);
+}
+@media (max-width: 520px) {
+  .voice-audio-card {
+    padding: 13px;
+  }
+  .voice-audio-head {
+    flex-wrap: wrap;
+  }
+  .voice-audio-title {
+    white-space: normal;
+  }
+}
