@@ -120,6 +120,12 @@
       noshowUnit: "randevu",
       lossSub: "Mesai dışında yanıtlanamayan WhatsApp ve Instagram mesajları ile gelmeyen randevu ve masaların aylık toplam kaybı",
       itemWord: "kayıt"
+    },
+    guzellik: {
+      missedUnit: "danışan",
+      noshowUnit: "seans",
+      lossSub: "İşlem sırasında açılmayan telefonlar, Instagram DM kutusunda bekleyen mesajlar ve son dakika gelmeyen seansların aylık toplam kaybı",
+      itemWord: "seans"
     }
   };
 
@@ -394,37 +400,67 @@
     renderErpSim();
   }
 
-  /* 2e. Formsuz Kuaför Hızlı Önizleme (#salon-sim) */
+  /* 2e. Formsuz Kuaför ve Güzellik Merkezi Hızlı Önizleme (#salon-sim) */
   var salonSim = document.getElementById("salon-sim");
   if (salonSim) {
-    var salonData = {
-      erkek: {
-        label: "Erkek ve Berber",
-        services: [
-          { id: "sac", name: "Saç Kesimi ve Yıkama", duration: 30, price: 450 },
-          { id: "sakal", name: "Sakal Tıraşı ve Şekillendirme", duration: 15, price: 250 },
-          { id: "cilt", name: "Cilt Bakımı ve Maske", duration: 30, price: 400 }
-        ],
-        staff: [
-          { id: "emre", name: "Emre Usta", rate: 40, baseCount: 7, baseGross: 4850 },
-          { id: "burak", name: "Burak", rate: 35, baseCount: 6, baseGross: 3650 },
-          { id: "kaan", name: "Kaan", rate: 35, baseCount: 5, baseGross: 2950 }
-        ]
-      },
-      bayan: {
-        label: "Bayan Kuaför",
-        services: [
-          { id: "kesim-fon", name: "Saç Kesimi ve Fön", duration: 45, price: 750 },
-          { id: "boya", name: "Dip Boya ve Bakım", duration: 60, price: 1450 },
-          { id: "keratin", name: "Keratin Saç Bakımı", duration: 60, price: 1800 }
-        ],
-        staff: [
-          { id: "selin", name: "Selin", rate: 40, baseCount: 5, baseGross: 6400 },
-          { id: "ece", name: "Ece", rate: 45, baseCount: 4, baseGross: 5900 },
-          { id: "zeynep", name: "Zeynep", rate: 35, baseCount: 5, baseGross: 4700 }
-        ]
-      }
-    };
+    var isBeautyPreset = salonSim.getAttribute("data-salon-preset") === "guzellik";
+    var salonData = isBeautyPreset
+      ? {
+          lazer: {
+            label: "Cilt Bakımı ve Lazer",
+            services: [
+              { id: "hydrafacial", name: "Hydrafacial Cilt Bakımı", duration: 60, price: 1600 },
+              { id: "lazer", name: "Buz Lazer Epilasyon Seansı", duration: 45, price: 1400 },
+              { id: "incelme", name: "Bölgesel İncelme Seansı", duration: 45, price: 1500 }
+            ],
+            staff: [
+              { id: "derya", name: "Uzman Derya", rate: 35, baseCount: 5, baseGross: 7800 },
+              { id: "melisa", name: "Uzman Melisa", rate: 40, baseCount: 4, baseGross: 6400 },
+              { id: "seda", name: "Uzman Seda", rate: 35, baseCount: 4, baseGross: 5600 }
+            ]
+          },
+          tirnak: {
+            label: "Tırnak ve Kalıcı Makyaj",
+            services: [
+              { id: "protez", name: "Protez Tırnak ve Kalıcı Oje", duration: 90, price: 1350 },
+              { id: "kas", name: "Kaş Laminasyonu ve Kirpik Lifting", duration: 45, price: 950 },
+              { id: "makyaj", name: "Dudak Renklendirme ve Kalıcı Makyaj", duration: 90, price: 3200 }
+            ],
+            staff: [
+              { id: "nehir", name: "Uzman Nehir", rate: 40, baseCount: 4, baseGross: 6200 },
+              { id: "irem", name: "Uzman İrem", rate: 45, baseCount: 3, baseGross: 7400 },
+              { id: "ceren", name: "Uzman Ceren", rate: 35, baseCount: 4, baseGross: 4900 }
+            ]
+          }
+        }
+      : {
+          erkek: {
+            label: "Erkek ve Berber",
+            services: [
+              { id: "sac", name: "Saç Kesimi ve Yıkama", duration: 30, price: 450 },
+              { id: "sakal", name: "Sakal Tıraşı ve Şekillendirme", duration: 15, price: 250 },
+              { id: "cilt", name: "Cilt Bakımı ve Maske", duration: 30, price: 400 }
+            ],
+            staff: [
+              { id: "emre", name: "Emre Usta", rate: 40, baseCount: 7, baseGross: 4850 },
+              { id: "burak", name: "Burak", rate: 35, baseCount: 6, baseGross: 3650 },
+              { id: "kaan", name: "Kaan", rate: 35, baseCount: 5, baseGross: 2950 }
+            ]
+          },
+          bayan: {
+            label: "Bayan Kuaför",
+            services: [
+              { id: "kesim-fon", name: "Saç Kesimi ve Fön", duration: 45, price: 750 },
+              { id: "boya", name: "Dip Boya ve Bakım", duration: 60, price: 1450 },
+              { id: "keratin", name: "Keratin Saç Bakımı", duration: 60, price: 1800 }
+            ],
+            staff: [
+              { id: "selin", name: "Selin", rate: 40, baseCount: 5, baseGross: 6400 },
+              { id: "ece", name: "Ece", rate: 45, baseCount: 4, baseGross: 5900 },
+              { id: "zeynep", name: "Zeynep", rate: 35, baseCount: 5, baseGross: 4700 }
+            ]
+          }
+        };
 
     var salonSlots = [
       { time: "10:00", busy: false },
@@ -439,11 +475,13 @@
       { time: "17:00", busy: false }
     ];
 
+    var defaultDeptKey = isBeautyPreset ? "lazer" : "erkek";
+    var defaultDeptObj = salonData[defaultDeptKey];
     var salonState = {
-      dept: "erkek",
-      selectedServices: ["sac"],
-      staffId: "emre",
-      slot: "14:00",
+      dept: defaultDeptKey,
+      selectedServices: [defaultDeptObj.services[0].id],
+      staffId: defaultDeptObj.staff[0].id,
+      slot: isBeautyPreset ? "13:00" : "14:00",
       bookedTest: null,
       isOpen: true
     };
@@ -476,7 +514,7 @@
     var managerTbody = document.getElementById("salon-manager-tbody");
 
     function getActiveDept() {
-      return salonData[salonState.dept] || salonData.erkek;
+      return salonData[salonState.dept] || defaultDeptObj;
     }
 
     function getSelectedServiceObjs() {
@@ -502,6 +540,12 @@
         return true;
       }
       if (durationMin > 60 && (timeStr === "10:30" || timeStr === "14:00")) {
+        return true;
+      }
+      if (durationMin > 90 && timeStr === "10:00") {
+        return true;
+      }
+      if (durationMin > 120 && timeStr === "13:00") {
         return true;
       }
       return false;
@@ -880,6 +924,9 @@
       var phone = document.getElementById("demo-phone").value.trim();
       var channelPreference = document.getElementById("demo-channel").value;
       var note = document.getElementById("demo-note").value.trim();
+      if (pageSector === "guzellik" && note.indexOf("Güzellik Merkezi") === -1) {
+        note = note ? "[Güzellik Merkezi] " + note : "Güzellik Merkezi Demo Talebi";
+      }
 
       demoSubmitBtn.disabled = true;
       demoSubmitBtn.textContent = "Talebiniz Gönderiliyor...";

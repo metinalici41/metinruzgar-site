@@ -3,7 +3,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://metinruzgar.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -175,6 +175,12 @@
       <video:tag>güzellik salonu randevu programı</video:tag>
       <video:tag>komisyonsuz kuaför randevu</video:tag>
     </video:video>
+  </url>
+  <url>
+    <loc>https://metinruzgar.com/guzellik-merkezi-randevu-sistemi</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://metinruzgar.com/erp-panel-yonetimi</loc>

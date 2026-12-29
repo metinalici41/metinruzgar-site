@@ -107,6 +107,7 @@
     }
     var path = ((global.location && global.location.pathname) || "/").toLowerCase();
     if (path.indexOf("restoran") !== -1) return "restoran";
+    if (path.indexOf("guzellik") !== -1) return "guzellik";
     if (path.indexOf("kuafor") !== -1) return "kuafor";
     if (path.indexOf("erp") !== -1) return "erp";
     return "genel";
