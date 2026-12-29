@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/seo-pages.css?v=20261229a">
+  <link rel="stylesheet" href="/seo-pages.css?v=20261229b">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
@@ -121,6 +121,7 @@
         <a href="/kuafor-randevu-sistemi">Kuaför</a>
         <a href="/erp-panel-yonetimi" class="is-current">ERP</a>
         <a href="/rehber">Rehber</a>
+        <a href="#canli-onizleme">Canlı Panel</a>
         <a href="#ozellikler">Modüller</a>
         <a href="#sss">SSS</a>
       </div>
@@ -157,8 +158,253 @@
             </div>
             <div class="hero-actions">
               <button type="button" class="btn btn-primary" data-scroll-demo data-track-cta="hero_erp_demo">ERP Planlama Görüşmesi Talep Et →</button>
+              <a class="btn btn-glass" href="#canli-onizleme" data-track-cta="hero_erp_preview">Canlı Panel Önizlemesi</a>
               <a class="btn btn-glass" href="#ozellikler">Modülleri İncele</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="canli-onizleme" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag is-sky">Canlı ERP Önizlemesi</div>
+          <h2>Muhasebe, Stok ve Üretim Akışını Canlı Deneyin</h2>
+          <p>Form doldurmadan şube görünümünü değiştirin, departman sekmeleri arasında gezin ve onaylanan tek bir siparişin stok, cari bakiye ve ekip primini aynı anda nasıl güncellediğini test edin.</p>
+        </div>
+
+        <div class="sim-window erp-sim" id="erp-sim">
+          <div class="sim-topbar">
+            <div class="sim-window-brand">
+              <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="sim-brand-title">Örnek İşletme · Anadolu Gıda ve Üretim</span>
+              <span class="sim-live-pill"><span class="pulse-dot is-sky" aria-hidden="true"></span>Merkezi Veritabanı Bağlı</span>
+            </div>
+            <div class="sim-pill-group" role="group" aria-label="Şube görünümü filtresi">
+              <button type="button" class="sim-pill-btn is-active" data-erp-branch="tumu" aria-pressed="true">Tüm Şubeler</button>
+              <button type="button" class="sim-pill-btn" data-erp-branch="merkez" aria-pressed="false">Merkez Üretim</button>
+              <button type="button" class="sim-pill-btn" data-erp-branch="kadikoy" aria-pressed="false">Kadıköy Şube</button>
+            </div>
+          </div>
+
+          <div class="sim-kpi-grid">
+            <div class="sim-kpi-card is-highlight">
+              <div class="sim-kpi-label">Günlük Net Ciro</div>
+              <div class="sim-kpi-val" id="erp-kpi-revenue">184.600 ₺</div>
+              <div class="sim-kpi-sub" id="erp-kpi-revenue-sub">Bugün onaylanan 28 sipariş</div>
+            </div>
+            <div class="sim-kpi-card">
+              <div class="sim-kpi-label">Kasa ve Tahsilat</div>
+              <div class="sim-kpi-val" id="erp-kpi-cash">142.350 ₺</div>
+              <div class="sim-kpi-sub" id="erp-kpi-cash-sub">Vadesi gelen alacak: 42.250 ₺</div>
+            </div>
+            <div class="sim-kpi-card is-warn">
+              <div class="sim-kpi-label">Kritik Stok Uyarısı</div>
+              <div class="sim-kpi-val" id="erp-kpi-stock">2 Kalem</div>
+              <div class="sim-kpi-sub" id="erp-kpi-stock-sub">Asgari seviye altı otomatik bildirim</div>
+            </div>
+            <div class="sim-kpi-card">
+              <div class="sim-kpi-label">Açık Üretim ve Sevkiyat</div>
+              <div class="sim-kpi-val" id="erp-kpi-orders">5 İş Emri</div>
+              <div class="sim-kpi-sub" id="erp-kpi-orders-sub">Reçete maliyeti canlı izleniyor</div>
+            </div>
+          </div>
+
+          <div class="sim-action-bar">
+            <div class="sim-action-text">
+              <strong>Canlı Otomasyon Testi:</strong> Yeni bir satış onaylandığında stok düşümü, cari bakiye ve personel priminin tek seferde güncellenmesini deneyin.
+            </div>
+            <div class="sim-action-btns">
+              <button type="button" class="btn btn-primary btn-sm" id="erp-simulate-btn" data-track-cta="erp_preview_simulate">Örnek Siparişi Onayla (+18.500 ₺) →</button>
+              <button type="button" class="btn btn-glass btn-sm" id="erp-reset-btn" hidden>Örnek Veriyi Sıfırla</button>
+            </div>
+          </div>
+
+          <div class="sim-live-log" id="erp-sim-live-log" role="status" aria-live="polite" hidden></div>
+
+          <div class="sim-tabs" role="tablist" aria-label="ERP departman modülleri">
+            <button type="button" class="sim-tab is-active" data-erp-tab="finans" role="tab" aria-selected="true">Finans ve Cari</button>
+            <button type="button" class="sim-tab" data-erp-tab="stok" role="tab" aria-selected="false">Stok ve Depo</button>
+            <button type="button" class="sim-tab" data-erp-tab="uretim" role="tab" aria-selected="false">Üretim ve Reçete</button>
+            <button type="button" class="sim-tab" data-erp-tab="ekip" role="tab" aria-selected="false">Satış ve Ekip Primi</button>
+          </div>
+
+          <div class="sim-panel" data-erp-panel="finans" role="tabpanel">
+            <div class="guide-table-wrap">
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>Cari Hesap</th>
+                    <th>İşlem Türü</th>
+                    <th>Şube</th>
+                    <th>Tutar</th>
+                    <th>Durum</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr id="erp-sim-finance-row" class="sim-row-new" hidden>
+                    <td><strong>Marmara Kurumsal Gıda</strong></td>
+                    <td>Onaylı Toptan Sipariş</td>
+                    <td>Merkez Üretim</td>
+                    <td><strong>+18.500 ₺</strong></td>
+                    <td><span class="sim-badge is-ok">Yeni İşlendi</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Boğaziçi Otelcilik A.Ş.</strong></td>
+                    <td>Haftalık Sevkiyat Faturası</td>
+                    <td>Kadıköy Şube</td>
+                    <td>+64.200 ₺</td>
+                    <td><span class="sim-badge is-ok">Tahsil Edildi</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Trakya Un ve Tedarik</strong></td>
+                    <td>Hammadde Alım Faturası</td>
+                    <td>Merkez Üretim</td>
+                    <td>-28.400 ₺</td>
+                    <td><span class="sim-badge is-sky">Planlı Ödeme</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Anadolu Kafe Zinciri</strong></td>
+                    <td>Aylık Cari Tahsilat</td>
+                    <td>Kadıköy Şube</td>
+                    <td>+42.250 ₺</td>
+                    <td><span class="sim-badge is-warn">Vade Yarın</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-panel" data-erp-panel="stok" role="tabpanel" hidden>
+            <div class="guide-table-wrap">
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>Stok Kalemi</th>
+                    <th>Depo</th>
+                    <th>Mevcut Miktar</th>
+                    <th>Asgari Sınır</th>
+                    <th>Durum</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Özel Amaçlı Buğday Unu</strong></td>
+                    <td>Merkez Depo</td>
+                    <td id="erp-stock-flour-qty">140 kg</td>
+                    <td>100 kg</td>
+                    <td><span class="sim-badge is-ok" id="erp-stock-flour-badge">Yeterli</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Tereyağı (Soğuk Zincir)</strong></td>
+                    <td>Merkez Depo</td>
+                    <td>18 kg</td>
+                    <td>25 kg</td>
+                    <td><span class="sim-badge is-crit">Kritik Seviye</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Kraft Paket Ambalaj</strong></td>
+                    <td>Kadıköy Şube</td>
+                    <td>190 adet</td>
+                    <td>250 adet</td>
+                    <td><span class="sim-badge is-crit">Kritik Seviye</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Zeytinyağı (5 Lt Teneke)</strong></td>
+                    <td>Kadıköy Şube</td>
+                    <td>44 teneke</td>
+                    <td>20 teneke</td>
+                    <td><span class="sim-badge is-sky">Şube Transferi Hazır</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-panel" data-erp-panel="uretim" role="tabpanel" hidden>
+            <div class="guide-table-wrap">
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>İş Emri ve Reçete</th>
+                    <th>Parti Miktarı</th>
+                    <th>Fire Oranı</th>
+                    <th>Birim Maliyet</th>
+                    <th>Durum</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>IE-204 · Kurumsal Kahvaltı Seti</strong></td>
+                    <td id="erp-prod-qty">120 paket</td>
+                    <td>%1,8</td>
+                    <td>142 ₺</td>
+                    <td><span class="sim-badge is-sky" id="erp-prod-active-status">Üretimde</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>IE-205 · Artizan Ekşi Maya Ekmek</strong></td>
+                    <td>280 adet</td>
+                    <td>%2,1</td>
+                    <td>38 ₺</td>
+                    <td><span class="sim-badge is-ok">Sevkiyata Hazır</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>IE-206 · Soğuk Meze Şube Sevkiyatı</strong></td>
+                    <td>95 kg</td>
+                    <td>%1,4</td>
+                    <td>215 ₺</td>
+                    <td><span class="sim-badge is-warn">Reçete Onayı Bekliyor</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-panel" data-erp-panel="ekip" role="tabpanel" hidden>
+            <div class="guide-table-wrap">
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>Çalışan ve Birim</th>
+                    <th>Tamamlanan İşlem</th>
+                    <th>Prim Oranı</th>
+                    <th>Hak Edilen Prim</th>
+                    <th>Vardiya</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Kerem Aydın · Kurumsal Satış</strong></td>
+                    <td id="erp-staff-sales-count">11 sipariş</td>
+                    <td>%3</td>
+                    <td id="erp-staff-sales-comm"><strong>3.420 ₺</strong></td>
+                    <td><span class="sim-badge is-ok">Aktif</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Melis Korkmaz · Şube Operasyon</strong></td>
+                    <td>17 sevkiyat</td>
+                    <td>%2</td>
+                    <td>2.180 ₺</td>
+                    <td><span class="sim-badge is-ok">Aktif</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Hakan Çelik · Üretim Şefi</strong></td>
+                    <td>5 iş emri</td>
+                    <td>Sabit + Hedef</td>
+                    <td>1.950 ₺</td>
+                    <td><span class="sim-badge is-sky">Merkez Atölye</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-footer">
+            <div class="sim-footer-note">
+              Bu ekran örnek işletme verileriyle çalışır. Mevcut Excel listelerinize ve rol yetkilerinize özel canlı ERP planlaması için ücretsiz görüşme talep edebilirsiniz.
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-select-package="Merkezi ERP Paneli — Canlı Önizleme Sonrası Görüşme" data-select-channel="ERP Panel Yönetimi — Muhasebe, Stok, Üretim, Satış &amp; İK" data-track-cta="erp_preview_to_demo">İşletmeniz İçin ERP Planlayalım →</button>
           </div>
         </div>
       </div>
@@ -541,6 +787,6 @@
     </form>
   </aside>
 
-  <script src="/seo-pages.js?v=20261224b"></script>
+  <script src="/seo-pages.js?v=20261229b"></script>
 </body>
 </html>

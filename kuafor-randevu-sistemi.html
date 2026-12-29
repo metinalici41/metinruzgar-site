@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/seo-pages.css?v=20261229a">
+  <link rel="stylesheet" href="/seo-pages.css?v=20261229b">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="tr_TR">
@@ -162,6 +162,7 @@
         <a href="/kuafor-randevu-sistemi" class="is-current">Kuaför</a>
         <a href="/erp-panel-yonetimi">ERP</a>
         <a href="/rehber">Rehber</a>
+        <a href="#hizli-onizleme">Hızlı Önizleme</a>
         <a href="#kayip-ciro">Kayıp Hesapla</a>
         <a href="#sss">SSS</a>
       </div>
@@ -204,6 +205,7 @@
             </div>
             <div class="hero-actions">
               <button type="button" class="btn btn-primary" data-scroll-demo data-track-cta="hero_kuafor_demo">30 Dk Canlı Demo Oluştur →</button>
+              <a class="btn btn-glass" href="#hizli-onizleme" data-track-cta="hero_kuafor_preview">Formsuz Hızlı Önizleme</a>
               <a class="btn btn-glass" href="#kayip-ciro">Kayıp Cironuzu Hesaplayın</a>
             </div>
           </div>
@@ -224,6 +226,126 @@
             </div>
             <div class="video-caption">Canlı Uygulama Örneği · Kuaför ve Berber Otomasyonu</div>
             <a class="video-watch-link" href="/kuafor-randevu-sistemi-video">Bölümler ve Tam Ekran İzleme Sayfası →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hizli-onizleme" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Formsuz Hızlı Önizleme</div>
+          <h2>Form Doldurmadan Randevu ve Hakediş Ekranını Deneyin</h2>
+          <p>Telefon numarası girmeden müşteri gözüyle çoklu hizmet ve saat seçin; çakışma korumasının ve yönetici panelindeki otomatik personel hakediş hesabının nasıl çalıştığını hemen test edin.</p>
+        </div>
+
+        <div class="sim-window salon-sim" id="salon-sim">
+          <div class="sim-topbar">
+            <div class="sim-window-brand">
+              <span class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="sim-brand-title">Örnek Salon · Rüzgar Kuaför ve Berber</span>
+              <span class="sim-live-pill"><span class="pulse-dot" aria-hidden="true"></span>Uygulamasız 20 Sn Akış</span>
+            </div>
+            <div class="sim-pill-group" role="tablist" aria-label="Salon önizleme ekranları">
+              <button type="button" class="sim-pill-btn is-active" data-salon-view="guest" role="tab" aria-selected="true">Müşteri Randevu Ekranı</button>
+              <button type="button" class="sim-pill-btn" data-salon-view="manager" role="tab" aria-selected="false">Yönetici Ciro ve Hakediş Paneli</button>
+            </div>
+          </div>
+
+          <div class="sim-panel" id="salon-panel-guest" data-salon-panel="guest" role="tabpanel">
+            <div class="salon-builder-grid">
+              <div>
+                <div class="salon-step-label">Bölüm Seçimi</div>
+                <div class="sim-pill-group" role="group" aria-label="Salon bölümü">
+                  <button type="button" class="sim-pill-btn is-active" data-salon-dept="erkek" aria-pressed="true">Erkek ve Berber</button>
+                  <button type="button" class="sim-pill-btn" data-salon-dept="bayan" aria-pressed="false">Bayan Kuaför</button>
+                </div>
+
+                <div class="salon-step-label">Çoklu Hizmet Seçimi (Birden Fazla Seçilebilir)</div>
+                <div class="salon-service-list" id="salon-service-list"></div>
+
+                <div class="salon-step-label">Kuaför veya Uzman Seçimi</div>
+                <div class="salon-staff-row" id="salon-staff-list"></div>
+
+                <div class="salon-step-label">Akıllı Boş Saat Izgarası (Bugün)</div>
+                <div class="salon-slot-grid" id="salon-slot-grid"></div>
+                <div class="salon-slot-hint" id="salon-slot-hint">Dolu saatler kilitlidir; çoklu hizmet seçildiğinde toplam süreye göre çakışan aralıklar otomatik gizlenir.</div>
+              </div>
+
+              <div class="salon-summary-card">
+                <div class="salon-summary-title">Canlı Randevu Özeti</div>
+                <div class="salon-summary-rows">
+                  <div class="salon-summary-row"><span>Bölüm</span><strong id="salon-sum-dept">Erkek ve Berber</strong></div>
+                  <div class="salon-summary-row"><span>Uzman</span><strong id="salon-sum-staff">Emre Usta (%40 Prim)</strong></div>
+                  <div class="salon-summary-row"><span>Seçilen Hizmetler</span><strong id="salon-sum-services">Saç Kesimi ve Yıkama</strong></div>
+                  <div class="salon-summary-row"><span>Toplam Süre</span><strong id="salon-sum-duration">30 dk</strong></div>
+                  <div class="salon-summary-row"><span>Seçilen Saat</span><strong id="salon-sum-slot">14:00</strong></div>
+                  <div class="salon-summary-row is-total"><span>Örnek İşlem Tutarı</span><strong id="salon-sum-price">450 ₺</strong></div>
+                </div>
+                <button type="button" class="btn btn-primary" id="salon-test-book-btn" style="width: 100%; margin-top: 16px;" data-track-cta="kuafor_preview_book">Örnek Randevuyu Onayla (Formsuz) →</button>
+
+                <div class="salon-confirm-box" id="salon-confirm-box" role="status" aria-live="polite" hidden>
+                  <span class="salon-confirm-code" id="salon-confirm-code">Onay Kodu #48219</span>
+                  <div id="salon-confirm-text"></div>
+                  <div class="salon-confirm-actions">
+                    <button type="button" class="btn btn-primary btn-sm" id="salon-jump-manager-btn">Yönetici Hakediş Panelinde Gör →</button>
+                    <button type="button" class="btn btn-glass btn-sm" id="salon-reset-book-btn">Yeni Seçim Yap</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-panel" id="salon-panel-manager" data-salon-panel="manager" role="tabpanel" hidden>
+            <div class="sim-action-bar">
+              <div class="sim-action-text" id="salon-open-note">
+                <strong>Salon Durumu:</strong> Online randevu alımına açık. Acil yoğunlukta veya erken kapanışta tek tuşla durdurabilirsiniz.
+              </div>
+              <div class="sim-pill-group" role="group" aria-label="Salon çalışma durumu">
+                <button type="button" class="sim-pill-btn is-active" data-salon-open="acik" aria-pressed="true">Randevuya Açık</button>
+                <button type="button" class="sim-pill-btn is-danger" data-salon-open="kapali" aria-pressed="false">Bugün Dolu Kapat</button>
+              </div>
+            </div>
+
+            <div class="sim-kpi-grid is-three">
+              <div class="sim-kpi-card is-highlight">
+                <div class="sim-kpi-label">Günlük Toplam Ciro</div>
+                <div class="sim-kpi-val" id="salon-kpi-gross">11.450 ₺</div>
+                <div class="sim-kpi-sub" id="salon-kpi-gross-sub">Tamamlanan ve onaylı işlemler</div>
+              </div>
+              <div class="sim-kpi-card">
+                <div class="sim-kpi-label">Personel Prim Hakedişi</div>
+                <div class="sim-kpi-val" id="salon-kpi-comm">4.285 ₺</div>
+                <div class="sim-kpi-sub">Personel oranına göre otomatik hesap</div>
+              </div>
+              <div class="sim-kpi-card is-highlight">
+                <div class="sim-kpi-label">Salon Net Kazancı</div>
+                <div class="sim-kpi-val" id="salon-kpi-net">7.165 ₺</div>
+                <div class="sim-kpi-sub">Komisyon kesintisi: %0</div>
+              </div>
+            </div>
+
+            <div class="guide-table-wrap">
+              <table class="guide-table">
+                <thead>
+                  <tr>
+                    <th>Uzman</th>
+                    <th>Tamamlanan ve Planlı İşlem</th>
+                    <th>Prim Oranı</th>
+                    <th>Personel Hakedişi</th>
+                    <th>Salon Net Payı</th>
+                  </tr>
+                </thead>
+                <tbody id="salon-manager-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="sim-footer">
+            <div class="sim-footer-note">
+              Örnek akışı form doldurmadan denediniz. Kendi salon adınız, hizmet listeniz ve WhatsApp numaranızla 30 dakikalık gerçek canlı demoyu hemen başlatabilirsiniz.
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-select-package="Kuaför Hızlı Önizleme Sonrası 30 Dk Canlı Demo" data-select-channel="Kuaför / Berber — WhatsApp Randevu &amp; Salon Paneli" data-track-cta="kuafor_preview_to_demo">Kendi Salon Adımla 30 Dk Demo Oluştur →</button>
           </div>
         </div>
       </div>
@@ -671,6 +793,6 @@
     </form>
   </aside>
 
-  <script src="/seo-pages.js?v=20261224b"></script>
+  <script src="/seo-pages.js?v=20261229b"></script>
 </body>
 </html>

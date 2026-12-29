@@ -225,6 +225,605 @@
     });
   });
 
+  /* 2d. Canlı ERP Panel Önizlemesi (#erp-sim) */
+  var erpSim = document.getElementById("erp-sim");
+  if (erpSim) {
+    var erpBranchData = {
+      tumu: {
+        revenue: 184600,
+        revenueOrders: 28,
+        cash: 142350,
+        receivable: 42250,
+        stockCount: "2 Kalem",
+        stockSub: "Asgari seviye altı otomatik bildirim",
+        workOrders: 5,
+        workSub: "Reçete maliyeti canlı izleniyor"
+      },
+      merkez: {
+        revenue: 112400,
+        revenueOrders: 16,
+        cash: 88900,
+        receivable: 23500,
+        stockCount: "1 Kalem",
+        stockSub: "Merkez depo: Tereyağı asgari sınır altında",
+        workOrders: 4,
+        workSub: "Merkez atölye üretim planı aktif"
+      },
+      kadikoy: {
+        revenue: 72200,
+        revenueOrders: 12,
+        cash: 53450,
+        receivable: 18750,
+        stockCount: "1 Kalem",
+        stockSub: "Kadıköy şube: Kraft ambalaj kritik seviyede",
+        workOrders: 1,
+        workSub: "Şube sevkiyat ve transfer akışı aktif"
+      }
+    };
+
+    var erpBranch = "tumu";
+    var erpSimulated = false;
+    var erpBranchBtns = erpSim.querySelectorAll("[data-erp-branch]");
+    var erpTabBtns = erpSim.querySelectorAll("[data-erp-tab]");
+    var erpPanels = erpSim.querySelectorAll("[data-erp-panel]");
+    var erpSimBtn = document.getElementById("erp-simulate-btn");
+    var erpResetBtn = document.getElementById("erp-reset-btn");
+    var erpLiveLog = document.getElementById("erp-sim-live-log");
+    var erpKpiRev = document.getElementById("erp-kpi-revenue");
+    var erpKpiRevSub = document.getElementById("erp-kpi-revenue-sub");
+    var erpKpiCash = document.getElementById("erp-kpi-cash");
+    var erpKpiCashSub = document.getElementById("erp-kpi-cash-sub");
+    var erpKpiStock = document.getElementById("erp-kpi-stock");
+    var erpKpiStockSub = document.getElementById("erp-kpi-stock-sub");
+    var erpKpiOrders = document.getElementById("erp-kpi-orders");
+    var erpKpiOrdersSub = document.getElementById("erp-kpi-orders-sub");
+    var erpFinRow = document.getElementById("erp-sim-finance-row");
+    var erpStockFlourQty = document.getElementById("erp-stock-flour-qty");
+    var erpStockFlourBadge = document.getElementById("erp-stock-flour-badge");
+    var erpProdQty = document.getElementById("erp-prod-qty");
+    var erpProdStatus = document.getElementById("erp-prod-active-status");
+    var erpStaffCount = document.getElementById("erp-staff-sales-count");
+    var erpStaffComm = document.getElementById("erp-staff-sales-comm");
+
+    function renderErpSim() {
+      var base = erpBranchData[erpBranch] || erpBranchData.tumu;
+      var deltaRev = (erpSimulated && erpBranch !== "kadikoy") ? 18500 : 0;
+      var deltaOrders = (erpSimulated && erpBranch !== "kadikoy") ? 1 : 0;
+      var revVal = base.revenue + deltaRev;
+      var cashVal = base.cash + deltaRev;
+      var orderCount = base.revenueOrders + deltaOrders;
+      var workCount = base.workOrders + deltaOrders;
+
+      if (erpKpiRev) erpKpiRev.textContent = formatTL(revVal);
+      if (erpKpiRevSub) erpKpiRevSub.textContent = "Bugün onaylanan " + orderCount + " sipariş";
+      if (erpKpiCash) erpKpiCash.textContent = formatTL(cashVal);
+      if (erpKpiCashSub) erpKpiCashSub.textContent = "Vadesi gelen alacak: " + formatTL(base.receivable);
+      if (erpKpiStock) erpKpiStock.textContent = base.stockCount;
+      if (erpKpiStockSub) erpKpiStockSub.textContent = base.stockSub;
+      if (erpKpiOrders) erpKpiOrders.textContent = workCount + " İş Emri";
+      if (erpKpiOrdersSub) erpKpiOrdersSub.textContent = base.workSub;
+
+      if (erpFinRow) erpFinRow.hidden = !erpSimulated;
+      if (erpStockFlourQty) {
+        erpStockFlourQty.textContent = erpSimulated ? "115 kg (-25 kg düştü)" : "140 kg";
+      }
+      if (erpStockFlourBadge) {
+        erpStockFlourBadge.textContent = erpSimulated ? "Otomatik Güncellendi" : "Yeterli";
+        erpStockFlourBadge.className = erpSimulated ? "sim-badge is-sky" : "sim-badge is-ok";
+      }
+      if (erpProdQty) {
+        erpProdQty.textContent = erpSimulated ? "145 paket (+25 yeni)" : "120 paket";
+      }
+      if (erpProdStatus) {
+        erpProdStatus.textContent = erpSimulated ? "Siparişle Güncellendi" : "Üretimde";
+        erpProdStatus.className = erpSimulated ? "sim-badge is-ok" : "sim-badge is-sky";
+      }
+      if (erpStaffCount) {
+        erpStaffCount.textContent = erpSimulated ? "12 sipariş (+1 yeni)" : "11 sipariş";
+      }
+      if (erpStaffComm) {
+        erpStaffComm.textContent = erpSimulated ? "3.975 ₺ (+555 ₺)" : "3.420 ₺";
+      }
+      if (erpSimBtn) erpSimBtn.hidden = erpSimulated;
+      if (erpResetBtn) erpResetBtn.hidden = !erpSimulated;
+      if (erpLiveLog) {
+        erpLiveLog.hidden = !erpSimulated;
+        if (erpSimulated) {
+          erpLiveLog.textContent = "";
+          var strong = document.createElement("strong");
+          strong.textContent = "Sipariş Onaylandı: ";
+          erpLiveLog.appendChild(strong);
+          erpLiveLog.appendChild(document.createTextNode(
+            "Marmara Kurumsal carisine +18.500 ₺ işlendi, Merkez Depo stoğundan 25 kg un otomatik düştü, üretim iş emri ve satış ekibi primi (+555 ₺) aynı anda güncellendi."
+          ));
+        }
+      }
+    }
+
+    erpBranchBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        erpBranch = btn.getAttribute("data-erp-branch") || "tumu";
+        erpBranchBtns.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        renderErpSim();
+      });
+    });
+
+    erpTabBtns.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        var key = tab.getAttribute("data-erp-tab");
+        erpTabBtns.forEach(function (btn) {
+          var active = btn === tab;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        erpPanels.forEach(function (panel) {
+          panel.hidden = panel.getAttribute("data-erp-panel") !== key;
+        });
+      });
+    });
+
+    if (erpSimBtn) {
+      erpSimBtn.addEventListener("click", function () {
+        erpSimulated = true;
+        if (erpBranch === "kadikoy") {
+          erpBranch = "tumu";
+          erpBranchBtns.forEach(function (b) {
+            var active = b.getAttribute("data-erp-branch") === "tumu";
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+        }
+        renderErpSim();
+        if (window.MRTrack) {
+          window.MRTrack("erp_preview_simulate", { branch: erpBranch });
+        }
+      });
+    }
+
+    if (erpResetBtn) {
+      erpResetBtn.addEventListener("click", function () {
+        erpSimulated = false;
+        renderErpSim();
+      });
+    }
+
+    renderErpSim();
+  }
+
+  /* 2e. Formsuz Kuaför Hızlı Önizleme (#salon-sim) */
+  var salonSim = document.getElementById("salon-sim");
+  if (salonSim) {
+    var salonData = {
+      erkek: {
+        label: "Erkek ve Berber",
+        services: [
+          { id: "sac", name: "Saç Kesimi ve Yıkama", duration: 30, price: 450 },
+          { id: "sakal", name: "Sakal Tıraşı ve Şekillendirme", duration: 15, price: 250 },
+          { id: "cilt", name: "Cilt Bakımı ve Maske", duration: 30, price: 400 }
+        ],
+        staff: [
+          { id: "emre", name: "Emre Usta", rate: 40, baseCount: 7, baseGross: 4850 },
+          { id: "burak", name: "Burak", rate: 35, baseCount: 6, baseGross: 3650 },
+          { id: "kaan", name: "Kaan", rate: 35, baseCount: 5, baseGross: 2950 }
+        ]
+      },
+      bayan: {
+        label: "Bayan Kuaför",
+        services: [
+          { id: "kesim-fon", name: "Saç Kesimi ve Fön", duration: 45, price: 750 },
+          { id: "boya", name: "Dip Boya ve Bakım", duration: 60, price: 1450 },
+          { id: "keratin", name: "Keratin Saç Bakımı", duration: 60, price: 1800 }
+        ],
+        staff: [
+          { id: "selin", name: "Selin", rate: 40, baseCount: 5, baseGross: 6400 },
+          { id: "ece", name: "Ece", rate: 45, baseCount: 4, baseGross: 5900 },
+          { id: "zeynep", name: "Zeynep", rate: 35, baseCount: 5, baseGross: 4700 }
+        ]
+      }
+    };
+
+    var salonSlots = [
+      { time: "10:00", busy: false },
+      { time: "10:30", busy: false },
+      { time: "11:00", busy: false },
+      { time: "11:30", busy: true },
+      { time: "13:00", busy: false },
+      { time: "14:00", busy: false },
+      { time: "14:30", busy: false },
+      { time: "15:00", busy: true },
+      { time: "16:00", busy: false },
+      { time: "17:00", busy: false }
+    ];
+
+    var salonState = {
+      dept: "erkek",
+      selectedServices: ["sac"],
+      staffId: "emre",
+      slot: "14:00",
+      bookedTest: null,
+      isOpen: true
+    };
+
+    var viewBtns = salonSim.querySelectorAll("[data-salon-view]");
+    var viewPanels = salonSim.querySelectorAll("[data-salon-panel]");
+    var deptBtns = salonSim.querySelectorAll("[data-salon-dept]");
+    var openBtns = salonSim.querySelectorAll("[data-salon-open]");
+    var serviceListEl = document.getElementById("salon-service-list");
+    var staffListEl = document.getElementById("salon-staff-list");
+    var slotGridEl = document.getElementById("salon-slot-grid");
+    var slotHintEl = document.getElementById("salon-slot-hint");
+    var sumDeptEl = document.getElementById("salon-sum-dept");
+    var sumStaffEl = document.getElementById("salon-sum-staff");
+    var sumServicesEl = document.getElementById("salon-sum-services");
+    var sumDurationEl = document.getElementById("salon-sum-duration");
+    var sumSlotEl = document.getElementById("salon-sum-slot");
+    var sumPriceEl = document.getElementById("salon-sum-price");
+    var bookBtn = document.getElementById("salon-test-book-btn");
+    var confirmBox = document.getElementById("salon-confirm-box");
+    var confirmCodeEl = document.getElementById("salon-confirm-code");
+    var confirmTextEl = document.getElementById("salon-confirm-text");
+    var jumpManagerBtn = document.getElementById("salon-jump-manager-btn");
+    var resetBookBtn = document.getElementById("salon-reset-book-btn");
+    var openNoteEl = document.getElementById("salon-open-note");
+    var kpiGrossEl = document.getElementById("salon-kpi-gross");
+    var kpiGrossSubEl = document.getElementById("salon-kpi-gross-sub");
+    var kpiCommEl = document.getElementById("salon-kpi-comm");
+    var kpiNetEl = document.getElementById("salon-kpi-net");
+    var managerTbody = document.getElementById("salon-manager-tbody");
+
+    function getActiveDept() {
+      return salonData[salonState.dept] || salonData.erkek;
+    }
+
+    function getSelectedServiceObjs() {
+      var dept = getActiveDept();
+      return dept.services.filter(function (svc) {
+        return salonState.selectedServices.indexOf(svc.id) !== -1;
+      });
+    }
+
+    function getTotalDurationAndPrice() {
+      var list = getSelectedServiceObjs();
+      var duration = 0;
+      var price = 0;
+      list.forEach(function (svc) {
+        duration += svc.duration;
+        price += svc.price;
+      });
+      return { duration: duration, price: price, list: list };
+    }
+
+    function isSlotConflict(timeStr, durationMin) {
+      if (durationMin > 30 && (timeStr === "11:00" || timeStr === "14:30")) {
+        return true;
+      }
+      if (durationMin > 60 && (timeStr === "10:30" || timeStr === "14:00")) {
+        return true;
+      }
+      return false;
+    }
+
+    function formatReminderTime(timeStr) {
+      var parts = String(timeStr || "14:00").split(":");
+      var h = Math.max(0, (parseInt(parts[0], 10) || 14) - 1);
+      var hh = h < 10 ? "0" + h : String(h);
+      return hh + ":" + (parts[1] || "00");
+    }
+
+    function setSalonView(targetView) {
+      viewBtns.forEach(function (btn) {
+        var active = btn.getAttribute("data-salon-view") === targetView;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      viewPanels.forEach(function (panel) {
+        panel.hidden = panel.getAttribute("data-salon-panel") !== targetView;
+      });
+    }
+
+    function renderSalonManager() {
+      var dept = getActiveDept();
+      var totalGross = 0;
+      var totalComm = 0;
+      if (managerTbody) managerTbody.textContent = "";
+
+      dept.staff.forEach(function (member) {
+        var extraCount = 0;
+        var extraGross = 0;
+        if (salonState.bookedTest && salonState.bookedTest.dept === salonState.dept && salonState.bookedTest.staffId === member.id) {
+          extraCount = 1;
+          extraGross = salonState.bookedTest.price;
+        }
+        var gross = member.baseGross + extraGross;
+        var comm = Math.round(gross * (member.rate / 100));
+        var net = gross - comm;
+        totalGross += gross;
+        totalComm += comm;
+
+        if (managerTbody) {
+          var tr = document.createElement("tr");
+          if (extraCount > 0) tr.className = "sim-row-new";
+
+          var tdName = document.createElement("td");
+          var strongName = document.createElement("strong");
+          strongName.textContent = member.name;
+          tdName.appendChild(strongName);
+          if (extraCount > 0) {
+            tdName.appendChild(document.createTextNode(" "));
+            var badge = document.createElement("span");
+            badge.className = "sim-badge is-ok";
+            badge.textContent = "+1 Test Randevusu";
+            tdName.appendChild(badge);
+          }
+
+          var tdCount = document.createElement("td");
+          tdCount.textContent = (member.baseCount + extraCount) + " işlem (" + formatTL(gross) + ")";
+
+          var tdRate = document.createElement("td");
+          tdRate.textContent = "%" + member.rate;
+
+          var tdComm = document.createElement("td");
+          tdComm.textContent = formatTL(comm);
+
+          var tdNet = document.createElement("td");
+          var strongNet = document.createElement("strong");
+          strongNet.textContent = formatTL(net);
+          tdNet.appendChild(strongNet);
+
+          tr.appendChild(tdName);
+          tr.appendChild(tdCount);
+          tr.appendChild(tdRate);
+          tr.appendChild(tdComm);
+          tr.appendChild(tdNet);
+          managerTbody.appendChild(tr);
+        }
+      });
+
+      var totalNet = totalGross - totalComm;
+      if (kpiGrossEl) kpiGrossEl.textContent = formatTL(totalGross);
+      if (kpiGrossSubEl) {
+        kpiGrossSubEl.textContent = (salonState.bookedTest && salonState.bookedTest.dept === salonState.dept)
+          ? dept.label + " · Test randevunuz anlık eklendi"
+          : dept.label + " · Günlük örnek ciro özeti";
+      }
+      if (kpiCommEl) kpiCommEl.textContent = formatTL(totalComm);
+      if (kpiNetEl) kpiNetEl.textContent = formatTL(totalNet);
+
+      if (openNoteEl) {
+        openNoteEl.textContent = "";
+        var st = document.createElement("strong");
+        st.textContent = "Salon Durumu: ";
+        openNoteEl.appendChild(st);
+        openNoteEl.appendChild(document.createTextNode(
+          salonState.isOpen
+            ? "Online randevu alımına açık. Acil yoğunlukta veya erken kapanışta tek tuşla durdurabilirsiniz."
+            : "Erken kapanış aktif: Yeni online randevu alımı tek tuşla durduruldu; müşterilere kapalı bilgisi gösterilir."
+        ));
+      }
+    }
+
+    function renderSalonSim() {
+      var dept = getActiveDept();
+      var totals = getTotalDurationAndPrice();
+      var hasConflict = false;
+
+      if (serviceListEl) {
+        serviceListEl.textContent = "";
+        dept.services.forEach(function (svc) {
+          var selected = salonState.selectedServices.indexOf(svc.id) !== -1;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "salon-service-btn" + (selected ? " is-selected" : "");
+          btn.setAttribute("aria-pressed", selected ? "true" : "false");
+
+          var left = document.createElement("span");
+          left.className = "salon-service-left";
+          var chk = document.createElement("span");
+          chk.className = "salon-check";
+          chk.setAttribute("aria-hidden", "true");
+          chk.textContent = "✓";
+          var title = document.createElement("span");
+          title.textContent = svc.name;
+          left.appendChild(chk);
+          left.appendChild(title);
+
+          var meta = document.createElement("span");
+          meta.className = "salon-service-meta";
+          meta.textContent = svc.duration + " dk · " + formatTL(svc.price);
+
+          btn.appendChild(left);
+          btn.appendChild(meta);
+          btn.addEventListener("click", function () {
+            var idx = salonState.selectedServices.indexOf(svc.id);
+            if (idx !== -1) {
+              if (salonState.selectedServices.length === 1) return;
+              salonState.selectedServices.splice(idx, 1);
+            } else {
+              salonState.selectedServices.push(svc.id);
+            }
+            salonState.bookedTest = null;
+            renderSalonSim();
+          });
+          serviceListEl.appendChild(btn);
+        });
+      }
+
+      if (staffListEl) {
+        staffListEl.textContent = "";
+        dept.staff.forEach(function (member) {
+          var active = salonState.staffId === member.id;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "sim-pill-btn" + (active ? " is-active" : "");
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+          btn.textContent = member.name + " (%" + member.rate + " Prim)";
+          btn.addEventListener("click", function () {
+            salonState.staffId = member.id;
+            salonState.bookedTest = null;
+            renderSalonSim();
+          });
+          staffListEl.appendChild(btn);
+        });
+      }
+
+      var currentSlotValid = salonSlots.some(function (s) {
+        return s.time === salonState.slot && !s.busy && !isSlotConflict(s.time, totals.duration);
+      });
+      if (!currentSlotValid) {
+        for (var i = 0; i < salonSlots.length; i++) {
+          if (!salonSlots[i].busy && !isSlotConflict(salonSlots[i].time, totals.duration)) {
+            salonState.slot = salonSlots[i].time;
+            break;
+          }
+        }
+      }
+
+      if (slotGridEl) {
+        slotGridEl.textContent = "";
+        salonSlots.forEach(function (s) {
+          var conflict = !s.busy && isSlotConflict(s.time, totals.duration);
+          if (conflict) hasConflict = true;
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "salon-slot-btn";
+          if (s.busy) {
+            btn.classList.add("is-busy");
+            btn.disabled = true;
+            btn.textContent = s.time + " · Dolu";
+          } else if (conflict) {
+            btn.classList.add("is-conflict");
+            btn.disabled = true;
+            btn.textContent = s.time + " · Çakışır";
+          } else {
+            if (salonState.slot === s.time) btn.classList.add("is-selected");
+            btn.textContent = s.time;
+            btn.addEventListener("click", function () {
+              salonState.slot = s.time;
+              salonState.bookedTest = null;
+              renderSalonSim();
+            });
+          }
+          slotGridEl.appendChild(btn);
+        });
+      }
+
+      if (slotHintEl) {
+        if (hasConflict) {
+          slotHintEl.className = "salon-slot-hint is-amber";
+          slotHintEl.textContent = "Akıllı Çakışma Koruması: Toplam işlem süresi " + totals.duration + " dk olduğu için sonraki dolu randevuyla çakışan saatler otomatik kapatıldı.";
+        } else {
+          slotHintEl.className = "salon-slot-hint";
+          slotHintEl.textContent = "Dolu saatler kilitlidir; çoklu hizmet seçildiğinde toplam süreye göre çakışan aralıklar otomatik gizlenir.";
+        }
+      }
+
+      var staffObj = dept.staff.filter(function (m) { return m.id === salonState.staffId; })[0] || dept.staff[0];
+      if (sumDeptEl) sumDeptEl.textContent = dept.label;
+      if (sumStaffEl) sumStaffEl.textContent = staffObj.name + " (%" + staffObj.rate + " Prim)";
+      if (sumServicesEl) {
+        sumServicesEl.textContent = totals.list.map(function (s) { return s.name; }).join(" + ");
+      }
+      if (sumDurationEl) sumDurationEl.textContent = totals.duration + " dk";
+      if (sumSlotEl) sumSlotEl.textContent = "Bugün · " + salonState.slot;
+      if (sumPriceEl) sumPriceEl.textContent = formatTL(totals.price);
+
+      if (confirmBox) {
+        if (salonState.bookedTest) {
+          confirmBox.hidden = false;
+          if (confirmCodeEl) confirmCodeEl.textContent = "Onay Kodu #" + salonState.bookedTest.code;
+          if (confirmTextEl) {
+            confirmTextEl.textContent =
+              salonState.bookedTest.servicesText + " · " + salonState.bookedTest.staffName +
+              " · Bugün " + salonState.bookedTest.slot + " (" + salonState.bookedTest.duration + " dk · " +
+              formatTL(salonState.bookedTest.price) + "). Saat " +
+              formatReminderTime(salonState.bookedTest.slot) + " için otomatik WhatsApp hatırlatması planlandı ve yönetici hakediş paneline işlendi.";
+          }
+        } else {
+          confirmBox.hidden = true;
+        }
+      }
+
+      renderSalonManager();
+    }
+
+    viewBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setSalonView(btn.getAttribute("data-salon-view") || "guest");
+      });
+    });
+
+    deptBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var nextDept = btn.getAttribute("data-salon-dept") || "erkek";
+        if (nextDept === salonState.dept) return;
+        salonState.dept = nextDept;
+        var d = getActiveDept();
+        salonState.selectedServices = [d.services[0].id];
+        salonState.staffId = d.staff[0].id;
+        salonState.bookedTest = null;
+        deptBtns.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        renderSalonSim();
+      });
+    });
+
+    if (bookBtn) {
+      bookBtn.addEventListener("click", function () {
+        var dept = getActiveDept();
+        var totals = getTotalDurationAndPrice();
+        var staffObj = dept.staff.filter(function (m) { return m.id === salonState.staffId; })[0] || dept.staff[0];
+        salonState.bookedTest = {
+          code: "48219",
+          dept: salonState.dept,
+          staffId: staffObj.id,
+          staffName: staffObj.name,
+          slot: salonState.slot,
+          duration: totals.duration,
+          price: totals.price,
+          servicesText: totals.list.map(function (s) { return s.name; }).join(" + ")
+        };
+        renderSalonSim();
+        if (window.MRTrack) {
+          window.MRTrack("kuafor_preview_book", { dept: salonState.dept, duration: totals.duration });
+        }
+      });
+    }
+
+    if (jumpManagerBtn) {
+      jumpManagerBtn.addEventListener("click", function () {
+        setSalonView("manager");
+      });
+    }
+
+    if (resetBookBtn) {
+      resetBookBtn.addEventListener("click", function () {
+        salonState.bookedTest = null;
+        renderSalonSim();
+      });
+    }
+
+    openBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        salonState.isOpen = btn.getAttribute("data-salon-open") !== "kapali";
+        openBtns.forEach(function (b) {
+          var active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+        renderSalonManager();
+      });
+    });
+
+    renderSalonSim();
+  }
+
   /* 3. Demo Formuna Yumuşak Kaydırma */
   var scrollBtns = document.querySelectorAll("[data-scroll-demo]");
   scrollBtns.forEach(function (btn) {
