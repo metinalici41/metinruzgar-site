@@ -13,14 +13,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/seo-pages.css?v=20261225a">
+  <link rel="stylesheet" href="/seo-pages.css?v=20261229a">
 
   <meta property="og:type" content="article">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:site_name" content="Metin Rüzgar">
   <meta property="og:url" content="https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi">
   <meta property="og:title" content="Kuaför Personel Hakediş ve Prim Hesaplama Rehberi">
-  <meta property="og:description" content="Bay ve bayan kuaförlerinde personel bazlı kazanç oranı (%), ciro, hakediş, salon neti ve Excel (CSV) raporlama örneği.">
+  <meta property="og:description" content="Bay ve bayan kuaförlerinde personel bazlı kazanç oranı (%), ciro, hakediş, salon neti ve Excel raporlama örneği.">
   <meta property="og:image" content="https://metinruzgar.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -38,45 +38,90 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://metinruzgar.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Rehber", "item": "https://metinruzgar.com/rehber" },
-          { "@type": "ListItem", "position": 3, "name": "Kuaför Personel Hakediş ve Prim Hesaplama", "item": "https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Ana Sayfa",
+            "item": "https://metinruzgar.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Rehber",
+            "item": "https://metinruzgar.com/rehber"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Kuaför Personel Hakediş ve Prim Hesaplama",
+            "item": "https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi"
+          }
         ]
       },
       {
         "@type": "Article",
         "headline": "Kuaför Personel Hakediş ve Prim Hesaplama Nasıl Otomatikleştirilir?",
-        "description": "Kuaför ve berber salonlarında defter ve Excel hatalarını bitiren personel bazlı kazanç oranı, tamamlanan işlem bazlı hakediş ve CSV raporlama rehberi.",
+        "description": "Kuaför ve berber salonlarında defter ve Excel hatalarını bitiren personel bazlı kazanç oranı, tamamlanan işlem bazlı hakediş ve Excel raporlama rehberi.",
         "datePublished": "2026-12-25",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-29",
         "inLanguage": "tr-TR",
         "mainEntityOfPage": "https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi",
-        "image": ["https://metinruzgar.com/og-image.png"],
-        "author": { "@type": "Person", "@id": "https://metinruzgar.com/#person", "name": "Metin Rüzgar", "url": "https://metinruzgar.com/" },
-        "publisher": { "@type": "Person", "@id": "https://metinruzgar.com/#person", "name": "Metin Rüzgar", "url": "https://metinruzgar.com/" }
+        "image": [
+          "https://metinruzgar.com/og-image.png"
+        ],
+        "author": {
+          "@type": "Person",
+          "@id": "https://metinruzgar.com/#person",
+          "name": "Metin Rüzgar",
+          "url": "https://metinruzgar.com/",
+          "jobTitle": "İşletme Otomasyonu ve Akıllı İletişim Sistemleri Geliştiricisi",
+          "sameAs": [
+            "https://www.linkedin.com/in/metinruzgarai",
+            "https://www.instagram.com/metinruzgar.ai/",
+            "https://youtube.com/@metinruzgarai"
+          ]
+        },
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://metinruzgar.com/#person",
+          "name": "Metin Rüzgar",
+          "url": "https://metinruzgar.com/"
+        }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Her çalışana farklı kazanç (%) oranı tanımlanabilir mi?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Evet. Yönetici panelinden her kuaför için ayrı kazanç yüzdesi (ör. %40, %45 veya %50) belirlenir ve oran güncellendiğinde yeni hesaplamalara anında yansır." }
+            "name": "Her Çalışana Farklı Kazanç (%) Oranı Tanımlanabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Yönetici panelinden her kuaför için ayrı kazanç yüzdesi (ör. %40, %45 veya %50) belirlenir ve oran güncellendiğinde yeni hesaplamalara anında yansır."
+            }
           },
           {
             "@type": "Question",
-            "name": "İptal edilen veya gelmeyen randevular hakedişe dahil edilir mi?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Yalnızca tamamlandı olarak işaretlenen işlemler gerçekleşen ciro ve personel hakedişine dahil edilir; planlı, iptal ve gelmedi kayıtları ayrı sütunlarda raporlanır." }
+            "name": "İptal Edilen veya Gelmeyen Randevular Hakedişe Dahil Edilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Yalnızca tamamlandı olarak işaretlenen işlemler gerçekleşen ciro ve personel hakedişine dahil edilir; planlı, iptal ve gelmedi kayıtları ayrı sütunlarda raporlanır."
+            }
           },
           {
             "@type": "Question",
-            "name": "Çalışanlar kendi ekranından diğer personelin cirosunu görebilir mi?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Yetki ayrımı sayesinde kuaför rolündeki personel yalnızca kendi işlemlerini ve hakedişini görür; tüm salon cirosu ve personel ayarları sadece yöneticiye açıktır." }
+            "name": "Çalışanlar Kendi Ekranından Diğer Personelin Cirosunu Görebilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Yetki ayrımı sayesinde kuaför rolündeki personel yalnızca kendi işlemlerini ve hakedişini görür; tüm salon cirosu ve personel ayarları sadece yöneticiye açıktır."
+            }
           },
           {
             "@type": "Question",
-            "name": "Aylık raporları muhasebe veya Excel için indirebilir miyim?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Evet. Bugün, dün, bu hafta, bu ay, geçen ay veya özel tarih aralığını seçerek tüm işlem listesini tek tıkla Excel uyumlu CSV dosyası olarak indirebilirsiniz." }
+            "name": "Aylık Raporları Muhasebe veya Excel için İndirebilir miyim?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Evet. Bugün, dün, bu hafta, bu ay, geçen ay veya özel tarih aralığını seçerek tüm işlem listesini tek tıkla Excel raporu olarak indirebilirsiniz."
+            }
           }
         ]
       }
@@ -144,15 +189,15 @@
         <aside class="guide-toc" aria-label="İçindekiler">
           <div class="guide-toc-title">Bu Rehberde</div>
           <ol>
-            <li><a href="#defter-hatalari">1. Defter ve Excel'de Neden Hata Çıkar?</a></li>
-            <li><a href="#ornek-tablo">2. Örnek Bay &amp; Bayan Hakediş Tablosu</a></li>
-            <li><a href="#durum-takibi">3. Durum Ayrımı ve Yetkili Panel Erişimi</a></li>
-            <li><a href="#sss">4. Sıkça Sorulan Sorular</a></li>
+            <li><a href="#defter-hatalari">Defter ve Excel'de Neden Hata Çıkar?</a></li>
+            <li><a href="#ornek-tablo">Örnek Bay &amp; Bayan Hakediş Tablosu</a></li>
+            <li><a href="#durum-takibi">Durum Ayrımı ve Yetkili Panel Erişimi</a></li>
+            <li><a href="#sss">Sıkça Sorulan Sorular</a></li>
           </ol>
         </aside>
 
         <article class="guide-article">
-          <h2 id="defter-hatalari">1. Defter ve Excel'de Neden Hata Çıkar?</h2>
+          <h2 id="defter-hatalari">Defter ve Excel'de Neden Hata Çıkar?</h2>
           <p>
             Bir kuaför salonunda fiyat listesi yıl içinde değişir, bazı müşterilere ekstra bakım veya özel indirim uygulanır ve kapıdan randevusuz gelen müşteriler yoğunlukta deftere yazılmayı unutulabilir. Ay sonunda bu kayıtlar Excel'e geçirilirken üç tipik anlaşmazlık ortaya çıkar:
           </p>
@@ -165,7 +210,7 @@
             <strong><a href="/kuafor-randevu-sistemi">Uygulamasız kuaför randevu sistemi</a></strong> içindeki mobil yönetici paneli, her randevu oluşturulduğu anda o günkü fiyatı sabitler ve yalnızca <em>Tamamlandı</em> işaretlenen işlemler üzerinden hakediş hesaplar.
           </p>
 
-          <h2 id="ornek-tablo">2. Örnek Bay &amp; Bayan Salon Hakediş Tablosu</h2>
+          <h2 id="ornek-tablo">Örnek Bay ve Bayan Salon Hakediş Tablosu</h2>
           <p>
             4 personelli karma bir salonda (2 Bay + 2 Bayan kuaförü) günlük örnek hesaplama şöyle görünür:
           </p>
@@ -236,7 +281,7 @@
             <strong>Ekstra İşlem Notu:</strong> Müşteri randevuda sadece <em>Saç Kesimi</em> seçip salonda ekstra bakım aldıysa, yönetici veya kuaför tahsil edilen gerçek tutarı ve ödeme notunu güncelleyebilir; hakediş ve salon neti yeni tutar üzerinden anında yeniden hesaplanır.
           </div>
 
-          <h2 id="durum-takibi">3. Durum Ayrımı, Mobil Erişim ve CSV Raporlama</h2>
+          <h2 id="durum-takibi">Durum Ayrımı, Mobil Erişim ve Excel Raporlama</h2>
           <p>
             İyi bir salon paneli yalnızca toplam ciro göstermekle kalmaz, dört temel kontrolü tek ekranda sunar:
           </p>
@@ -244,7 +289,7 @@
             <li><strong>Dört net işlem durumu:</strong> <em>Tamamlandı</em>, <em>Planlı</em>, <em>İptal</em> ve <em>Gelmedi</em> ayrı sekmelerde tutulur. Gerçekleşen ciro ile planlı/bekleyen gelir asla birbirine karışmaz.</li>
             <li><strong>WhatsApp OTP ile şifresiz güvenli giriş:</strong> Personel şifre ezberlemez; kayıtlı WhatsApp numarasına gelen 6 haneli tek kullanımlık kodla mobil paneline girer.</li>
             <li><strong>Yönetici vs Kuaför yetki ayrımı:</strong> Yönetici tüm salonun performansını, fiyat/süre ayarlarını, galeri medyasını ve personel ekleme/silme işlemlerini yönetir; kuaför ise yalnızca kendi takvimini ve hakedişini görür.</li>
-            <li><strong>Hizmet dağılımı ve Excel (CSV) çıktısı:</strong> En çok gelir getiren hizmetleri (ör. boya, ombre, saç/sakal, VIP bakım) görüp seçtiğiniz tarih aralığını tek tıkla CSV olarak indirebilirsiniz.</li>
+            <li><strong>Hizmet dağılımı ve Excel çıktısı:</strong> En çok gelir getiren hizmetleri (ör. boya, ombre, saç/sakal, VIP bakım) görüp seçtiğiniz tarih aralığını tek tıkla Excel raporu olarak indirebilirsiniz.</li>
           </ol>
           <p>
             Farklı yazılımların toplam maliyetini kıyaslamak için <a href="/rehber/kuafor-berber-randevu-programi-fiyatlari-2026">2026 kuaför randevu programı fiyatları</a> rehberine, randevu akışı için <a href="/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi">uygulamasız WhatsApp randevu rehberine</a> göz atabilirsiniz.
@@ -259,28 +304,70 @@
             </div>
           </div>
 
-          <h2 id="sss">4. Sıkça Sorulan Sorular</h2>
+          <h2 id="sss">Sıkça Sorulan Sorular</h2>
           <div class="faq-list">
             <details class="faq-item" open>
-              <summary><span>Her çalışana farklı kazanç (%) oranı tanımlanabilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <summary><span>Her Çalışana Farklı Kazanç (%) Oranı Tanımlanabilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
               <div class="faq-answer">Evet. Yönetici panelinden her kuaför için ayrı kazanç yüzdesi (ör. %40, %45 veya %50) belirlenir ve oran güncellendiğinde yeni hesaplamalara anında yansır.</div>
             </details>
             <details class="faq-item">
-              <summary><span>İptal edilen veya gelmeyen randevular hakedişe dahil edilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <summary><span>İptal Edilen veya Gelmeyen Randevular Hakedişe Dahil Edilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
               <div class="faq-answer">Hayır. Yalnızca tamamlandı olarak işaretlenen işlemler gerçekleşen ciro ve personel hakedişine dahil edilir; planlı, iptal ve gelmedi kayıtları ayrı sütunlarda raporlanır.</div>
             </details>
             <details class="faq-item">
-              <summary><span>Çalışanlar kendi ekranından diğer personelin cirosunu görebilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <summary><span>Çalışanlar Kendi Ekranından Diğer Personelin Cirosunu Görebilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
               <div class="faq-answer">Hayır. Yetki ayrımı sayesinde kuaför rolündeki personel yalnızca kendi işlemlerini ve hakedişini görür; tüm salon cirosu ve personel ayarları sadece yöneticiye açıktır.</div>
             </details>
             <details class="faq-item">
-              <summary><span>Aylık raporları muhasebe veya Excel için indirebilir miyim?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
-              <div class="faq-answer">Evet. Bugün, dün, bu hafta, bu ay, geçen ay veya özel tarih aralığını seçerek tüm işlem listesini tek tıkla Excel uyumlu CSV dosyası olarak indirebilirsiniz.</div>
+              <summary><span>Aylık Raporları Muhasebe veya Excel için İndirebilir miyim?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Evet. Bugün, dün, bu hafta, bu ay, geçen ay veya özel tarih aralığını seçerek tüm işlem listesini tek tıkla Excel raporu olarak indirebilirsiniz.</div>
             </details>
+          </div>
+          <div class="guide-author-box">
+            <span class="guide-author-avatar" aria-hidden="true">MR</span>
+            <div>
+              <div class="guide-author-name">Metin Rüzgar</div>
+              <div class="guide-author-role">İşletme Otomasyonu ve Akıllı İletişim Sistemleri Geliştiricisi</div>
+              <p class="guide-author-bio">Restoran, kuaför, güzellik merkezi ve KOBİ'ler için sıfır komisyonlu sesli yapay zekâ karşılama, uygulamasız WhatsApp randevu ve merkezi ERP yönetim sistemleri geliştiriyor.</p>
+              <div class="guide-author-links">
+                <a href="https://www.linkedin.com/in/metinruzgarai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://youtube.com/@metinruzgarai" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.instagram.com/metinruzgar.ai/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="/rehber">Tüm Rehberler →</a>
+              </div>
+            </div>
           </div>
         </article>
       </div>
     </div>
+    <section class="guide-related" aria-labelledby="ilgili-rehberler-baslik">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <div class="section-tag">İlgili Kılavuzlar</div>
+          <h2 id="ilgili-rehberler-baslik">Okumaya Devam Edin</h2>
+        </div>
+        <div class="grid-3">
+          <article class="bento-card guide-card">
+            <span class="sector-badge">Fiyat Rehberi 2026</span>
+            <h3>Kuaför ve Berber Randevu Programı Fiyatları 2026</h3>
+            <p>SMS paketli abonelik, komisyonlu pazar yeri ve sıfır komisyonlu WhatsApp tabanlı kurulum modellerinin maliyet karşılaştırması.</p>
+            <a class="sector-link" href="/rehber/kuafor-berber-randevu-programi-fiyatlari-2026">Rehberi oku →</a>
+          </article>
+          <article class="bento-card guide-card">
+            <span class="sector-badge">Güzellik Merkezi</span>
+            <h3>Güzellik Merkezi ve Estetik Salonları İçin WhatsApp Randevu Sistemi</h3>
+            <p>Cilt bakımı, lazer epilasyon ve protez tırnak gibi farklı süreli işlemlerde akıllı boş saat ızgarası ve uzman prim takibi.</p>
+            <a class="sector-link" href="/rehber/guzellik-merkezi-whatsapp-randevu-sistemi">Rehberi oku →</a>
+          </article>
+          <article class="bento-card guide-card">
+            <span class="sector-badge">Kuaför Rehberi</span>
+            <h3>Uygulamasız Kuaför WhatsApp Randevu Sistemi Nasıl Çalışır?</h3>
+            <p>Uygulama indirmeden 20 saniyede hizmet, kuaför ve boş saat seçimi, çakışma koruması ve şahsi sohbet kalkanı rehberi.</p>
+            <a class="sector-link" href="/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi">Rehberi oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -293,6 +380,9 @@
         <a href="/restoran-sesli-yapay-zeka-asistani">Sesli Telefon Asistanı</a>
         <a href="/restoran-rezervasyon-otomasyonu">Restoran Otomasyonu</a>
         <a href="/rehber">Rehber</a>
+        <a href="https://www.instagram.com/metinruzgar.ai/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://youtube.com/@metinruzgarai" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/in/metinruzgarai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
   </footer>
