@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M7W952G2"></script>
+  <script src="/tracking.js?v=20261219c"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel'den Web Tabanlı ERP Sistemine Geçiş | Metin Rüzgar</title>
+  <meta name="description" content="Dağınık Excel tablolarından merkezi web tabanlı ERP paneline veri kaybı yaşamadan nasıl geçilir? KOBİ'ler için aşamalı geçiş, cari aktarım ve yetki rehberi.">
+  <meta name="theme-color" content="#050507">
+  <link rel="canonical" href="https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/seo-pages.css?v=20261229d">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Metin Rüzgar">
+  <meta property="og:url" content="https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi">
+  <meta property="og:title" content="Excel'den Web Tabanlı ERP Sistemine Geçiş | Metin Rüzgar">
+  <meta property="og:description" content="Dağınık Excel tablolarından merkezi web tabanlı ERP paneline veri kaybı yaşamadan nasıl geçilir? KOBİ'ler için aşamalı geçiş, cari aktarım ve yetki rehberi.">
+  <meta property="og:image" content="https://metinruzgar.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Excel'den Web Tabanlı ERP Sistemine Geçiş | Metin Rüzgar">
+  <meta name="twitter:description" content="Dağınık Excel tablolarından merkezi web tabanlı ERP paneline veri kaybı yaşamadan nasıl geçilir? KOBİ'ler için aşamalı geçiş, cari aktarım ve yetki rehberi.">
+  <meta name="twitter:image" content="https://metinruzgar.com/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://metinruzgar.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Rehber", "item": "https://metinruzgar.com/rehber" },
+          { "@type": "ListItem", "position": 3, "name": "Excel'den Web Tabanlı ERP Sistemine Geçiş", "item": "https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi" }
+        ]
+      },
+      {
+        "@type": "Article",
+        "headline": "Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi",
+        "description": "Dağınık Excel tablolarından merkezi web tabanlı ERP paneline veri kaybı yaşamadan nasıl geçilir? KOBİ'ler için aşamalı geçiş, cari aktarım ve yetki rehberi.",
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "inLanguage": "tr-TR",
+        "mainEntityOfPage": "https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi",
+        "image": ["https://metinruzgar.com/og-image.png"],
+        "author": {
+          "@type": "Person",
+          "@id": "https://metinruzgar.com/#person",
+          "name": "Metin Rüzgar",
+          "url": "https://metinruzgar.com/",
+          "jobTitle": "İşletme Otomasyonu ve Akıllı İletişim Sistemleri Geliştiricisi",
+          "sameAs": [
+            "https://www.linkedin.com/in/metinruzgarai",
+            "https://www.instagram.com/metinruzgar.ai/",
+            "https://youtube.com/@metinruzgarai"
+          ]
+        },
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://metinruzgar.com/#person",
+          "name": "Metin Rüzgar",
+          "url": "https://metinruzgar.com/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Mevcut Excel Stok ve Cari Listelerimiz Tek Tek Elle mi Girilir?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Mevcut ürün kartları, depo miktarları, müşteri ve tedarikçi cari bakiyeleri geçiş öncesinde temizlenip kontrol edilerek merkezi veritabanına toplu olarak aktarılır." }
+          },
+          {
+            "@type": "Question",
+            "name": "ERP Geçişi Sırasında Günlük Satış ve Sevkiyat Durur mu?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Aşamalı geçiş yaklaşımında önce öncelikli modül devreye alınır ve kısa bir paralel doğrulama haftasıyla günlük operasyonunuz kesintiye uğramadan yeni düzene geçer." }
+          },
+          {
+            "@type": "Question",
+            "name": "Tüm Modülleri Aynı Anda Almak Zorunda mıyız?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. En çok hata veya zaman kaybı yaşanan alandan (örneğin stok ve cari takibi) başlayıp ekibiniz alıştıkça üretim reçetesi, satış ve personel primi modüllerini sonradan ekleyebilirsiniz." }
+          },
+          {
+            "@type": "Question",
+            "name": "Departman Çalışanları Birbirinin Finansal Verilerini Görebilir mi?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Rol bazlı yetkilendirme sayesinde depo personeli yalnızca stok giriş-çıkışlarını, satış ekibi teklif ve siparişleri, yöneticiler ise kârlılık ve kasa özetini görüntüler." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-sector="erp">
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#icerik">İçeriğe atla</a>
+
+  <header class="header-wrap">
+    <nav class="nav-pill" aria-label="Ana gezinme">
+      <a class="brand" href="/" aria-label="Metin Rüzgar Ana Sayfa">
+        <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0c0c10" stroke="rgba(255,255,255,0.22)" stroke-width="2.5"/>
+          <path d="M17 44V20L32 34L47 20V44" stroke="#34d399" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="17" cy="20" r="4" fill="#34d399"/>
+          <circle cx="47" cy="20" r="4" fill="#34d399"/>
+        </svg>
+        <span>Metin Rüzgar</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Ana Sayfa</a>
+        <a href="/whatsapp-randevu-ve-rezervasyon-botu">WhatsApp Botu</a>
+        <a href="/restoran-sesli-yapay-zeka-asistani">Sesli Asistan</a>
+        <a href="/restoran-rezervasyon-otomasyonu">Restoran</a>
+        <a href="/kuafor-randevu-sistemi">Kuaför</a>
+        <a href="/erp-panel-yonetimi">ERP</a>
+        <a href="/rehber" class="is-current">Rehber</a>
+      </div>
+      <a class="nav-cta" href="/erp-panel-yonetimi#demo-hesap">Ücretsiz Görüşme</a>
+    </nav>
+  </header>
+
+  <main id="icerik">
+    <section class="guide-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Sayfa konumu">
+          <a href="/">Ana Sayfa</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <a href="/rehber">Rehber</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <span>Excel'den Web Tabanlı ERP Sistemine Geçiş</span>
+        </nav>
+        <div class="hero-badge">
+          <span class="pulse-dot is-sky" aria-hidden="true"></span>
+          <span>KOBİ ERP Rehberi · Merkezi Veritabanı · Aşamalı Geçiş</span>
+        </div>
+        <h1>Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi</h1>
+        <p class="hero-lead">
+          Büyüyen her işletme işe birkaç Excel tablosuyla başlar; ancak sipariş sayısı, depo kalemi ve çalışan ekibi arttıkça aynı veriyi üç farklı dosyaya yazmak kaçınılmaz olarak stok farklarına, unutulan alacaklara ve ay sonu sürprizlerine dönüşür. Bu rehberde mevcut verilerinizi kaybetmeden merkezi bir web ERP paneline geçişin somut yol haritasını inceleyebilirsiniz.
+        </p>
+        <div class="guide-meta-row">
+          <span class="guide-meta-pill">Yazar: Metin Rüzgar</span>
+          <span class="guide-meta-pill">29 Aralık 2026</span>
+          <span class="guide-meta-pill">6 dk okuma</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="guide-layout">
+        <aside class="guide-toc" aria-label="İçindekiler">
+          <div class="guide-toc-title">Bu Rehberde</div>
+          <ol>
+            <li><a href="#excel-siniri">Excel Tabloları Hangi Aşamada İşletmeye Zarar Vermeye Başlar?</a></li>
+            <li><a href="#excel-erp-farki">Dağınık Excel Düzeni ile Merkezi ERP Paneli Karşılaştırması</a></li>
+            <li><a href="#asamali-gecis">Veri Kaybı Yaşamadan Aşamalı ERP Geçiş Planı</a></li>
+            <li><a href="#rol-yetki">Rol Bazlı Yetkilendirme ve Ekip Uyumunu Hızlandırma</a></li>
+            <li><a href="#sss">Sıkça Sorulan Sorular</a></li>
+          </ol>
+        </aside>
+
+        <article class="guide-article">
+          <h2 id="excel-siniri">Excel Tabloları Hangi Aşamada İşletmeye Zarar Vermeye Başlar?</h2>
+          <p>
+            Excel tek kişinin bilgisayarında küçük listeler tutmak için harikadır; ancak depo sorumlusu, satış temsilcisi ve ön muhasebe aynı gün içinde farklı dosyalar üzerinde çalışmaya başladığında görünmeyen bir operasyon maliyeti doğar. İşletmelerin çoğunda geçiş zamanının geldiğini gösteren dört net işaret vardır:
+          </p>
+          <ul>
+            <li><strong>Dosya sürümü karmaşası:</strong> Aynı stok listesinin farklı bilgisayarlarda <em>"Stok_Son"</em>, <em>"Stok_Guncel_2"</em> adlarıyla dolaşması ve hangisinin doğru olduğunun bilinmemesi.</li>
+            <li><strong>Üç kez yapılan veri girişi:</strong> Bir satış önce teklif dosyasına, sonra depo çıkış listesine, ardından cari tahsilat tablosuna elle geçirilir; tek bir satır atlandığında depo ile kasa birbirini tutmaz.</li>
+            <li><strong>Geciken kârlılık görünürlüğü:</strong> Gerçek kâr, birim maliyet ve vadesi geçmiş alacaklar ancak ay sonunda günler süren birleştirme çalışmasından sonra ortaya çıkar.</li>
+            <li><strong>Formül bozulması ve veri güvenliği riski:</strong> Yanlışlıkla silinen tek bir hücre formülü tüm ayın kârlılık hesabını sessizce saptırabilir; üstelik dosya tüm çalışanların erişimine açık kalır.</li>
+          </ul>
+          <p>
+            Bu noktada <strong><a href="/erp-panel-yonetimi">web tabanlı ERP panel yönetimi</a></strong> yapısına geçmek, ekibe fazladan iş yüklemek yerine aynı işlemin yalnızca bir kez girilip tüm birimlere otomatik yansımasını sağlar.
+          </p>
+
+          <h2 id="excel-erp-farki">Dağınık Excel Düzeni ile Merkezi ERP Paneli Karşılaştırması</h2>
+          <p>
+            Günlük operasyonda iki düzen arasındaki fark yalnızca hız değil, doğrudan nakit akışı ve hata oranıdır. 10–40 kişilik bir KOBİ veya çok şubeli işletmede tablo şöyle değişir:
+          </p>
+
+          <div class="guide-table-wrap">
+            <table class="guide-table">
+              <thead>
+                <tr>
+                  <th>Operasyon Adımı</th>
+                  <th>Dağınık Excel Tabloları</th>
+                  <th>Merkezi Web ERP Paneli</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Siparişten Stok Düşümü</strong></td>
+                  <td>Gün sonunda depo sorumlusu elle düşer; gecikmeli güncellenir</td>
+                  <td>Satış veya iş emri onayında stok miktarı anlık düşer</td>
+                </tr>
+                <tr>
+                  <td><strong>Cari Bakiye ve Tahsilat</strong></td>
+                  <td>Farklı tablolarda tutmayan borç ve alacak satırları</td>
+                  <td>Her fatura ve tahsilat aynı merkezi cari karta işlenir</td>
+                </tr>
+                <tr>
+                  <td><strong>Şube ve Mobil Erişim</strong></td>
+                  <td>Şubelerden dosya beklenir, telefondan düzenleme zordur</td>
+                  <td>Ofisten veya telefondan tüm şubelere canlı erişim</td>
+                </tr>
+                <tr>
+                  <td><strong>Kullanıcı Yetkilendirme</strong></td>
+                  <td>Dosyayı açan kişi tüm maliyet ve kârı görebilir</td>
+                  <td>Rol bazlı ekran yetkisi ve kayıt geçmişi güvenliği</td>
+                </tr>
+                <tr>
+                  <td><strong>Üretim Fire ve Maliyeti</strong></td>
+                  <td>Tahmini birim maliyet; gizli fire fark edilmez</td>
+                  <td>Reçete bazlı hammadde tüketimi ve gerçek birim maliyet</td>
+                </tr>
+                <tr>
+                  <td><strong>Ay Sonu Kapanış Süresi</strong></td>
+                  <td>2 ile 4 gün süren tablo birleştirme ve kontrol</td>
+                  <td>Dönem ve şube bazında tek tıkla hazır özet ve Excel çıktısı</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="guide-callout is-sky">
+            <strong>Hemen Canlı Görün:</strong> Bir kurumsal sipariş onaylandığında kasa, stok, üretim iş emri ve satış ekibi priminin tek seferde nasıl güncellendiğini <a href="/erp-panel-yonetimi#canli-onizleme">canlı ERP panel önizlemesinde</a> form doldurmadan doğrudan test edebilirsiniz.
+          </div>
+
+          <h2 id="asamali-gecis">Veri Kaybı Yaşamadan Aşamalı ERP Geçiş Planı</h2>
+          <p>
+            Başarısız yazılım geçişlerinin en büyük sebebi tüm departmanları tek bir pazartesi sabahı aynı anda değiştirmeye çalışmaktır. Risksiz ve yüksek uyumlu bir KOBİ geçişi dört sade adımda ilerler:
+          </p>
+          <ol>
+            <li><strong>Veri temizliği ve standart birim belirleme:</strong> Mevcut Excel dosyalarınızdaki mükerrer ürün adları birleştirilir; aynı hammadde bir yerde <em>kg</em> diğer yerde <em>adet</em> görünüyorsa net birim standardı kurulur.</li>
+            <li><strong>Açık cari bakiyelerin açılış fişine alınması:</strong> Geçmiş yılların karmaşık tüm satırlarını taşımak yerine belirli bir kapanış tarihindeki doğrulanmış müşteri ve tedarikçi bakiyeleri temiz başlangıç olarak aktarılır.</li>
+            <li><strong>En çok zaman kaybettiren öncelikli modülle başlama:</strong> Genellikle ilk hafta <strong>Stok ve Cari Takibi</strong> devreye alınır; depo ve kasa dengesi oturduğunda <a href="/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir">üretim reçetesi ve fire maliyeti</a> ile <a href="/rehber/cok-subeli-isletmelerde-merkezi-stok-ve-depo-takibi">çok şubeli depo transferi</a> eklenir.</li>
+            <li><strong>Kısa paralel doğrulama haftası:</strong> İlk 5 iş gününde kritik özetler eski düzenle kıyaslanır, fark sıfırlandığında dağınık Excel dosyaları tamamen arşive kaldırılır.</li>
+          </ol>
+
+          <h2 id="rol-yetki">Rol Bazlı Yetkilendirme ve Ekip Uyumunu Hızlandırma</h2>
+          <p>
+            Çalışanların yeni bir yönetim paneline direnmesinin ana nedeni karmaşık ekranlardır. Depo sorumlusunun karşısına elli farklı muhasebe menüsü çıkarsa sistem kısa sürede terk edilir. Oysa sade, rol bazlı yetkilendirme her birimin işini hızlandırır:
+          </p>
+          <ul>
+            <li><strong>Depo ve sevkiyat ekibi:</strong> Yalnızca mal kabul, şube transferi ve kritik stok uyarı ekranlarını görür; alış fiyatlarını veya toplam kârı görmez.</li>
+            <li><strong>Satış ve müşteri temsilcileri:</strong> Güncel depo mevcudunu anlık kontrol edip teklif ve sipariş açar; kendi prim hakedişini şeffaf biçimde izler.</li>
+            <li><strong>Üretim sorumlusu:</strong> Açık iş emirlerini, reçete miktarlarını ve gerçekleşen fire oranlarını tek ekranda yönetir.</li>
+            <li><strong>İşletme yöneticisi:</strong> Telefon veya tabletten tüm şubelerin günlük cirosunu, vadesi gelen tahsilatlarını ve kritik stok alarmlarını anlık takip eder.</li>
+          </ul>
+          <p>
+            Hizmet veya salon tarafında personel prim ve hakediş otomasyonunun nasıl işlediğini kıyaslamak isterseniz <a href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">personel hakediş ve prim takibi rehberimize</a> de göz atabilirsiniz. Doğru kurgulanan bir ERP geçişinde hedef ekibe yeni bürokrasi eklemek değil, günlük rutin işleri dakikalara indirip gerçek kârlılığı şeffaf kılmaktır.
+          </p>
+
+          <div class="guide-cta-box is-sky">
+            <h3>Mevcut Excel Tablolarınızla Uyarlanmış ERP Planı Hazırlayalım</h3>
+            <p>Önce form doldurmadan canlı ERP panel önizlemesini deneyin, ardından işletmenizin öncelikli modülleri için ücretsiz planlama görüşmesi talep edin.</p>
+            <div class="hero-actions" style="margin-top: 0;">
+              <a class="btn btn-primary" href="/erp-panel-yonetimi#canli-onizleme">Canlı ERP Panelini Önizle →</a>
+              <a class="btn btn-glass" href="/erp-panel-yonetimi#demo-hesap">Ücretsiz Geçiş Görüşmesi</a>
+            </div>
+          </div>
+
+          <h2 id="sss">Sıkça Sorulan Sorular</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary><span>Mevcut Excel Stok ve Cari Listelerimiz Tek Tek Elle mi Girilir?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Hayır. Mevcut ürün kartları, depo miktarları, müşteri ve tedarikçi cari bakiyeleri geçiş öncesinde temizlenip kontrol edilerek merkezi veritabanına toplu olarak aktarılır.</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>ERP Geçişi Sırasında Günlük Satış ve Sevkiyat Durur mu?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Hayır. Aşamalı geçiş yaklaşımında önce öncelikli modül devreye alınır ve kısa bir paralel doğrulama haftasıyla günlük operasyonunuz kesintiye uğramadan yeni düzene geçer.</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>Tüm Modülleri Aynı Anda Almak Zorunda mıyız?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Hayır. En çok hata veya zaman kaybı yaşanan alandan (örneğin stok ve cari takibi) başlayıp ekibiniz alıştıkça üretim reçetesi, satış ve personel primi modüllerini sonradan ekleyebilirsiniz.</div>
+            </details>
+            <details class="faq-item">
+              <summary><span>Departman Çalışanları Birbirinin Finansal Verilerini Görebilir mi?</span><span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Hayır. Rol bazlı yetkilendirme sayesinde depo personeli yalnızca stok giriş-çıkışlarını, satış ekibi teklif ve siparişleri, yöneticiler ise kârlılık ve kasa özetini görüntüler.</div>
+            </details>
+          </div>
+
+          <div class="guide-author-box">
+            <span class="guide-author-avatar" aria-hidden="true">MR</span>
+            <div>
+              <div class="guide-author-name">Metin Rüzgar</div>
+              <div class="guide-author-role">İşletme Otomasyonu ve Akıllı İletişim Sistemleri Geliştiricisi</div>
+              <p class="guide-author-bio">Restoran, kuaför, güzellik merkezi ve KOBİ'ler için sıfır komisyonlu sesli yapay zekâ karşılama, uygulamasız WhatsApp randevu ve merkezi ERP yönetim sistemleri geliştiriyor.</p>
+              <div class="guide-author-links">
+                <a href="https://www.linkedin.com/in/metinruzgarai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://youtube.com/@metinruzgarai" target="_blank" rel="noopener noreferrer">YouTube</a>
+                <a href="https://www.instagram.com/metinruzgar.ai/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="/rehber">Tüm Rehberler →</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <section class="guide-related" aria-labelledby="ilgili-rehberler-baslik">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 24px;">
+          <div class="section-tag is-sky">İlgili Kılavuzlar</div>
+          <h2 id="ilgili-rehberler-baslik">Okumaya Devam Edin</h2>
+        </div>
+        <div class="grid-3">
+          <article class="bento-card guide-card">
+            <span class="sector-badge is-sky">Üretim ve Maliyet</span>
+            <h3>Üretimde Reçete, Hammadde Düşümü ve Fire Maliyeti Nasıl Hesaplanır?</h3>
+            <p>Atölye ve gıda işletmelerinde görünmeyen fire maliyetinin örnek TL tablosu ve iş emrinde otomatik stok düşümü.</p>
+            <a class="sector-link is-sky" href="/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir">Rehberi oku →</a>
+          </article>
+          <article class="bento-card guide-card">
+            <span class="sector-badge is-sky">Çoklu Şube ERP</span>
+            <h3>Çok Şubeli İşletmelerde Merkezi Stok, Depo Transferi ve Kârlılık Takibi</h3>
+            <p>Şubeler arası dengesiz stok birikimini, belgesiz transferleri ve acil tedarik maliyetini önleyen merkezi depo düzeni.</p>
+            <a class="sector-link is-sky" href="/rehber/cok-subeli-isletmelerde-merkezi-stok-ve-depo-takibi">Rehberi oku →</a>
+          </article>
+          <article class="bento-card guide-card">
+            <span class="sector-badge">Ciro ve Hakediş</span>
+            <h3>Kuaför Personel Hakediş ve Prim Hesaplama Nasıl Otomatikleştirilir?</h3>
+            <p>Hizmet ekiplerinde personel bazlı prim oranı, günlük ciro, net kazanç ve tek tıkla Excel raporlama düzeni.</p>
+            <a class="sector-link" href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">Rehberi oku →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Metin Rüzgar · İşletme Otomasyonu ve ERP Panel Çözümleri</span>
+      <div class="footer-links">
+        <a href="/">Ana Sayfa</a>
+        <a href="/restoran-sesli-yapay-zeka-asistani">Sesli Telefon Asistanı</a>
+        <a href="/restoran-rezervasyon-otomasyonu">Restoran Otomasyonu</a>
+        <a href="/whatsapp-randevu-ve-rezervasyon-botu">WhatsApp Randevu Botu</a>
+        <a href="/kuafor-randevu-sistemi">Kuaför Randevu</a>
+        <a href="/guzellik-merkezi-randevu-sistemi">Güzellik Merkezi</a>
+        <a href="/erp-panel-yonetimi">ERP Yönetimi</a>
+        <a href="/rehber">Rehber</a>
+        <a href="https://www.instagram.com/metinruzgar.ai/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://youtube.com/@metinruzgarai" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/in/metinruzgarai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="widget-launcher" id="chat-launcher" aria-expanded="false" aria-controls="chat-widget">
+    <span class="pulse-dot" aria-hidden="true"></span>
+    <span>Canlı Soru Sor</span>
+    <span class="unread-badge" id="chat-unread" hidden>0</span>
+  </button>
+
+  <aside class="widget-panel" id="chat-widget" aria-label="Metin Rüzgar canlı sohbet penceresi" hidden>
+    <div class="widget-head">
+      <div class="widget-title-wrap">
+        <span class="widget-avatar" aria-hidden="true">MR</span>
+        <div>
+          <div class="widget-title">Metin Rüzgar</div>
+          <div class="widget-sub">Canlı İletişim · Yanıtlar buraya düşer</div>
+        </div>
+      </div>
+      <div class="widget-head-actions">
+        <button type="button" class="icon-btn" id="chat-reset-btn" title="Yeni sohbet">↻</button>
+        <button type="button" class="icon-btn" id="chat-close-btn" aria-label="Sohbeti kapat">✕</button>
+      </div>
+    </div>
+    <div class="visitor-bar">
+      <input type="text" id="visitor-name" placeholder="Adınız (isteğe bağlı)" aria-label="Adınız">
+      <input type="tel" id="visitor-phone" placeholder="Telefon (isteğe bağlı)" aria-label="Telefon">
+    </div>
+    <div class="chat-messages" id="chat-messages"></div>
+    <form class="chat-form" id="chat-form">
+      <input type="text" id="chat-input" placeholder="Sorunuzu yazın..." autocomplete="off" aria-label="Mesajınız">
+      <button type="submit" class="chat-send" id="chat-send-btn">Gönder</button>
+    </form>
+  </aside>
+
+  <script src="/seo-pages.js?v=20261229c"></script>
+</body>
+</html>
