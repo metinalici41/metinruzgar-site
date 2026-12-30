@@ -2511,7 +2511,7 @@
     .flow-hub-shell {
       position: relative;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 74px minmax(250px, 310px) 74px minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1fr) 56px 264px 56px minmax(0, 1fr);
       gap: 0;
       align-items: center;
     }
@@ -2524,6 +2524,8 @@
     .flow-col-label {
       font-family: var(--font-mono);
       font-size: 0.72rem;
+      line-height: 20px;
+      height: 20px;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--text-muted);
@@ -2533,8 +2535,9 @@
     .flow-node {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      justify-content: flex-start;
+      gap: 12px;
+      min-height: 66px;
       padding: 12px 14px;
       border-radius: 13px;
       background: rgba(255, 255, 255, 0.035);
@@ -2552,12 +2555,32 @@
       transform: translateY(-1px);
     }
 
+    .flow-node-body {
+      flex: 1;
+      min-width: 0;
+      text-align: left;
+    }
+
     .flow-node-sub {
       display: block;
       font-size: 0.75rem;
       font-weight: 400;
       color: var(--text);
       margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .flow-node-arrow {
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      transition: transform 0.18s ease, color 0.18s ease;
+    }
+
+    .flow-node:hover .flow-node-arrow {
+      color: var(--accent);
+      transform: translateX(2px);
     }
 
     .flow-node-dot {
@@ -2580,8 +2603,9 @@
     }
 
     .flow-wires {
-      width: 74px;
-      height: 360px;
+      width: 56px;
+      height: 446px;
+      margin-top: 24px;
       display: block;
       overflow: visible;
     }
@@ -2886,18 +2910,41 @@
       gap: 10px;
     }
 
-    @media (max-width: 920px) {
-      .flow-hub-shell {
-        grid-template-columns: 1fr;
-        gap: 16px;
-      }
-
+    @media (max-width: 1039px) {
       .flow-wires {
         display: none;
       }
 
+      .flow-hub-shell {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        align-items: start;
+      }
+
+      .flow-core {
+        order: -1;
+        grid-column: 1 / -1;
+        padding: 20px 22px;
+      }
+    }
+
+    @media (max-width: 920px) {
       .workflow-stage-grid {
         grid-template-columns: 1fr;
+      }
+
+      .stage-expand-btn {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .flow-hub-shell {
+        grid-template-columns: 1fr;
+      }
+
+      .flow-core {
+        grid-column: auto;
       }
     }
 
@@ -3188,44 +3235,50 @@
             <div class="flow-col" aria-label="Müşteri giriş kanalları">
               <div class="flow-col-label">6 Giriş Kanalı</div>
               <a class="flow-node" href="/restoran-sesli-yapay-zeka-asistani">
-                <div>0212 / 0850 Sabit Hat<span class="flow-node-sub">Mevcut numara değişmeden ilk çalışta açılır</span></div>
                 <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+                <div class="flow-node-body">0212 / 0850 Sabit Hat<span class="flow-node-sub">Mevcut numara değişmeden ilk çalışta açılır</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/whatsapp-randevu-ve-rezervasyon-botu">
-                <div>İşletme WhatsApp Hattı<span class="flow-node-sub">Şahsi ve grup sohbetlerine karışmayan filtre</span></div>
                 <span class="flow-node-dot" aria-hidden="true"></span>
+                <div class="flow-node-body">İşletme WhatsApp Hattı<span class="flow-node-sub">Şahsi ve grup sohbetlerine karışmayan filtre</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/restoran-rezervasyon-otomasyonu">
-                <div>Instagram DM &amp; Biyografi<span class="flow-node-sub">Uygulama indirmeden 20 sn rezervasyon</span></div>
                 <span class="flow-node-dot" aria-hidden="true"></span>
+                <div class="flow-node-body">Instagram DM &amp; Biyografi<span class="flow-node-sub">Uygulama indirmeden 20 sn rezervasyon</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/rehber/instagram-dm-ve-reels-yorumundan-otomatik-rezervasyon">
-                <div>Reels Yorumları<span class="flow-node-sub">Yorum yapan misafire anında DM menü akışı</span></div>
                 <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+                <div class="flow-node-body">Reels Yorumları<span class="flow-node-sub">Yorum yapan misafire anında DM menü akışı</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/rehber/google-haritalar-ve-instagram-komisyonsuz-rezervasyon-baglantisi">
-                <div>Google Haritalar Trafiği<span class="flow-node-sub">Aracı platform yerine doğrudan kendi ekranınız</span></div>
                 <span class="flow-node-dot" aria-hidden="true"></span>
+                <div class="flow-node-body">Google Haritalar Trafiği<span class="flow-node-sub">Aracı platform yerine doğrudan kendi ekranınız</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/rehber/turistik-restoranlar-icin-cok-dilli-rezervasyon-rehberi">
-                <div>5 Yabancı Dil + Türkçe<span class="flow-node-sub">EN · AR · RU · DE · FR doğal karşılama</span></div>
                 <span class="flow-node-dot is-sky" aria-hidden="true"></span>
+                <div class="flow-node-body">5 Yabancı Dil + Türkçe<span class="flow-node-sub">EN · AR · RU · DE · FR doğal karşılama</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
             </div>
 
-            <svg class="flow-wires" viewBox="0 0 74 360" aria-hidden="true">
-              <path class="flow-wire-base" d="M0 32 C38 32, 36 180, 74 180"/>
-              <path class="flow-wire-pulse is-amber" d="M0 32 C38 32, 36 180, 74 180"/>
-              <path class="flow-wire-base" d="M0 92 C38 92, 36 180, 74 180"/>
-              <path class="flow-wire-pulse" d="M0 92 C38 92, 36 180, 74 180"/>
-              <path class="flow-wire-base" d="M0 152 C38 152, 36 180, 74 180"/>
-              <path class="flow-wire-pulse" d="M0 152 C38 152, 36 180, 74 180"/>
-              <path class="flow-wire-base" d="M0 212 C38 212, 36 180, 74 180"/>
-              <path class="flow-wire-pulse is-amber" d="M0 212 C38 212, 36 180, 74 180"/>
-              <path class="flow-wire-base" d="M0 272 C38 272, 36 180, 74 180"/>
-              <path class="flow-wire-pulse" d="M0 272 C38 272, 36 180, 74 180"/>
-              <path class="flow-wire-base" d="M0 332 C38 332, 36 180, 74 180"/>
-              <path class="flow-wire-pulse is-sky" d="M0 332 C38 332, 36 180, 74 180"/>
+            <svg class="flow-wires" viewBox="0 0 56 446" aria-hidden="true">
+              <path class="flow-wire-base" d="M0 33 C28 33, 28 223, 56 223"/>
+              <path class="flow-wire-pulse is-amber" d="M0 33 C28 33, 28 223, 56 223"/>
+              <path class="flow-wire-base" d="M0 109 C28 109, 28 223, 56 223"/>
+              <path class="flow-wire-pulse" d="M0 109 C28 109, 28 223, 56 223"/>
+              <path class="flow-wire-base" d="M0 185 C28 185, 28 223, 56 223"/>
+              <path class="flow-wire-pulse" d="M0 185 C28 185, 28 223, 56 223"/>
+              <path class="flow-wire-base" d="M0 261 C28 261, 28 223, 56 223"/>
+              <path class="flow-wire-pulse is-amber" d="M0 261 C28 261, 28 223, 56 223"/>
+              <path class="flow-wire-base" d="M0 337 C28 337, 28 223, 56 223"/>
+              <path class="flow-wire-pulse" d="M0 337 C28 337, 28 223, 56 223"/>
+              <path class="flow-wire-base" d="M0 413 C28 413, 28 223, 56 223"/>
+              <path class="flow-wire-pulse is-sky" d="M0 413 C28 413, 28 223, 56 223"/>
             </svg>
 
             <div class="flow-core">
@@ -3246,46 +3299,52 @@
               </div>
             </div>
 
-            <svg class="flow-wires" viewBox="0 0 74 360" aria-hidden="true">
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 32, 74 32"/>
-              <path class="flow-wire-pulse is-amber" d="M0 180 C38 180, 36 32, 74 32"/>
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 92, 74 92"/>
-              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 92, 74 92"/>
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 152, 74 152"/>
-              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 152, 74 152"/>
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 212, 74 212"/>
-              <path class="flow-wire-pulse is-amber" d="M0 180 C38 180, 36 212, 74 212"/>
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 272, 74 272"/>
-              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 272, 74 272"/>
-              <path class="flow-wire-base" d="M0 180 C38 180, 36 332, 74 332"/>
-              <path class="flow-wire-pulse is-sky" d="M0 180 C38 180, 36 332, 74 332"/>
+            <svg class="flow-wires" viewBox="0 0 56 446" aria-hidden="true">
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 33, 56 33"/>
+              <path class="flow-wire-pulse is-amber" d="M0 223 C28 223, 28 33, 56 33"/>
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 109, 56 109"/>
+              <path class="flow-wire-pulse" d="M0 223 C28 223, 28 109, 56 109"/>
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 185, 56 185"/>
+              <path class="flow-wire-pulse" d="M0 223 C28 223, 28 185, 56 185"/>
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 261, 56 261"/>
+              <path class="flow-wire-pulse is-amber" d="M0 223 C28 223, 28 261, 56 261"/>
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 337, 56 337"/>
+              <path class="flow-wire-pulse" d="M0 223 C28 223, 28 337, 56 337"/>
+              <path class="flow-wire-base" d="M0 223 C28 223, 28 413, 56 413"/>
+              <path class="flow-wire-pulse is-sky" d="M0 223 C28 223, 28 413, 56 413"/>
             </svg>
 
             <div class="flow-col" aria-label="Anlık iş sonuçları">
               <div class="flow-col-label">6 Anlık İş Sonucu</div>
               <a class="flow-node" href="/restoran-sesli-yapay-zeka-asistani">
                 <span class="flow-node-dot is-amber" aria-hidden="true"></span>
-                <div>İlk Çalışta Sesli Karşılama<span class="flow-node-sub">Fiyatlı menü aktarımı ve teras/salon kontrolü</span></div>
+                <div class="flow-node-body">İlk Çalışta Sesli Karşılama<span class="flow-node-sub">Fiyatlı menü aktarımı ve teras/salon kontrolü</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/kuafor-randevu-sistemi#hizli-onizleme">
                 <span class="flow-node-dot" aria-hidden="true"></span>
-                <div>20 Sn Uygulamasız Takvim<span class="flow-node-sub">Zarif Kuaför saha mimarisiyle çakışmasız saatler</span></div>
+                <div class="flow-node-body">20 Sn Uygulamasız Takvim<span class="flow-node-sub">Zarif Kuaför saha mimarisiyle çakışmasız saatler</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/guzellik-merkezi-randevu-sistemi#hizli-onizleme">
                 <span class="flow-node-dot" aria-hidden="true"></span>
-                <div>Seans, Oda ve Cihaz Planı<span class="flow-node-sub">30–120 dk bakım sürelerine göre otomatik kilit</span></div>
+                <div class="flow-node-body">Seans, Oda ve Cihaz Planı<span class="flow-node-sub">30–120 dk bakım sürelerine göre otomatik kilit</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir">
                 <span class="flow-node-dot is-amber" aria-hidden="true"></span>
-                <div>3 Saat / 1 Saat Önce Teyit<span class="flow-node-sub">İptal olan masa ve koltuk anında yeniden açılır</span></div>
+                <div class="flow-node-body">3 Saat / 1 Saat Önce Teyit<span class="flow-node-sub">İptal olan masa ve koltuk anında yeniden açılır</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">
                 <span class="flow-node-dot" aria-hidden="true"></span>
-                <div>Otomatik Uzman Hakedişi<span class="flow-node-sub">Akşam deftersiz ciro, prim ve salon net kazancı</span></div>
+                <div class="flow-node-body">Otomatik Uzman Hakedişi<span class="flow-node-sub">Akşam deftersiz ciro, prim ve salon net kazancı</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
               <a class="flow-node" href="/erp-panel-yonetimi#canli-onizleme">
                 <span class="flow-node-dot is-sky" aria-hidden="true"></span>
-                <div>Stok, Reçete ve Cari ERP<span class="flow-node-sub">Tek onayla depo düşümü, fire hesabı ve şube özeti</span></div>
+                <div class="flow-node-body">Stok, Reçete ve Cari ERP<span class="flow-node-sub">Tek onayla depo düşümü, fire hesabı ve şube özeti</span></div>
+                <span class="flow-node-arrow" aria-hidden="true">→</span>
               </a>
             </div>
           </div>
