@@ -2506,6 +2506,406 @@
         justify-content: center;
       }
     }
+
+    /* Merkezi Kanal & Otomasyon Akış Diyagramı (#kanal-akisi) */
+    .flow-hub-shell {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 74px minmax(250px, 310px) 74px minmax(0, 1fr);
+      gap: 0;
+      align-items: center;
+    }
+
+    .flow-col {
+      display: grid;
+      gap: 10px;
+    }
+
+    .flow-col-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .flow-node {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 13px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border);
+      color: var(--heading);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+    }
+
+    .flow-node:hover {
+      border-color: var(--accent-border);
+      background: var(--accent-soft);
+      transform: translateY(-1px);
+    }
+
+    .flow-node-sub {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 400;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+    .flow-node-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      background: var(--accent);
+      box-shadow: 0 0 10px rgba(52, 211, 153, 0.55);
+    }
+
+    .flow-node-dot.is-amber {
+      background: var(--amber);
+      box-shadow: 0 0 10px rgba(251, 191, 36, 0.55);
+    }
+
+    .flow-node-dot.is-sky {
+      background: var(--sky);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.55);
+    }
+
+    .flow-wires {
+      width: 74px;
+      height: 360px;
+      display: block;
+      overflow: visible;
+    }
+
+    .flow-wire-base {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.12);
+      stroke-width: 1.5;
+    }
+
+    .flow-wire-pulse {
+      fill: none;
+      stroke: var(--accent);
+      stroke-width: 2;
+      stroke-dasharray: 6 12;
+      animation: flowDash 2.2s linear infinite;
+    }
+
+    .flow-wire-pulse.is-sky {
+      stroke: var(--sky);
+      animation-duration: 2.6s;
+    }
+
+    .flow-wire-pulse.is-amber {
+      stroke: var(--amber);
+      animation-duration: 2.4s;
+    }
+
+    @keyframes flowDash {
+      to {
+        stroke-dashoffset: -36;
+      }
+    }
+
+    .flow-core {
+      padding: 24px 20px;
+      border-radius: 20px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(52, 211, 153, 0.18), transparent 65%),
+        rgba(12, 12, 18, 0.96);
+      border: 1px solid var(--accent-border);
+      text-align: center;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+    }
+
+    .flow-core-mark {
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 12px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid var(--accent-border);
+    }
+
+    .flow-core h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--heading);
+    }
+
+    .flow-core p {
+      margin: 0 0 14px;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+
+    .flow-core-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .flow-core-pill {
+      padding: 5px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--heading);
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid var(--border);
+    }
+
+    /* 4 Adımlı Canlı İşleyiş Sahnesi (#kurulum) */
+    .workflow-stage-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .workflow-stage-grid.is-expanded {
+      grid-template-columns: 1fr;
+    }
+
+    .workflow-steps {
+      display: grid;
+      gap: 10px;
+    }
+
+    .workflow-step-btn {
+      width: 100%;
+      text-align: left;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--heading);
+      font: inherit;
+      cursor: pointer;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .workflow-step-btn:hover {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .workflow-step-btn[aria-selected="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+    }
+
+    .workflow-step-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .workflow-step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .workflow-step-btn[aria-selected="true"] .workflow-step-num {
+      background: var(--accent);
+      color: #041d15;
+    }
+
+    .workflow-step-desc {
+      margin: 8px 0 0 36px;
+      font-size: 0.87rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .stage-browser {
+      border-radius: 20px;
+      background: rgba(11, 13, 20, 0.95);
+      border: 1px solid var(--border-strong);
+      overflow: hidden;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+    }
+
+    .stage-chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .stage-dots {
+      display: inline-flex;
+      gap: 6px;
+    }
+
+    .stage-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .stage-url {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .stage-expand-btn {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--heading);
+      font: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .stage-expand-btn:hover {
+      border-color: var(--accent-border);
+      color: var(--accent);
+    }
+
+    .stage-body {
+      padding: 20px;
+    }
+
+    .stage-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      margin-bottom: 12px;
+    }
+
+    .stage-body h3 {
+      margin: 0 0 8px;
+      font-size: 1.18rem;
+      color: var(--heading);
+    }
+
+    .stage-body p {
+      margin: 0 0 16px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .stage-log {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .stage-log-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+    }
+
+    .stage-log-row strong {
+      color: var(--heading);
+      display: block;
+    }
+
+    .stage-log-row span {
+      color: var(--text);
+      font-size: 0.8rem;
+    }
+
+    .stage-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 8px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      white-space: nowrap;
+    }
+
+    .stage-tag.is-amber {
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .stage-tag.is-sky {
+      color: var(--sky);
+      background: var(--sky-soft);
+    }
+
+    .stage-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 920px) {
+      .flow-hub-shell {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .flow-wires {
+        display: none;
+      }
+
+      .workflow-stage-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flow-wire-pulse {
+        animation: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -2535,6 +2935,7 @@
         <a href="#neden-biz">Neden Biz</a>
         <a href="#kurulum">Nasıl Çalışır</a>
         <a href="#sss">SSS</a>
+        <a href="/araclar">Araçlar</a>
         <a href="/rehber">Rehber</a>
       </div>
 
@@ -2770,6 +3171,124 @@
               <a class="sector-link is-sky" href="/erp-panel-yonetimi">ERP çözüm sayfasını incele →</a>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kanal-akisi" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Merkezi Otomasyon Mimarisi</div>
+          <h2>Tüm Müşteri Kanalları Tek Çekirdekte Birleşir</h2>
+          <p>Sabit telefon hattınızdan Instagram DM'e, yabancı turist aramalarından şube depolarına kadar tüm giriş kanalları %0 komisyonla kendi yönetim panelinize akar.</p>
+        </div>
+
+        <div class="bento-card">
+          <div class="flow-hub-shell">
+            <div class="flow-col" aria-label="Müşteri giriş kanalları">
+              <div class="flow-col-label">6 Giriş Kanalı</div>
+              <a class="flow-node" href="/restoran-sesli-yapay-zeka-asistani">
+                <div>0212 / 0850 Sabit Hat<span class="flow-node-sub">Mevcut numara değişmeden ilk çalışta açılır</span></div>
+                <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+              </a>
+              <a class="flow-node" href="/whatsapp-randevu-ve-rezervasyon-botu">
+                <div>İşletme WhatsApp Hattı<span class="flow-node-sub">Şahsi ve grup sohbetlerine karışmayan filtre</span></div>
+                <span class="flow-node-dot" aria-hidden="true"></span>
+              </a>
+              <a class="flow-node" href="/restoran-rezervasyon-otomasyonu">
+                <div>Instagram DM &amp; Biyografi<span class="flow-node-sub">Uygulama indirmeden 20 sn rezervasyon</span></div>
+                <span class="flow-node-dot" aria-hidden="true"></span>
+              </a>
+              <a class="flow-node" href="/rehber/instagram-dm-ve-reels-yorumundan-otomatik-rezervasyon">
+                <div>Reels Yorumları<span class="flow-node-sub">Yorum yapan misafire anında DM menü akışı</span></div>
+                <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+              </a>
+              <a class="flow-node" href="/rehber/google-haritalar-ve-instagram-komisyonsuz-rezervasyon-baglantisi">
+                <div>Google Haritalar Trafiği<span class="flow-node-sub">Aracı platform yerine doğrudan kendi ekranınız</span></div>
+                <span class="flow-node-dot" aria-hidden="true"></span>
+              </a>
+              <a class="flow-node" href="/rehber/turistik-restoranlar-icin-cok-dilli-rezervasyon-rehberi">
+                <div>5 Yabancı Dil + Türkçe<span class="flow-node-sub">EN · AR · RU · DE · FR doğal karşılama</span></div>
+                <span class="flow-node-dot is-sky" aria-hidden="true"></span>
+              </a>
+            </div>
+
+            <svg class="flow-wires" viewBox="0 0 74 360" aria-hidden="true">
+              <path class="flow-wire-base" d="M0 32 C38 32, 36 180, 74 180"/>
+              <path class="flow-wire-pulse is-amber" d="M0 32 C38 32, 36 180, 74 180"/>
+              <path class="flow-wire-base" d="M0 92 C38 92, 36 180, 74 180"/>
+              <path class="flow-wire-pulse" d="M0 92 C38 92, 36 180, 74 180"/>
+              <path class="flow-wire-base" d="M0 152 C38 152, 36 180, 74 180"/>
+              <path class="flow-wire-pulse" d="M0 152 C38 152, 36 180, 74 180"/>
+              <path class="flow-wire-base" d="M0 212 C38 212, 36 180, 74 180"/>
+              <path class="flow-wire-pulse is-amber" d="M0 212 C38 212, 36 180, 74 180"/>
+              <path class="flow-wire-base" d="M0 272 C38 272, 36 180, 74 180"/>
+              <path class="flow-wire-pulse" d="M0 272 C38 272, 36 180, 74 180"/>
+              <path class="flow-wire-base" d="M0 332 C38 332, 36 180, 74 180"/>
+              <path class="flow-wire-pulse is-sky" d="M0 332 C38 332, 36 180, 74 180"/>
+            </svg>
+
+            <div class="flow-core">
+              <div class="flow-core-mark" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+                  <path d="M17 44V20L32 34L47 20V44" stroke="#34d399" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="17" cy="20" r="4.5" fill="#34d399"/>
+                  <circle cx="47" cy="20" r="4.5" fill="#34d399"/>
+                </svg>
+              </div>
+              <h3>Metin Rüzgar 7/24 Otomasyon Çekirdeği</h3>
+              <p>Tüm çağrı, randevu, onay ve ERP akışları tek merkezde ve %0 komisyonla kendi markanız altında çalışır.</p>
+              <div class="flow-core-pills">
+                <span class="flow-core-pill">%0 Komisyon</span>
+                <span class="flow-core-pill">Kendi Markanız</span>
+                <span class="flow-core-pill">Türkçe Özet</span>
+                <span class="flow-core-pill">7/24 Kesintisiz</span>
+              </div>
+            </div>
+
+            <svg class="flow-wires" viewBox="0 0 74 360" aria-hidden="true">
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 32, 74 32"/>
+              <path class="flow-wire-pulse is-amber" d="M0 180 C38 180, 36 32, 74 32"/>
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 92, 74 92"/>
+              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 92, 74 92"/>
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 152, 74 152"/>
+              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 152, 74 152"/>
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 212, 74 212"/>
+              <path class="flow-wire-pulse is-amber" d="M0 180 C38 180, 36 212, 74 212"/>
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 272, 74 272"/>
+              <path class="flow-wire-pulse" d="M0 180 C38 180, 36 272, 74 272"/>
+              <path class="flow-wire-base" d="M0 180 C38 180, 36 332, 74 332"/>
+              <path class="flow-wire-pulse is-sky" d="M0 180 C38 180, 36 332, 74 332"/>
+            </svg>
+
+            <div class="flow-col" aria-label="Anlık iş sonuçları">
+              <div class="flow-col-label">6 Anlık İş Sonucu</div>
+              <a class="flow-node" href="/restoran-sesli-yapay-zeka-asistani">
+                <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+                <div>İlk Çalışta Sesli Karşılama<span class="flow-node-sub">Fiyatlı menü aktarımı ve teras/salon kontrolü</span></div>
+              </a>
+              <a class="flow-node" href="/kuafor-randevu-sistemi#hizli-onizleme">
+                <span class="flow-node-dot" aria-hidden="true"></span>
+                <div>20 Sn Uygulamasız Takvim<span class="flow-node-sub">Zarif Kuaför saha mimarisiyle çakışmasız saatler</span></div>
+              </a>
+              <a class="flow-node" href="/guzellik-merkezi-randevu-sistemi#hizli-onizleme">
+                <span class="flow-node-dot" aria-hidden="true"></span>
+                <div>Seans, Oda ve Cihaz Planı<span class="flow-node-sub">30–120 dk bakım sürelerine göre otomatik kilit</span></div>
+              </a>
+              <a class="flow-node" href="/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir">
+                <span class="flow-node-dot is-amber" aria-hidden="true"></span>
+                <div>3 Saat / 1 Saat Önce Teyit<span class="flow-node-sub">İptal olan masa ve koltuk anında yeniden açılır</span></div>
+              </a>
+              <a class="flow-node" href="/rehber/kuafor-personel-hakedis-prim-ciro-takibi">
+                <span class="flow-node-dot" aria-hidden="true"></span>
+                <div>Otomatik Uzman Hakedişi<span class="flow-node-sub">Akşam deftersiz ciro, prim ve salon net kazancı</span></div>
+              </a>
+              <a class="flow-node" href="/erp-panel-yonetimi#canli-onizleme">
+                <span class="flow-node-dot is-sky" aria-hidden="true"></span>
+                <div>Stok, Reçete ve Cari ERP<span class="flow-node-sub">Tek onayla depo düşümü, fire hesabı ve şube özeti</span></div>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -3316,35 +3835,139 @@
     <section id="kurulum" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-tag">Nasıl Çalışır?</div>
-          <h2>Bugün Deneyin, Hemen Kullanmaya Başlayın</h2>
-          <p>Teknik detaylarla uğraşmadan mevcut WhatsApp ve sosyal medya hesaplarınızı kısa sürede canlıya alıyoruz.</p>
+          <div class="section-tag">Nasıl Çalışır? · 4 Adımlı Canlı Akış</div>
+          <h2>Müşteri Aradığı Anda Panelinizde Neler Olur?</h2>
+          <p>Sol taraftaki 4 adıma tıklayarak ilk temastan akşam kasa kapanışına kadar sistemin işletmenizde nasıl çalıştığını canlı sahnede inceleyin.</p>
         </div>
 
-        <div class="grid-3">
-          <article class="bento-card">
-            <div>
-              <span class="promise-num">KAYIT OLMADAN CANLI DENEME</span>
-              <h3>Paneli Kendi Adınızla Canlı Deneyin</h3>
-              <p>Aşağıdaki formdan işletme bilgilerinizi bırakın; sektörünüze uygun 30 dakikalık canlı demo bağlantısını ve yönetim panelini WhatsApp'ınıza anında gönderelim.</p>
-            </div>
-          </article>
+        <div class="workflow-stage-grid" id="workflow-stage-grid">
+          <div class="workflow-steps" role="tablist" aria-label="4 adımlı otomasyon işleyişi">
+            <button type="button" class="workflow-step-btn" role="tab" aria-selected="true" aria-controls="flow-panel-1" data-flow-step="1">
+              <div class="workflow-step-top"><span class="workflow-step-num">1</span><span>Müşteri Arar veya Mesaj Yazar</span></div>
+              <p class="workflow-step-desc">Yoğun akşam servisinde veya mesai dışında sabit hattınıza, WhatsApp'ınıza ya da Instagram DM'e düşen talep 0 saniyede karşılanır.</p>
+            </button>
 
-          <article class="bento-card">
-            <div>
-              <span class="promise-num">SIFIRDAN DEĞİL KALDIĞINIZ YERDEN</span>
-              <h3>Menünüz ve Kurallarınız Tanımlansın</h3>
-              <p>Restoranınız için menü, masa planı ve dil tercihleri; kuaför salonunuz için hizmet ve komisyon listesi; ERP paneliniz için muhasebe, stok, üretim, satış ve İK akışları sisteme işlenir.</p>
-            </div>
-          </article>
+            <button type="button" class="workflow-step-btn" role="tab" aria-selected="false" aria-controls="flow-panel-2" data-flow-step="2">
+              <div class="workflow-step-top"><span class="workflow-step-num">2</span><span>Yapay Zekâ Karşılar ve Saati Kilitler</span></div>
+              <p class="workflow-step-desc">Onaylı menü fiyatları veya bakım süreleri aktarılır; dolu saatler gizlenir, şahsi ve grup sohbetlerine asla karışılmaz.</p>
+            </button>
 
-          <article class="bento-card">
-            <div>
-              <span class="promise-num">MESAİ SAATİ TANIMAYAN ASİSTAN</span>
-              <h3>7/24 Kesintisiz Otomasyon Başlasın</h3>
-              <p>Sosyal medya ve WhatsApp kanallarınız üzerinden 7/24 otomatik karşılama, rezervasyon veya randevu akışı sıfır komisyonla kendi markanız altında yayına alınır.</p>
+            <button type="button" class="workflow-step-btn" role="tab" aria-selected="false" aria-controls="flow-panel-3" data-flow-step="3">
+              <div class="workflow-step-top"><span class="workflow-step-num">3</span><span>Otomatik Konum ve Hatırlatma Gider</span></div>
+              <p class="workflow-step-desc">Onay anında WhatsApp konum kartı iletilir; restoranda 3 saat, salonda 1 saat önce giden teyit boş masa ve koltuk kaybını önler.</p>
+            </button>
+
+            <button type="button" class="workflow-step-btn" role="tab" aria-selected="false" aria-controls="flow-panel-4" data-flow-step="4">
+              <div class="workflow-step-top"><span class="workflow-step-num">4</span><span>Ciro, Uzman Primi ve Stok İşlenir</span></div>
+              <p class="workflow-step-desc">Yabancı dildeki talepler bile temiz Türkçe özetle düşer; personel hakedişi, kasa ve merkezi ERP stok kayıtları %0 komisyonla güncellenir.</p>
+            </button>
+          </div>
+
+          <div class="stage-browser">
+            <div class="stage-chrome">
+              <span class="stage-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="stage-url">panel.isletmeniz.com/canli-akis</span>
+              <button type="button" class="stage-expand-btn" id="flow-stage-expand" aria-expanded="false">Ekranı Büyüt</button>
             </div>
-          </article>
+
+            <div class="stage-body">
+              <div id="flow-panel-1" data-flow-panel="1" role="tabpanel">
+                <span class="stage-pill">Adım 1 · İlk Çalışta Karşılama</span>
+                <h3>Meşgul Tonu Yok, Cevapsız DM Yok</h3>
+                <p>Cumartesi 20:15'te kasa yoğun olsa bile gelen tüm telefon ve mesaj talepleri aynı saniyede kendi işletme adınızla karşılanır.</p>
+                <div class="stage-log">
+                  <div class="stage-log-row">
+                    <div><strong>0212 Sabit Hat · Gelen Çağrı</strong><span>Kebap Dünyası · 5 ana menü fiyatı soruldu</span></div>
+                    <span class="stage-tag is-amber">0,4 sn Açıldı</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>WhatsApp · Yabancı Misafir (EN)</strong><span>"Table for 4 on terrace at 20:00?"</span></div>
+                    <span class="stage-tag">İngilizce Yanıtlandı</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Aile / Arkadaş Grubu Mesajı</strong><span>Kasıtlı talep filtresi devrede</span></div>
+                    <span class="stage-tag is-sky">%100 Sessiz</span>
+                  </div>
+                </div>
+                <div class="stage-actions">
+                  <a class="btn btn-primary btn-sm" href="/restoran-sesli-yapay-zeka-asistani">Gerçek Çağrı Sesini Dinle →</a>
+                  <a class="btn btn-glass btn-sm" href="/araclar#whatsapp-link-olusturucu">Ücretsiz WhatsApp Linki Üret</a>
+                </div>
+              </div>
+
+              <div id="flow-panel-2" data-flow-panel="2" role="tabpanel" hidden>
+                <span class="stage-pill">Adım 2 · Çakışmasız Akıllı Takvim</span>
+                <h3>Uygulama İndirmeden 20 Saniyede Onay</h3>
+                <p>Misafir uygulama mağazasına veya şifreye takılmadan yalnızca müsait masa, uzman ve cihaz odalarını görerek seçimini tamamlar.</p>
+                <div class="stage-log">
+                  <div class="stage-log-row">
+                    <div><strong>Zarif Kuaför · Çoklu İşlem</strong><span>Saç + Sakal + Bakım · Toplam 75 dk hesaplandı</span></div>
+                    <span class="stage-tag">Çakışanlar Kilitli</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Güzellik Merkezi · Lazer Odası</strong><span>45 dk Buz Lazer · Uzman Melisa · 14:30</span></div>
+                    <span class="stage-tag">Oda Eşleşti</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Restoran · Cumartesi 20:00 Teras</strong><span>4 Kişi · 2 Karışık Izgara, 2 Kuzu Tandır</span></div>
+                    <span class="stage-tag is-amber">Teyit Alındı</span>
+                  </div>
+                </div>
+                <div class="stage-actions">
+                  <a class="btn btn-primary btn-sm" href="/kuafor-randevu-sistemi#hizli-onizleme">Kuaför Canlı Simülatörü →</a>
+                  <a class="btn btn-glass btn-sm" href="/guzellik-merkezi-randevu-sistemi#hizli-onizleme">Güzellik Merkezi Önizlemesi</a>
+                </div>
+              </div>
+
+              <div id="flow-panel-3" data-flow-panel="3" role="tabpanel" hidden>
+                <span class="stage-pill">Adım 3 · Otomatik No-Show Kalkanı</span>
+                <h3>Boş Kalan Masa ve Koltuklar Erkenden Kurtarılır</h3>
+                <p>Planı değişen misafir tek dokunuşla iptal ettiğinde saat boş kalmadan bekleme listesine veya online takvime anında geri açılır.</p>
+                <div class="stage-log">
+                  <div class="stage-log-row">
+                    <div><strong>Restoran · 3 Saat Önce WhatsApp Teyidi</strong><span>17:00'de konum + "Geliyorum / İptal" kartı iletildi</span></div>
+                    <span class="stage-tag is-amber">Onaylandı ✓</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Salon · 1 Saat Önce Hatırlatma</strong><span>15:00 randevusu iptal edildi → 15:00 anında açıldı</span></div>
+                    <span class="stage-tag">Koltuk Kurtarıldı</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Ziyaret Sonrası Yorum Kalkanı</strong><span>Memnun misafir Google Yorum bağlantısına yönlendirildi</span></div>
+                    <span class="stage-tag is-sky">5★ Akışı</span>
+                  </div>
+                </div>
+                <div class="stage-actions">
+                  <a class="btn btn-primary btn-sm" href="/araclar#restoran-kayip-hesaplayici">No-Show Kaybınızı Hesaplayın →</a>
+                  <a class="btn btn-glass btn-sm" href="/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir">No-Show Rehberini Oku</a>
+                </div>
+              </div>
+
+              <div id="flow-panel-4" data-flow-panel="4" role="tabpanel" hidden>
+                <span class="stage-pill">Adım 4 · Tek Panelde Kasa, Prim ve ERP</span>
+                <h3>Hesap Makinesi ve Dağınık Excel Devri Biter</h3>
+                <p>Onaylanan her işlem arka planda günlük ciroyu, uzman hakedişini, hammadde stok düşümünü ve şube cari bakiyesini aynı anda günceller.</p>
+                <div class="stage-log">
+                  <div class="stage-log-row">
+                    <div><strong>Yönetici Özeti (Türkçe Kart)</strong><span>Yabancı misafir rezervasyonu · Alerjen &amp; teras notu hazır</span></div>
+                    <span class="stage-tag">%0 Komisyon</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Salon Gün Sonu Hakedişi</strong><span>Tamamlanan işlemler uzman prim oranıyla eşleşti</span></div>
+                    <span class="stage-tag">Otomatik Hesap</span>
+                  </div>
+                  <div class="stage-log-row">
+                    <div><strong>Merkezi ERP · Toptan Sipariş Onayı (+18.500 ₺)</strong><span>Stok düştü · Cari işlendi · Reçete firesi ölçüldü</span></div>
+                    <span class="stage-tag is-sky">4 Modül Güncel</span>
+                  </div>
+                </div>
+                <div class="stage-actions">
+                  <a class="btn btn-primary btn-sm" href="/erp-panel-yonetimi#canli-onizleme">Canlı ERP Simülatörünü Dene →</a>
+                  <a class="btn btn-glass btn-sm" href="/araclar">Tüm Ücretsiz Araçlar</a>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -3489,6 +4112,7 @@
         <a href="/guzellik-merkezi-randevu-sistemi">Güzellik Merkezi</a>
         <a href="/whatsapp-randevu-ve-rezervasyon-botu">WhatsApp Randevu Botu</a>
         <a href="/erp-panel-yonetimi">ERP Yönetimi</a>
+        <a href="/araclar">Ücretsiz Araçlar</a>
         <a href="/rehber">Rehberler</a>
         <a href="#neden-biz">Neden Biz</a>
         <a href="#kurulum">Nasıl Çalışır</a>
@@ -4228,6 +4852,34 @@
             chatInput.focus();
           });
       });
+
+      /* 4 Adımlı Canlı İşleyiş Sahnesi & Ekranı Büyüt Kontrolü */
+      var flowStepBtns = document.querySelectorAll("[data-flow-step]");
+      var flowPanels = document.querySelectorAll("[data-flow-panel]");
+      var flowGrid = document.getElementById("workflow-stage-grid");
+      var flowExpandBtn = document.getElementById("flow-stage-expand");
+
+      if (flowStepBtns.length && flowPanels.length) {
+        flowStepBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var target = btn.getAttribute("data-flow-step");
+            flowStepBtns.forEach(function (b) {
+              b.setAttribute("aria-selected", b === btn ? "true" : "false");
+            });
+            flowPanels.forEach(function (p) {
+              p.hidden = p.getAttribute("data-flow-panel") !== target;
+            });
+          });
+        });
+      }
+
+      if (flowGrid && flowExpandBtn) {
+        flowExpandBtn.addEventListener("click", function () {
+          var expanded = flowGrid.classList.toggle("is-expanded");
+          flowExpandBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+          flowExpandBtn.textContent = expanded ? "Küçült" : "Ekranı Büyüt";
+        });
+      }
     })();
   </script>
 </body>

@@ -150,6 +150,7 @@
 
 ### KOBİ Merkezi ERP, Stok ve Üretim Maliyeti Rehberleri
 - [Tüm İşletme Otomasyon ve ERP Rehberleri](https://metinruzgar.com/rehber)
+- [Ücretsiz İşletme Otomasyonu ve Maliyet Hesaplama Araçları Merkezi](https://metinruzgar.com/araclar)
 - [Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi)
 - [Üretimde Reçete ve Fire Maliyeti Nasıl Hesaplanır](https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir)
 - [Çok Şubeli İşletmelerde Merkezi Stok ve Depo Takibi](https://metinruzgar.com/rehber/cok-subeli-isletmelerde-merkezi-stok-ve-depo-takibi)

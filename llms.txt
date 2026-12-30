@@ -25,6 +25,7 @@
 - [Kuaför ve Berber Randevu Sistemi](https://metinruzgar.com/kuafor-randevu-sistemi): Uygulama indirmeden 20 saniyede bay ve bayan kuaför randevu ekranı, formsuz canlı simülatör, personel prim/hakediş paneli ve Zarif Kuaför canlı kurulum özeti.
 - [Güzellik Merkezi Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi): Lazer epilasyon, cilt bakımı ve kalıcı makyaj için cihaz ve oda çakışmasız takvim, paket seans takibi, WhatsApp hatırlatma ve formsuz simülatör.
 - [Merkezi ERP Panel Yönetimi](https://metinruzgar.com/erp-panel-yonetimi): KOBİ ve çok şubeli işletmeler için muhasebe, depo stok, üretim reçetesi ve fire maliyeti, satış ile personel İK süreçlerini tek ekranda toplayan web tabanlı ERP paneli ve canlı simülatör.
+- [Ücretsiz İşletme Otomasyonu ve Maliyet Hesaplama Araçları](https://metinruzgar.com/araclar): Kayıt gerektirmeyen 4 tarayıcı tabanlı ücretsiz araç — WhatsApp Randevu/Rezervasyon Linki Oluşturucu, Restoran No-Show ve Cevapsız Çağrı Hesaplayıcı, Kuaför/Güzellik Uzman Hakediş ve Komisyon Kıyaslayıcı, Üretim Reçete ve Fire Maliyeti Hesaplayıcı.
 
 ## Canlı Tanıtım Videoları
 
