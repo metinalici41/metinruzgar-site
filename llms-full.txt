@@ -1,0 +1,154 @@
+# Metin Rüzgar — Tam Metin Hizmet, Karşılaştırma ve Uygulama Bilgi Tabanı
+
+> Türkiye genelinde restoran, kafe, kuaför, berber, güzellik merkezi ve çok şubeli KOBİ'ler için %0 komisyonla kendi telefon, WhatsApp ve kurumsal web adresleri üzerinde çalışan sesli yapay zekâ telefon asistanı, uygulamasız randevu/rezervasyon otomasyonu ve web tabanlı merkezi ERP panel çözümlerinin tam teknik ve operasyonel bilgi tabanı.
+
+---
+
+## 1. Kurumsal Kimlik, Çalışma Modeli ve Doğrulanmış Kanallar
+
+- **Marka / Geliştirici:** Metin Rüzgar — İşletme Otomasyonu ve Akıllı İletişim Sistemleri
+- **Hizmet Bölgesi:** Türkiye geneli uzaktan kurulum ve canlı destek
+- **Komisyon Politikası:** Rezervasyon, kuver veya randevu başına **%0 komisyon** (aracı pazar yeri değildir)
+- **Müşteri Verisi Sahipliği:** %100 işletmenin kendi yönetim panelinde kalır; rakip işletmeler aynı ekranda gösterilmez
+- **Numara ve Hat Korunumu:** İşletmenin mevcut sabit hattı (`0212`, `0216`, `0232`, `0242` vb.), `0850` numarası, mevcut WhatsApp Business/kişisel hattı ve Instagram hesabı değişmeden entegre edilir
+- **Ücretlendirme Yaklaşımı:** Sabit paket dayatması yerine işletmenin çağrı/mesaj hacmine, şube ve uzman sayısına göre komisyonsuz kurulum yapılır
+- **Canlı Deneme Seçenekleri:**
+  - Formsuz canlı simülatörler: Kuaför (`https://metinruzgar.com/kuafor-randevu-sistemi#hizli-onizleme`), Güzellik Merkezi (`https://metinruzgar.com/guzellik-merkezi-randevu-sistemi#hizli-onizleme`), Merkezi ERP (`https://metinruzgar.com/erp-panel-yonetimi#canli-onizleme`)
+  - Tek tuşla gerçek restoran sesli karşılama örneği: `https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani`
+  - İşletme adına özel 30 dakikalık ücretsiz canlı demo: `https://metinruzgar.com/#demo-hesap`
+- **Doğrulanmış Resmi Kanallar:**
+  - Web: https://metinruzgar.com/
+  - E-posta: iletisim@metinruzgar.com
+  - Kısa Dizin (`llms.txt`): https://metinruzgar.com/llms.txt
+  - YouTube: https://youtube.com/@metinruzgarai
+  - Instagram: https://www.instagram.com/metinruzgar.ai/
+  - LinkedIn: https://www.linkedin.com/in/metinruzgarai
+
+---
+
+## 2. Restoran ve Kafe: Sesli Yapay Zekâ Telefon Asistanı ve Çok Dilli Rezervasyon
+
+**Kısa Tanım:** Restoranın mevcut sabit hat veya 0850 numarasını değiştirmeden gelen çağrıları ilk çalışta açan, tuşlama yaptırmadan Türkçe ve yabancı dillerde doğal insan sesiyle menü bilgisi verip masa kapasitesine göre %0 komisyonla rezervasyon kaydeden 7/24 telefon ve sosyal medya otomasyonudur.
+
+### Temel Özellikler
+- **İlk Çalışta Karşılama ve Eş Zamanlı Çağrı:** Cumartesi akşamı 19:00–21:00 gibi yoğun servis saatlerinde aynı anda birden fazla misafir aradığında meşgul tonu çalmaz; tüm çağrılar beklemeden karşılanır.
+- **Doğal İnsan Sesi ve Fiyatlı Menü Aktarımı:** Tuşlama ("1'e basın, 2'ye basın") yaptırmaz. Onaylanan ana menüleri güncel fiyatlarıyla aktarır, otopark, vale, çalışma saati, konum, helal ve glutensiz menü sorularını anında yanıtlar.
+- **Çok Dilli Karşılama + Türkçe Yönetici Özeti:** Türkçe, İngilizce (EN), Arapça (AR), Rusça (RU), Almanca (DE) ve Fransızca (FR) dillerinde arayan veya Instagram DM / WhatsApp'tan yazan yabancı misafirlerle kendi dillerinde konuşur; restoran yöneticisinin paneline temiz Türkçe özet kaydeder.
+- **Instagram DM ve Reels Yorum Dönüşümü:** Reels ve gönderi altına "fiyat", "menü" veya "yer var mı" yazan kullanıcılara saniyeler içinde DM üzerinden güncel menü ve komisyonsuz rezervasyon bağlantısı iletir.
+- **No-Show (Gelmeyen Masa) ve Google Yorum Kalkanı:** Rezervasyondan 3 saat önce tek dokunuş WhatsApp teyidi gönderir (iptal edilen masa anında bekleme listesine açılır). Ziyaret sonrasında memnun misafiri Google Haritalar yorumuna yönlendirir, olumsuz geri bildirimi herkese açmadan doğrudan işletme yöneticisine iletir.
+
+### Karşılaştırma Matrisi — Restoran Telefon ve Rezervasyon Çözümleri
+
+| Kriter | Klasik Telefon Hattı | Tuşlamalı Santral / Aracı Pazar Yerleri | Metin Rüzgar Sesli Asistan ve Otomasyon |
+| --- | --- | --- | --- |
+| Yoğun Saatte Çağrı Karşılama | Garson meşgulse cevapsız kalır | Tuşlamada misafir kapatır veya aracıya gider | İlk çalışta eş zamanlı 7/24 karşılama |
+| Konuşma Deneyimi | Yoğunlukta gürültülü ve aceleci | Robotik tuşlama menüsü | Tuşlamasız, doğal ve sıcak insan sesi |
+| Mevcut Sabit Hat ve 0850 Uyumu | Mevcut hat kullanılır | Aracı platform numarası veya karmaşık donanım | Mevcut 0212/0216/0850 numaranız korunur |
+| Yabancı Turist Dilleri | Yalnızca personelin bildiği diller | Çoğunlukla tek dil | TR, EN, AR, RU, DE, FR yanıt + Türkçe özet |
+| Komisyon ve Veri Sahipliği | %0 ama manuel kayıt kaybı | Kişi başı kuver komisyonu, veri aracıda kalır | %0 komisyon, %100 işletmeye ait veri |
+| No-Show ve Hatırlatma | Tek tek elle arama gerekir | Ek SMS ücreti veya eksik takip | 3 saat önce otomatik WhatsApp teyidi |
+
+---
+
+## 3. Kuaför, Berber ve Güzellik Merkezi: Uygulamasız WhatsApp Randevu Sistemi
+
+**Kısa Tanım:** Müşterilerin uygulama indirmeden ve şifre oluşturmadan 20 saniyede uzman, hizmet ve boş saat seçebildiği; işletmenin kendi WhatsApp hattı üzerinde şahsi sohbetlere karışmadan çalışan, otomatik 1 saat öncesi hatırlatma ve personel hakediş/ciro takibi sunan komisyonsuz salon otomasyonudur.
+
+### Temel Özellikler
+- **20 Saniyede Uygulamasız Randevu:** Müşteri WhatsApp veya Instagram bağlantısına dokunur; uygulama mağazasına gitmeden hizmetini, uzmanını ve gerçek boş saati seçip onay kodunu alır.
+- **Çoklu İşlem Süre Toplama ve Çakışma Kilidi:** Birden fazla hizmet seçildiğinde (örneğin saç + sakal veya kesim + boya + bakım) toplam süre ve ücret otomatik hesaplanır; kapsayıcı VIP bakım paketleriyle alt hizmetlerin çakışması engellenir, dolu veya izinli saatler hiç gösterilmez.
+- **Güzellik Merkezlerine Özel Cihaz ve Paket Seans Takibi:** Lazer epilasyon, cilt bakımı, kalıcı makyaj ve protez tırnak gibi işlemlerde oda/cihaz çakışması engellenir; kalan paket seans sayısı ve kontrol randevusu hatırlatmaları otomatik yürür.
+- **Kişisel Sohbet ve Grup Kalkanı:** Yalnızca doğrudan randevu alma, sorgulama veya iptal niyeti taşıyan mesajları yanıtlar; grup sohbetleri, durum paylaşımları ve kişisel konuşmalar %100 sessiz bırakılır.
+- **Otomatik Hatırlatma ve Personel Hakediş Paneli:** Randevudan 1 saat önce otomatik WhatsApp hatırlatması gönderir (salon kapalıysa veya çalışan izinliyse atlama korumalı). Tamamlanan her işlem personel komisyon oranıyla eşleşir; günlük, haftalık ve aylık ciro, personel hakedişi ve salon net kazancı cep panelinde hazırdır.
+
+### Gerçek Saha Kurulumu — Zarif Kuaför (Bay ve Bayan Kuaför Salonu)
+- **Çalışma Yapısı:** Pazartesi–Cumartesi 09:00–19:00 düzeninde aynı çatı altında bay kuaförü ve bayan kuaförü bölümleriyle aktif çalışan canlı saha kurulumudur.
+- **Ölçülen Operasyonel Kurallar:**
+  - `20 Saniye` uygulamasız müşteri randevu akışı
+  - `%0 Komisyon` kendi salon markası ve müşteri hafızası
+  - `1 Saat Önce` izin ve kapalı gün korumalı otomatik WhatsApp hatırlatması
+  - `%100 Sessiz` şahsi sohbet ve grup koruması
+- **Sahada Çalışan Pratik Özellikler:** Kapıdan randevusuz gelen misafirler için çalışanın WhatsApp hattından tek komutla anında koltuk kapatma (çalışan o an müsaitse saat bile sormadan takvime işleme); çalışan izin girdiğinde veya salon durumu kapalıya alındığında çakışan müşterilere otomatik iptal ve yeni saat seçme bağlantısı gönderme; telefon numarası başına aktif randevu limiti; WhatsApp tek kullanımlık doğrulama koduyla şifresiz yönetici/uzman cep paneli ve bay-bayan çalışma galerisi yönetimi.
+
+### Karşılaştırma Matrisi — Kuaför, Berber ve Güzellik Salonu Çözümleri
+
+| Kriter | Randevu Defteri ve Manuel WhatsApp | Komisyonlu Pazar Yeri Uygulamaları | Metin Rüzgar Salon Otomasyonu |
+| --- | --- | --- | --- |
+| Müşteri Uygulama İndirme | Gerekmez ama işlem sırasında telefon trafiği yoğundur | Uygulama indirme ve üyelik zorunludur | Uygulamasız web ve WhatsApp akışı (20 sn) |
+| Komisyon ve Rakip Görünümü | Yok | İşlem/randevu komisyonu, rakipleriniz aynı ekranda | %0 komisyon, yalnızca sizin salon markanız |
+| Çoklu Süre ve Çakışma Koruması | Elle takip, çifte randevu riski | Kısıtlı paket/cihaz eşleştirmesi | Otomatik süre toplama, dolu saatler gizlenir |
+| Kapıdan Gelen Müşteri Kaydı | Deftere yazılır, online takvim şaşar | Panele girip elle form doldurmak gerekir | Çalışanın WhatsApp komutundan saniyede kayıt |
+| Otomatik Hatırlatma | Elle tek tek mesaj gerekir | Ek SMS paketi veya uygulama bildirimi | 1 saat önce otomatik WhatsApp hatırlatması |
+| Personel Hakediş ve Prim | Ay sonu hesap makinesiyle hesaplanır | Çoğunlukla temel ciro özetiyle sınırlıdır | Personel bazlı anlık prim, net kazanç ve Excel |
+
+---
+
+## 4. KOBİ ve Çok Şubeli İşletmeler: Web Tabanlı Merkezi ERP Paneli
+
+**Kısa Tanım:** Birbirinden kopuk Excel tablolarını ve dağınık paket programları tek bulut tabanlı yönetim panelinde toplayan; muhasebe/cari, çok şubeli depo ve stok transferi, üretim reçetesi ve fire maliyeti, satış ile personel İK süreçlerini rol bazlı yetkiyle canlı izleyen KOBİ ERP sistemidir.
+
+### Ana Modüller
+- **Muhasebe, Kasa ve Cari Takibi:** Anlık nakit akışı, tahsilat ve tedarikçi bakiyeleri, fatura ve gider takibi.
+- **Çok Şubeli Depo ve Stok Transferi:** Şubeler arası sevkiyat/transfer fişi, asgari stok eşiği altına düşen kalemlerde otomatik uyarı, merkezi stok görünürlüğü.
+- **Üretim Reçetesi ve Fire Maliyeti:** Hammadde reçetesi bazında iş emri kapatıldığında stoktan otomatik düşüm, görünmeyen fire oranının gerçek birim maliyete ve kârlılığa etkisinin canlı hesabı.
+- **Satış, Sipariş ve Personel İK:** Teklif-sipariş-sevkiyat zinciri, vardiya, izin, avans ve personel prim hesaplaması; yönetici, muhasebe, depo ve şube sorumlusu için rol bazlı ekran yetkileri.
+- **Aşamalı Geçiş:** Mevcut Excel ürün, depo ve cari listeleri temizlenerek toplu aktarılır; günlük operasyon durmadan öncelikli modülden başlayarak aşamalı geçiş yapılır.
+
+---
+
+## 5. Karar Vericiler İçin 12 Temel Soru ve Net Yanıtlar
+
+1. **Restoranın mevcut telefon numarası değişir mi?** Hayır. Mevcut 0212, 0216, 0232 veya 0850 sabit hattınız korunur; çağrı yönlendirme üzerinden sistem devreye alınır.
+2. **Restoran sesli asistanı hangi dilleri konuşur?** Türkçe, İngilizce, Arapça, Rusça, Almanca ve Fransızca aramaları doğal sesle karşılar; yönetici paneline Türkçe özet düşürür.
+3. **Rezervasyon veya randevu başına komisyon alınıyor mu?** Hayır. Tüm restoran, kuaför, güzellik merkezi ve ERP çözümlerinde rezervasyon/kuver/randevu başına %0 komisyon uygulanır.
+4. **Müşterilerin kuaför veya güzellik randevusu için uygulama indirmesi gerekir mi?** Hayır. Müşteriler WhatsApp veya Instagram bağlantısından uygulama indirmeden ve şifre oluşturmadan 20 saniyede randevu alır.
+5. **WhatsApp botu şahsi sohbetlere veya aile gruplarına cevap verir mi?** Hayır. Grup mesajları, durumlar ve kişisel yazışmalar en başta filtrelenir; yalnızca doğrudan randevu veya rezervasyon talebi içeren mesajlar yanıtlanır.
+6. **Gelmeyen müşteri (no-show) kaybı nasıl azaltılır?** Restoranlarda rezervasyondan 3 saat önce, kuaför ve güzellik merkezlerinde randevudan 1 saat önce otomatik WhatsApp teyit/hatırlatma mesajı gönderilir; iptal edilen saat anında başkasına açılır.
+7. **Kapıdan randevusuz gelen salon müşterisi takvime nasıl işlenir?** Kayıtlı personel kendi WhatsApp hattından tek satırlık hızlı kayıt komutu gönderir; müsaitse sistem saat sormadan o dakikadan başlatarak takvime işler.
+8. **Personel izinli olduğunda veya salon erken kapandığında mevcut randevular ne olur?** Yönetici panelinden durum kapatıldığında veya çalışan izin girdiğinde çakışan müşterilere otomatik iptal ve yeni saat seçme bağlantısı gönderilir.
+9. **Güzellik merkezinde lazer cihazı ve oda çakışması engellenir mi?** Evet. İşlem süresi, uzman çalışma saati ve cihaz/oda müsaitliği birlikte denetlenir; paket seans kalan adedi otomatik düşülür.
+10. **Mevcut Excel stok ve cari listeleri ERP sistemine tek tek elle mi girilir?** Hayır. Mevcut ürün kartları, depo miktarları ve cari bakiyeler geçiş öncesinde kontrol edilip toplu olarak merkezi panele aktarılır.
+11. **ERP geçişi sırasında günlük satış ve sevkiyat durur mu?** Hayır. Öncelikli modülden başlayan aşamalı geçiş ve kısa paralel doğrulama ile günlük operasyon kesintiye uğramaz.
+12. **Sistemi satın almadan önce kendi işletme adımla deneyebilir miyim?** Evet. Sayfalardaki formsuz canlı simülatörleri anında test edebilir, sesli asistanın gerçek çağrı kaydını dinleyebilir ve 30 dakikalık ücretsiz canlı demo talep edebilirsiniz.
+
+---
+
+## 6. Tüm 28 Kanonik Sayfanın Tam Dizini
+
+### Ana Çözümler ve Ticari Hizmet Sayfaları
+- [Metin Rüzgar Ana Sayfa](https://metinruzgar.com/): Tüm sektör çözümleri, kayıp ciro hesaplayıcı ve Zarif Kuaför vaka analizi.
+- [Restoran Sesli Yapay Zekâ Telefon Asistanı](https://metinruzgar.com/restoran-sesli-yapay-zeka-asistani): Sabit hat/0850 sesli karşılama, tek tuşla gerçek ses örneği ve paketler.
+- [Komisyonsuz Restoran Rezervasyon Otomasyonu](https://metinruzgar.com/restoran-rezervasyon-otomasyonu): Çok dilli telefon, Instagram DM ve WhatsApp rezervasyon sistemi.
+- [WhatsApp Randevu ve Rezervasyon Botu](https://metinruzgar.com/whatsapp-randevu-ve-rezervasyon-botu): Şahsi sohbete karışmayan akıllı WhatsApp ve Instagram otomasyonu.
+- [Kuaför ve Berber Randevu Sistemi](https://metinruzgar.com/kuafor-randevu-sistemi): Uygulamasız 20 saniyede randevu, formsuz simülatör, personel hakedişi ve Zarif Kuaför vaka analizi.
+- [Güzellik Merkezi Randevu Sistemi](https://metinruzgar.com/guzellik-merkezi-randevu-sistemi): Cihaz, oda ve paket seans takipli güzellik merkezi otomasyonu ve simülatörü.
+- [Merkezi ERP Panel Yönetimi](https://metinruzgar.com/erp-panel-yonetimi): Muhasebe, çok şubeli stok, üretim reçetesi/fire, satış ve İK tek ekranda.
+
+### Canlı Tanıtım Videoları
+- [Restoran Sesli Asistan Canlı Görüşme Videosu](https://metinruzgar.com/restoran-sesli-asistan-video): 59 saniyelik canlı görüşme kaydı ve zaman damgalı bölümler.
+- [Kuaför ve Berber WhatsApp Randevu Videosu](https://metinruzgar.com/kuafor-randevu-sistemi-video): 30 saniyelik uygulamasız randevu ve cep paneli tanıtım videosu.
+
+### Restoran Sesli Asistan ve Rezervasyon Rehberleri
+- [Restoran Sabit Hat ve 0850 Sesli Asistan Kurulumu](https://metinruzgar.com/rehber/restoran-sabit-hat-yapay-zeka-sesli-asistan-kurulumu)
+- [Komisyonsuz Restoran Rezervasyonu ve Aracı Platformlar](https://metinruzgar.com/rehber/komisyonsuz-restoran-rezervasyon-vs-araci-platformlar)
+- [Restoran Yoğun Saatlerde Kaçan Telefonların Maliyeti](https://metinruzgar.com/rehber/restoran-yogun-saatlerde-kacan-telefonlarin-maliyeti)
+- [Restoranlarda No-Show Gelmeyen Masa Nasıl Önlenir](https://metinruzgar.com/rehber/restoran-no-show-gelmeyen-masa-nasil-onlenir)
+- [Restoran Sesli Asistan ve Klasik Santral Karşılaştırması](https://metinruzgar.com/rehber/restoran-sesli-asistan-vs-klasik-santral-karsilastirmasi)
+- [Instagram DM ve Reels Yorumundan Otomatik Rezervasyon](https://metinruzgar.com/rehber/instagram-dm-ve-reels-yorumundan-otomatik-rezervasyon)
+- [Turistik Restoranlar İçin Çok Dilli Rezervasyon Rehberi](https://metinruzgar.com/rehber/turistik-restoranlar-icin-cok-dilli-rezervasyon-rehberi)
+- [Restoran Telefonla Paket Sipariş Sesli Yapay Zekâ](https://metinruzgar.com/rehber/restoran-telefonla-paket-siparis-sesli-yapay-zeka)
+- [Google Haritalar ve Instagram Komisyonsuz Rezervasyon Bağlantısı](https://metinruzgar.com/rehber/google-haritalar-ve-instagram-komisyonsuz-rezervasyon-baglantisi)
+
+### Kuaför, Berber, Güzellik Merkezi ve WhatsApp Rehberleri
+- [Uygulamasız Kuaför WhatsApp Randevu Sistemi Rehberi](https://metinruzgar.com/rehber/uygulamasiz-kuafor-whatsapp-randevu-sistemi)
+- [Kuaförde Gelmeyen Müşteri No-Show Nasıl Azaltılır](https://metinruzgar.com/rehber/kuafor-gelmeyen-musteri-no-show-nasil-azaltilir)
+- [Kuaför Personel Hakediş, Prim ve Ciro Takibi](https://metinruzgar.com/rehber/kuafor-personel-hakedis-prim-ciro-takibi)
+- [Kuaför ve Berber Randevu Programı Fiyatları 2026](https://metinruzgar.com/rehber/kuafor-berber-randevu-programi-fiyatlari-2026)
+- [Güzellik Merkezi WhatsApp Randevu Sistemi Rehberi](https://metinruzgar.com/rehber/guzellik-merkezi-whatsapp-randevu-sistemi)
+- [WhatsApp Botu Şahsi Sohbetlere Karışır mı](https://metinruzgar.com/rehber/whatsapp-botu-sahsi-sohbetlere-karisir-mi)
+
+### KOBİ Merkezi ERP, Stok ve Üretim Maliyeti Rehberleri
+- [Tüm İşletme Otomasyon ve ERP Rehberleri](https://metinruzgar.com/rehber)
+- [Excel'den Web Tabanlı ERP Sistemine Geçiş Rehberi](https://metinruzgar.com/rehber/excelden-web-tabanli-erp-sistemine-gecis-rehberi)
+- [Üretimde Reçete ve Fire Maliyeti Nasıl Hesaplanır](https://metinruzgar.com/rehber/uretimde-recete-ve-fire-maliyeti-nasil-hesaplanir)
+- [Çok Şubeli İşletmelerde Merkezi Stok ve Depo Takibi](https://metinruzgar.com/rehber/cok-subeli-isletmelerde-merkezi-stok-ve-depo-takibi)

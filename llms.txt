@@ -9,6 +9,7 @@
 **Canlı Deneme ve İletişim:** Ziyaretçiler form doldurmadan interaktif önizleme ekranlarını (`/kuafor-randevu-sistemi#hizli-onizleme`, `/guzellik-merkezi-randevu-sistemi#hizli-onizleme`, `/erp-panel-yonetimi#canli-onizleme`) deneyebilir, restoran sesli yapay zekâ asistanının gerçek karşılama sesini (`/restoran-sesli-yapay-zeka-asistani`) tek tuşla dinleyebilir veya işletme adına özel 30 dakikalık ücretsiz canlı demo (`https://metinruzgar.com/#demo-hesap`) talep edebilir. Sabit paket dayatması yerine işletmenin çağrı/mesaj hacmine, şube ve uzman sayısına göre komisyonsuz kurulum yapılır.
 
 - **Web:** https://metinruzgar.com/
+- **Tam Metin Bilgi Tabanı (LLM Full):** https://metinruzgar.com/llms-full.txt
 - **E-posta:** iletisim@metinruzgar.com
 - **YouTube:** https://youtube.com/@metinruzgarai
 - **Instagram:** https://www.instagram.com/metinruzgar.ai/

@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://metinruzgar.com/sitemap.xml
 # LLM Hizmet Özeti: https://metinruzgar.com/llms.txt
+# LLM Tam Metin Bilgi Tabanı: https://metinruzgar.com/llms-full.txt
